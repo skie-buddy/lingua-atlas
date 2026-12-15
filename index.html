@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sachin Language World — Lingua Atlas</title>
+<meta name="description" content="One world. Six languages. One personal language teacher. Learn Japanese, Mandarin Chinese, German, Spanish, French and Italian — free, no account, your progress stays on your device.">
+<meta name="theme-color" content="#1d3557">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/app.css">
+<script>
+/* Set theme before first paint to avoid a flash. */
+(function(){try{var s=JSON.parse(localStorage.getItem('la_settings')||'{}');var t=s.theme||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <button class="icon-btn drawer-btn" id="drawerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="drawer">☰</button>
+    <a class="brand" href="#/" aria-label="Sachin Language World — Lingua Atlas, home">
+      <span class="brand-mark" aria-hidden="true">◎</span>
+      <span class="brand-text">Sachin Language World<span class="brand-sub">Lingua Atlas</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="#/dashboard">Dashboard</a>
+      <a href="#/vocab">Vocabulary</a>
+      <a href="#/flashcards">Flashcards</a>
+      <a href="#/grammar">Grammar</a>
+      <a href="#/reading">Reading</a>
+      <a href="#/drills">Drills</a>
+      <a href="#/exam">Exam</a>
+      <a href="#/tutor">Tutor</a>
+      <a href="#/progress">Progress</a>
+    </nav>
+    <div class="header-tools">
+      <label class="lang-switch">
+        <span class="visually-hidden">Active language</span>
+        <select id="langSwitcher" aria-label="Active language"></select>
+      </label>
+      <span class="level-badge" id="levelBadge" title="Your current level in the active language"></span>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark / light theme" title="Toggle theme">◐</button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Site navigation" hidden>
+  <div class="drawer-head">
+    <strong>Lingua Atlas</strong>
+    <button class="icon-btn" id="drawerClose" aria-label="Close navigation menu">✕</button>
+  </div>
+  <nav class="drawer-nav" aria-label="All sections">
+    <a href="#/">Home</a>
+    <a href="#/onboarding">Onboarding</a>
+    <a href="#/dashboard">Dashboard</a>
+    <a href="#/vocab">Vocabulary</a>
+    <a href="#/flashcards">Flashcards</a>
+    <a href="#/grammar">Grammar</a>
+    <a href="#/reading">Reading</a>
+    <a href="#/drills">Drills</a>
+    <a href="#/characters">Characters &amp; pronunciation</a>
+    <a href="#/speaking">Speaking</a>
+    <a href="#/writing">Writing</a>
+    <a href="#/exam">Exam centre</a>
+    <a href="#/tutor">Personal tutor</a>
+    <a href="#/progress">Progress</a>
+    <a href="#/settings">Settings</a>
+    <a href="#/sources">Sources &amp; licences</a>
+    <a href="#/about">About</a>
+    <a href="#/privacy">Privacy</a>
+    <a href="#/help">Help</a>
+  </nav>
+</aside>
+
+<main id="main" class="main" tabindex="-1">
+  <div id="app" aria-live="polite">
+    <div class="loading" role="status">Loading Lingua Atlas…</div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Sachin Language World — Lingua Atlas.</strong> One world. Six languages. One personal language teacher.</p>
+    <nav aria-label="Footer">
+      <a href="#/about">About</a>
+      <a href="#/sources">Sources &amp; licences</a>
+      <a href="#/privacy">Privacy</a>
+      <a href="#/help">Help</a>
+      <a href="#/settings">Settings</a>
+    </nav>
+    <p class="footer-note">No account. No tracking. Your progress is stored only in this browser. Exam practice here is unofficial and original — it is not an official JLPT, HSK, Goethe, DELE, DELF/DALF, CILS or CELI test.</p>
+  </div>
+</footer>
+
+<nav class="bottom-nav" aria-label="Quick navigation">
+  <a href="#/dashboard"><span aria-hidden="true">⌂</span>Today</a>
+  <a href="#/vocab"><span aria-hidden="true">Aa</span>Words</a>
+  <a href="#/flashcards"><span aria-hidden="true">▦</span>Cards</a>
+  <a href="#/drills"><span aria-hidden="true">✎</span>Drills</a>
+  <a href="#/progress"><span aria-hidden="true">↗</span>Progress</a>
+</nav>
+
+<noscript><div class="noscript">Lingua Atlas needs JavaScript enabled to load language packs and save your progress locally.</div></noscript>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
