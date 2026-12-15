@@ -1,0 +1,6017 @@
+{
+  "language": "es",
+  "source": "Tatoeba",
+  "source_url": "https://tatoeba.org/",
+  "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+  "attribution": "Tatoeba contributors; sentence IDs preserved",
+  "imported_at": "2026-12-15",
+  "count": 1000,
+  "fields": [
+    "sentence_id",
+    "target",
+    "english",
+    "license"
+  ],
+  "entries": [
+    [
+      2481,
+      "¡Intentemos algo!",
+      "Let's try something.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2482,
+      "Tengo que irme a dormir.",
+      "I have to go to sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2483,
+      "¿Qué estás haciendo?",
+      "What are you doing?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2484,
+      "¿Qué es eso?",
+      "What is it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2485,
+      "¡Hoy es 18 de junio y es el cumpleaños de Muiriel!",
+      "Today is June 18th and it is Muiriel's birthday!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2486,
+      "¡Feliz cumpleaños, Muiriel!",
+      "Happy birthday, Muiriel!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2487,
+      "Ahora, Muiriel tiene 20 años.",
+      "Muiriel is 20 now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2488,
+      "La contraseña es \"Muiriel\".",
+      "The password is \"Muiriel\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2489,
+      "Volveré pronto.",
+      "I will be back soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2491,
+      "No tengo palabras.",
+      "I'm at a loss for words.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2492,
+      "Esto no acabará nunca.",
+      "This is never going to end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2493,
+      "Simplemente no sé qué decir...",
+      "I just don't know what to say.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2494,
+      "Era un conejo malo.",
+      "That was an evil bunny.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2495,
+      "Yo estaba en las montañas.",
+      "I was in the mountains.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2496,
+      "¿Es una foto reciente?",
+      "Is it a recent picture?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2497,
+      "No sé si tengo tiempo.",
+      "I don't know if I have the time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2499,
+      "Todo el mundo debe aprender por sí mismo al final.",
+      "Everyone must learn on their own in the end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2500,
+      "La educación en este mundo me decepciona.",
+      "Education in this world disappoints me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2501,
+      "El aprendizaje no debe ser forzado, sino estimulado.",
+      "Learning should not be forced. Learning should be encouraged.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2502,
+      "Es una tarea difícil elegir qué está \"bien\" o \"mal\", pero has de hacerlo.",
+      "It is a difficult task, choosing what is \"right\" or \"wrong\", but you have to do it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2503,
+      "Eso no va a cambiar nada.",
+      "That won't change anything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2504,
+      "Eso va a costar 30 €.",
+      "This will cost €30.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2505,
+      "Gano 100 € al día.",
+      "I make €100 a day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2506,
+      "Quizás me dé pronto por vencido y en lugar de eso me eche una siesta.",
+      "I may give up soon and just nap instead.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2507,
+      "Eso es porque no quieres estar solo.",
+      "It's because you don't want to be alone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2508,
+      "Eso no va a pasar.",
+      "That won't happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2509,
+      "A veces él puede ser un chico raro.",
+      "Sometimes he can be a strange guy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2510,
+      "Me voy a esforzar por no molestarte en tus estudios.",
+      "I'll do my best not to disturb your studying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2511,
+      "Sólo puedo preguntarme si acaso es lo mismo para todos los demás.",
+      "I can only wonder if this is the same for everyone else.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2512,
+      "Supongo que es diferente cuando lo consideras a largo plazo.",
+      "I suppose it's different when you think about it over the long term.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2513,
+      "No te preocupes.",
+      "Don't worry about it!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2515,
+      "Los llamaré cuando regrese mañana.",
+      "I'll call them tomorrow when I come back.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2516,
+      "Siempre me gustaron más los personajes misteriosos.",
+      "I always liked mysterious characters more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2517,
+      "Deberías dormir.",
+      "You should sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2519,
+      "Les dije que me mandaran otro boleto.",
+      "I told them to send me another ticket.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2520,
+      "Eres tan impaciente conmigo.",
+      "You're so impatient with me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2521,
+      "No puedo vivir así.",
+      "I can't live that kind of life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2522,
+      "Una vez quise ser astrofísico.",
+      "I once wanted to be an astrophysicist.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2523,
+      "Nunca me gustó la biología.",
+      "I never liked biology.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2524,
+      "La última persona a la que le conté mi idea pensó que yo estaba loco.",
+      "The last person I told my idea to thought I was nuts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2525,
+      "Si el mundo no fuera como es, yo podría confiar en cualquiera.",
+      "If the world weren't in the shape it is now, I could trust anyone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2526,
+      "Desafortunadamente es verdad.",
+      "It is unfortunately true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2527,
+      "Están muy ocupados peleándose entre ellos, como para preocuparse por los ideales comunes.",
+      "They are too busy fighting against each other to care for common ideals.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2528,
+      "La mayoría de la gente cree que estoy loco.",
+      "Most people think I'm crazy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2529,
+      "¡No, no lo soy! ¡Lo eres tú!",
+      "No I'm not; you are!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2530,
+      "¡Esa es mi frase!",
+      "That's MY line!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2531,
+      "¡¡Él está pateándome!!",
+      "He's kicking me!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2532,
+      "¿Estás seguro?",
+      "Are you sure?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2533,
+      "Entonces tenemos un problema...",
+      "Then there is a problem...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2534,
+      "¡Ah, allí hay una mariposa!",
+      "Oh, there's a butterfly!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2535,
+      "¡Date prisa!",
+      "Hurry up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2536,
+      "No me sorprende.",
+      "It doesn't surprise me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2537,
+      "Si yo pudiera ser así...",
+      "If I could be like that...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2538,
+      "Por alguna razón, me siento más vivo por la noche.",
+      "For some reason I feel more alive at night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2539,
+      "Eso depende del contexto.",
+      "It depends on the context.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2540,
+      "¡¿Acaso te quieres burlar de mí?!",
+      "Are you freaking kidding me?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2541,
+      "Es la cosa más estúpida que he dicho nunca.",
+      "That's the stupidest thing I've ever said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2542,
+      "¡¡No quiero ser patético, quiero ser guay!!",
+      "I don't want to be lame; I want to be cool!!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2543,
+      "Cuando crezca, quiero ser un rey.",
+      "When I grow up, I want to be a king.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2544,
+      "América es un lugar encantador para vivir, si estás aquí para ganar dinero.",
+      "America is a lovely place to be, if you are here to earn money.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2545,
+      "Estoy tan gordo.",
+      "I'm so fat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2546,
+      "¿Entonces qué?",
+      "So what?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2547,
+      "Voy a pegarle un tiro.",
+      "I'm gonna shoot him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2548,
+      "No soy un pez de verdad, sólo soy un peluche.",
+      "I'm not a real fish, I'm just a mere plushy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2549,
+      "¡Yo sólo lo digo!",
+      "I'm just saying!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2550,
+      "Eso fue probablemente lo que influenció su decisión.",
+      "That was probably what influenced their decision.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2551,
+      "Siempre me he preguntado cómo será tener hermanos.",
+      "I've always wondered what it'd be like to have siblings.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2552,
+      "Esto es lo que yo habría dicho.",
+      "This is what I would have said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2553,
+      "Me tomaría una eternidad explicarte todo.",
+      "It would take forever for me to explain everything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2554,
+      "Eso es porque eres una chica.",
+      "That's because you're a girl.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2555,
+      "Algunas veces no puedo evitar mostrar mis sentimientos.",
+      "Sometimes I can't help showing emotions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2556,
+      "Es una palabra para la que me gustaría encontrar una sustituta.",
+      "It's a word I'd like to find a substitute for.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2557,
+      "Eso sería algo que habría que programar.",
+      "It would be something I'd have to program.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2558,
+      "No tengo la intención de ser egoísta.",
+      "I don't intend to be selfish.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2559,
+      "Pensemos en lo peor que podría pasar.",
+      "Let's consider the worst that could happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2560,
+      "¿Cuántos amigos íntimos tienes?",
+      "How many close friends do you have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2561,
+      "Yo puedo ser antisocial, pero eso no significa que no hable con la gente.",
+      "I may be antisocial, but it doesn't mean I don't talk to people.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2562,
+      "Así ha sido siempre.",
+      "This is always the way it has been.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2563,
+      "Creo que lo mejor es no ser maleducado.",
+      "I think it is best not to be impolite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2564,
+      "Uno siempre puede encontrar tiempo.",
+      "One can always find time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2565,
+      "Yo seré infeliz, pero no me suicidaría.",
+      "I'd be unhappy, but I wouldn't kill myself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2566,
+      "Cuando yo estaba en el instituto me levantaba a las 6 todas las mañanas.",
+      "Back in high school, I got up at 6 a.m. every morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2567,
+      "Cuando me desperté estaba triste.",
+      "When I woke up, I was sad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2568,
+      "Por fin está más o menos explicado.",
+      "That is somewhat explained at the end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2569,
+      "Yo pensaba que te gustaba aprender cosas nuevas.",
+      "I thought you liked to learn new things.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2570,
+      "La mayoría de la gente escribe sobre su vida cotidiana.",
+      "Most people write about their daily life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2571,
+      "Si pudiera enviarte un malvavisco, Trang, lo haría.",
+      "If I could send you a marshmallow, Trang, I would.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2572,
+      "Para hacer eso, tienes que arriesgarte.",
+      "In order to do that, you have to take risks.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2573,
+      "Todas las personas que están solas, están solas porque tienen miedo de los demás.",
+      "Every person who is alone is alone because they are afraid of others.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2574,
+      "¿Por qué lo preguntas?",
+      "Why do you ask?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2575,
+      "No soy un artista. Nunca tuve mente para ello.",
+      "I am not an artist. I never had the knack for it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2576,
+      "No puedo decírselo ahora. Ya no es tan simple.",
+      "I can't tell her now. It's not that simple anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2578,
+      "Cada vez que encuentro algo que me gusta, es demasiado caro.",
+      "Whenever I find something I like, it's too expensive.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2579,
+      "¿Cuánto tiempo estuviste?",
+      "How long did you stay?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2580,
+      "Quizás sea lo mismo para él.",
+      "Maybe it will be exactly the same for him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2581,
+      "La inocencia es una cosa hermosa.",
+      "Innocence is a beautiful thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2582,
+      "Los humanos nunca fueron hechos para vivir eternamente.",
+      "Humans were never meant to live forever.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2583,
+      "No quiero perder mis ideas, aunque algunas de ellas sean un poco extremas.",
+      "I don't want to lose my ideas, even though some of them are a bit extreme.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2584,
+      "Creo que tengo una teoría sobre eso.",
+      "I think I have a theory about that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2585,
+      "Eso es intrigante.",
+      "That is intriguing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2586,
+      "¿Quieres decir que ocultas intencionalmente tu belleza?",
+      "You are saying you intentionally hide your good looks?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2587,
+      "Yo no tengo una cuenta en estos foros.",
+      "I do not have an account in these forums.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2588,
+      "Si alguien fuera a preguntar cuál es el objetivo de la historia, realmente no lo sé.",
+      "If anyone was to ask what the point of the story is, I really don't know.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2589,
+      "No sabía de dónde venía eso.",
+      "I didn't know where it came from.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2590,
+      "Creo que nuestra convivencia ha influenciado tu forma de vida.",
+      "I think my living with you has influenced your way of living.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2591,
+      "No es importante.",
+      "This is not important.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2592,
+      "No me gustaba.",
+      "I didn't like it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2593,
+      "Ella pregunta cómo es posible eso.",
+      "She's asking how that's possible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2594,
+      "Tú simplemente huyes de los problemas de la vida.",
+      "You're just running away from life's problems.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2595,
+      "Si buscas las letras, realmente no significan mucho.",
+      "If you look at the lyrics, they don't really mean much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2596,
+      "Hay un problema que no ves.",
+      "There's a problem there that you don't see.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2597,
+      "¡Puedes hacerlo!",
+      "You can do it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2598,
+      "A mi profesor de física no le importa si me salto las clases.",
+      "My physics teacher doesn't care if I skip classes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2599,
+      "Deseo poder ir a Japón.",
+      "I wish I could go to Japan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2600,
+      "Odio cuando hay mucha gente.",
+      "I hate it when there are a lot of people.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2601,
+      "Me tengo que ir a la cama.",
+      "I have to go to bed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2602,
+      "Después de eso, me voy, pero entonces me doy cuenta de que olvidé mi mochila.",
+      "After that, I left, but then I realized that I forgot my backpack at their house.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2603,
+      "No te preguntaré más por hoy.",
+      "I won't ask you anything else today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2604,
+      "Puede que hiele la próxima semana.",
+      "It may freeze next week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2605,
+      "Aunque él se disculpó, aún estoy enojada.",
+      "Even though he apologized, I'm still furious.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2606,
+      "La policía te hará encontrar las balas.",
+      "The police will get you to find the bullets.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2607,
+      "Gracias por explicarme por fin por qué la gente me toma por un idiota.",
+      "Thanks for having explained to me at last why people take me for an idiot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2608,
+      "No era mi intención.",
+      "That wasn't my intention.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2609,
+      "Gracias por tu explicación.",
+      "Thanks for your explanation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2610,
+      "En teoría, estoy haciendo matemática.",
+      "Theoretically, I'm doing math.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2611,
+      "¿Qué ocurrió?",
+      "What happened?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2612,
+      "Casi me asustó el no verte conectado por un día entero.",
+      "It almost scared me not to see you online for a whole day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2613,
+      "No sé qué quieres decir.",
+      "I don't know what you mean.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2614,
+      "Mi ordenador tiene que ser útil para algo.",
+      "My computer has got to be useful for something.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2615,
+      "¿Querías hablarme de libertad?",
+      "You wanted to tell me about freedom?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2616,
+      "Oh, ahora es realmente extraño...",
+      "Uh, now it's really weird...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2617,
+      "Si yo quisiera asustarte, te contaría qué fue lo que soñé hace un par de semanas.",
+      "If I wanted to scare you, I would tell you what I dreamt about a few weeks ago.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2618,
+      "Uno no puede esperarse todo de los colegios.",
+      "One can't expect everything from schools.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2619,
+      "Hay muchas palabras que no entiendo.",
+      "There are many words that I don't understand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2621,
+      "Realmente no eres tonto.",
+      "You're really not stupid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2622,
+      "Necesito hacerte una pregunta tonta.",
+      "I need to ask you a silly question.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2623,
+      "¡No sé cómo demostrarlo, ya que es tan evidente!",
+      "I don't know how to demonstrate it, since it's too obvious!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2624,
+      "Nunca hubiera pensado que algún día buscaría \"viagra\" en Wikipedia.",
+      "I wouldn't have thought I would someday look up \"Viagra\" in Wikipedia.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2625,
+      "¿Se puede expresar de otra manera?",
+      "Can it be phrased in another way?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2626,
+      "Nadie sabrá.",
+      "No one will know.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2627,
+      "Encontré una solución, pero la encontré tan rápido que no puede ser la correcta.",
+      "I found a solution, but I found it so fast that it can't be the right solution.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2628,
+      "¡Me parece interesante!",
+      "It seems interesting to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2629,
+      "Salvo que aquí no es tan simple.",
+      "Except that here, it's not so simple.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2630,
+      "Me gusta la luz de las velas.",
+      "I like candlelight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2631,
+      "¿Qué has respondido?",
+      "What did you answer?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2632,
+      "No, no es mi nuevo novio.",
+      "No, he's not my new boyfriend.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2633,
+      "Es una lástima que yo no tenga que adelgazar.",
+      "It's too bad that I don't need to lose weight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2634,
+      "¡¿Nunca tienes clases o qué?!",
+      "You never have class or what?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2635,
+      "Entonces voy a hacer un sudoku en vez de seguir molestándote.",
+      "I will play Sudoku then instead of continuing to bother you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2636,
+      "¿Dónde está el problema?",
+      "Where is the problem?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2637,
+      "Sólo puedo esperar.",
+      "I can only wait.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2638,
+      "Eso no es ninguna gran sorpresa, ¿o sí?",
+      "It's not much of a surprise, is it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2639,
+      "Te quiero.",
+      "I love you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2640,
+      "Ya no te quiero.",
+      "I don't love you anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2641,
+      "Tengo curiosidad.",
+      "I am curious.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2642,
+      "¡Felicidades!",
+      "Congratulations!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2643,
+      "No quiero esperar tanto tiempo.",
+      "I don't want to wait that long.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2644,
+      "¿Por qué no vienes a visitarnos?",
+      "Why don't you come visit us?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2645,
+      "Pero la posibilidad es improbable.",
+      "But the possibility seems unlikely.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2646,
+      "Por una vez en mi vida hago una buena acción... y no sirve de nada.",
+      "For once in my life I'm doing a good deed... And it is useless.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2647,
+      "No debí desconectarme del sitio.",
+      "I shouldn't have logged off.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2648,
+      "Ya no sé qué hacer.",
+      "I don't know what to do anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2649,
+      "Es inevitable que yo vaya a Francia algún día, sólo que no sé cuándo.",
+      "It is inevitable that I go to France someday, I just don't know when.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2650,
+      "Detesto la química.",
+      "I hate chemistry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2651,
+      "Yo no quería que pasase esto.",
+      "I didn't want this to happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2652,
+      "Aunque probablemente adivines qué está pasando.",
+      "You can probably guess what happens though.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2653,
+      "Antes de que te des cuenta, saldrás en los periódicos.",
+      "Next thing you know, you'll be in the papers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2654,
+      "¿Qué otras opciones tengo?",
+      "What other options do I have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2655,
+      "No tengo mucho de viajero.",
+      "I am not much of a traveller.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2656,
+      "No tengo nada mejor que hacer.",
+      "I have nothing better to do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2657,
+      "Tampoco lo puedo explicar.",
+      "I can't explain it either.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2658,
+      "Todo el mundo tiene fortalezas y debilidades.",
+      "Everyone has strengths and weaknesses.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2659,
+      "Pero en serio, el episodio 21 casi me hizo llorar de risa.",
+      "Seriously though, episode 21 made me almost cry while laughing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2660,
+      "Eso sólo muestra que no eres un robot.",
+      "It only shows you're not a robot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2661,
+      "¿Cómo podría ser yo un robot? Si los robots no sueñan.",
+      "How could I be a robot? Robots don't dream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2663,
+      "No es algo que pueda hacer cualquiera.",
+      "It's not something anyone can do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2664,
+      "No sé si todavía lo tengo.",
+      "I don't know if I still have it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2665,
+      "¿Qué piensas que estaba haciendo?",
+      "What do you think I've been doing?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2666,
+      "No subestimes mi poder.",
+      "Don't underestimate my power.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2667,
+      "Mi mamá no habla muy bien inglés.",
+      "My mom doesn't speak English very well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2668,
+      "¡No hablo francés lo suficientemente bien!",
+      "I don't speak French well enough!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2669,
+      "Me estaba preguntando si vendrías hoy.",
+      "I was wondering if you were going to show up today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2670,
+      "Ahí radica el problema.",
+      "Therein lies the problem.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2671,
+      "¿Cómo encuentras comida en el espacio?",
+      "How do you find food in outer space?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2672,
+      "Todos quieren conocerte. ¡Eres famoso!",
+      "Everyone wants to meet you. You're famous!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2673,
+      "¿Por qué lamentas algo que no has hecho?",
+      "Why are you sorry for something you haven't done?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2674,
+      "¡Aborrezco profundamente la escritura formal!",
+      "I utterly despise formal writing!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2675,
+      "La gente extranjera me intriga.",
+      "Foreign people intrigue me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2676,
+      "Cualquier cosa que hago, ella dice que puedo hacerlo mejor.",
+      "Whatever I do, she says I can do better.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2677,
+      "¿Qué te mantiene despierto hasta tan tarde?",
+      "What keeps you up so late?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2678,
+      "Te sorprendería lo que puedes aprender en una semana.",
+      "You'd be surprised what you can learn in a week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2679,
+      "No tengo a nadie que viaje conmigo.",
+      "I don't have anyone who'd travel with me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2680,
+      "La vida es dura, pero yo soy más duro.",
+      "Life is hard, but I am harder.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2681,
+      "Soportar puede ser insoportable.",
+      "Bearing can be unbearable.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2682,
+      "¡Para ya! ¡La estás haciendo sentir incómoda!",
+      "Stop it! You're making her feel uncomfortable!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2683,
+      "Sólo la verdad es bella.",
+      "Nothing is beautiful but the truth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2684,
+      "Mañana, alunizará.",
+      "Tomorrow, he will land on the moon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2685,
+      "No hablo japonés.",
+      "I don't speak Japanese.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2686,
+      "Es un juego de palabras.",
+      "This is a pun.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2687,
+      "Nadie me entiende.",
+      "Nobody understands me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2688,
+      "Aprendí a vivir sin ella.",
+      "I learned to live without her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2689,
+      "No servirá de nada seguir pensando.",
+      "It's useless to keep on thinking any more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2690,
+      "Tengo demasiadas cosas en la cabeza estos días.",
+      "I have too many things on my mind these days.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2691,
+      "Yo sólo quería revisar mis correos electrónicos.",
+      "I just wanted to check my email.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2692,
+      "¿Realmente necesitas preguntar para saber la respuesta?",
+      "Do you really need to ask the question to know the answer?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2693,
+      "¡No puedes esperar de mí que yo siempre piense en todo!",
+      "You can't expect me to always think of everything!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2694,
+      "Supongo que detrás de cada cosa que tenemos que hacer, hay algo que queremos hacer...",
+      "I suppose that behind each thing we have to do, there's something we want to do...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2695,
+      "Realmente no tienes las prioridades correctas.",
+      "You really don't have the right priorities!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2696,
+      "¡No esperes que los demás piensen por ti!",
+      "Don't expect others to think for you!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2697,
+      "¡Nunca tienes tiempo para las cosas importantes!",
+      "You never have time for important things!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2698,
+      "¡No vale la pena que hagas como que me haces creer que creo cosas que tú no crees!",
+      "It's no use pretending to make me believe that I believe things you don't believe!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2699,
+      "Me llevaría demasiado tiempo explicarte por qué no va a funcionar.",
+      "It would take me too much time to explain to you why it's not going to work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2700,
+      "Soy tan tonto... estoy intentando explicarte cosas que no entiendo ni yo.",
+      "I'm so dumb... I'm trying to explain things to you that I don't understand myself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2701,
+      "¡Deja de mirarme como una persona \"normal\"!",
+      "Stop seeing me as a \"normal\" person!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2702,
+      "Podrías al menos tratar de ser más cortés, aunque no sea tu naturaleza.",
+      "You could at least try to be a bit more polite, even though it's not like you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2703,
+      "Siempre habrá cosas que nunca aprenderé, ¡no tengo toda la eternidad ante mí!",
+      "There will always be things I will never learn, I don't have eternity before me!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2704,
+      "¡No puede ser!",
+      "It can't be!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2705,
+      "¿Te gustaría beber algo?",
+      "Would you like something to drink?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2706,
+      "\"¿Quién es?\" \"Es tu madre.\"",
+      "\"Who is it?\" \"It's your mother.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2707,
+      "\"¿Cuándo volverás?\" \"Todo depende del clima.\"",
+      "\"When will you be back?\" \"It all depends on the weather.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2708,
+      "—¿Qué pasa? —preguntó el pequeño conejo blanco.",
+      "\"What's the matter?\" asked the little white rabbit.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2709,
+      "\"¿Qué habrá en la cueva? Tengo curiosidad.\" \"No tengo ni idea.\"",
+      "\"What's going on in the cave? I'm curious.\" \"I have no idea.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2711,
+      "\"A decir verdad, tengo vértigo.\" \"¡Eres un cobarde!\"",
+      "\"To tell you the truth, I am scared of heights.\" \"You are a coward!\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2712,
+      "\"Confía en mí\", dijo él.",
+      "\"Trust me,\" he said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2713,
+      "—¡Esto es lo que estaba buscando! —exclamó él.",
+      "\"This is what I was looking for!\" he exclaimed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2714,
+      "—Esto parece muy interesante —dice Hiroshi.",
+      "\"This looks pretty interesting,\" Hiroshi says.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2715,
+      "\"El teléfono está sonando.\" \"Yo lo cogeré.\"",
+      "\"The phone is ringing.\" \"I'll get it.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2716,
+      "\"Gracias por ayudarme.\" \"No hay de qué.\"",
+      "\"Thank you for helping me.\" \"Don't mention it.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2717,
+      "Algún día correré como el viento.",
+      "Someday I'll run like the wind.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2718,
+      "\"A ella le gusta la música.\" \"A mí también.\"",
+      "\"She likes music.\" \"So do I.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2719,
+      "Por favor, no llores.",
+      "Please don't cry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2720,
+      "Hazme saber si hay algo que yo pueda hacer.",
+      "Let me know if there is anything I can do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2721,
+      "Depende de ti decidir si vamos allí o no.",
+      "It is up to you to decide whether we will go there or not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2722,
+      "No comienza hasta las ocho y treinta.",
+      "It doesn't start until eight thirty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2723,
+      "Quiero un barco que me lleve lejos de aquí.",
+      "I want a boat that will take me far away from here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2724,
+      "\"Tengo ganas de jugar a las cartas.\" \"Yo también.\"",
+      "\"I feel like playing cards.\" \"So do I.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2725,
+      "Un japonés nunca haría tal cosa.",
+      "A Japanese would never do such a thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2726,
+      "Allen es un poeta.",
+      "Allen is a poet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2727,
+      "El arquero mató al ciervo.",
+      "The archer killed the deer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2728,
+      "Si ves un error, entonces corrígelo, por favor.",
+      "If you see a mistake, then please correct it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2730,
+      "Si no comes, te mueres.",
+      "If you don't eat, you die.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2731,
+      "¿Cómo se escribe \"pretty\"?",
+      "How do you spell \"pretty\"?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2732,
+      "¿Por qué no nos vamos a casa?",
+      "Why don't we go home?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2733,
+      "Lo siento, no puedo quedarme mucho tiempo.",
+      "I'm sorry, I can't stay long.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2734,
+      "10 años es un largo tiempo para esperar.",
+      "Ten years is a long time to wait.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2735,
+      "\"¿Por qué no vas?\" \"Porque no quiero.\"",
+      "\"Why aren't you going?\" \"Because I don't want to.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2736,
+      "Un millón de personas perdieron la vida en la guerra.",
+      "One million people lost their lives in the war.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2737,
+      "Vine a Tokio hace tres años y he estado viviendo aquí desde entonces.",
+      "I came to Tokyo three years ago and have been living here ever since.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2738,
+      "He vivido más de un mes en Nagoya.",
+      "I lived for more than a month in Nagoya.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2739,
+      "No es del todo raro vivir más de 90 años.",
+      "It is not rare at all to live over ninety years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2741,
+      "Primero, voy a hacer un esquema de mi nuevo sitio de internet.",
+      "First, I'm going to do an outline of my new website.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2742,
+      "Cuando empieces a parecerte a la foto de tu pasaporte deberías irte de vacaciones.",
+      "When you're beginning to look like the photo in your passport, you should go on a holiday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2743,
+      "¡No fui yo, comisario!",
+      "It wasn't me, commissioner!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2744,
+      "¡Oh, mis pantalones blancos! Eran nuevos.",
+      "Oh, my white pants! And they were new.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2745,
+      "Naturalmente, con tanta gente a su alrededor se puso un poco nervioso.",
+      "With so many people around he naturally became a bit nervous.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2746,
+      "Al salir de la estación vi a un hombre.",
+      "When I left the train station, I saw a man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2747,
+      "¿Y nadie le ayudó?",
+      "And nobody helped you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2748,
+      "¡Eres un ángel!",
+      "You're an angel!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2749,
+      "Los madrileños son unos locos.",
+      "People from Madrid are lunatics.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2750,
+      "Bueno, la noche es muy larga, ¿no?",
+      "Well, the night is quite long, isn't it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2751,
+      "Has tenido suerte de que no te haya mordido.",
+      "You're lucky because he didn't bite you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2752,
+      "¿Me has echado de menos?",
+      "Did you miss me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2754,
+      "¿Son todos iguales?",
+      "Are they all the same?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2755,
+      "¡Muchas gracias!",
+      "Thank you very much!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2756,
+      "Por favor, ¿dónde están los huevos?",
+      "Where are the eggs, please?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2757,
+      "Lo tomo.",
+      "I'll take him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2758,
+      "Es una sorpresa.",
+      "It's a surprise.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2759,
+      "¡Esto es una buena idea!",
+      "That's a good idea!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2760,
+      "¿Ida y vuelta? Sólo ida.",
+      "Round trip? Only one-way.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2761,
+      "Es una pena cuando alguien muere.",
+      "It's a pity when somebody dies.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2762,
+      "Se quedaron con la boca abierta.",
+      "They were left speechless.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2763,
+      "¡Caramba! ¡No está mal!",
+      "Damn! It's not bad!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2764,
+      "Estirar después del lavado.",
+      "Pull into shape after washing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2765,
+      "Lavar antes de usar.",
+      "Wash before first wearing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2766,
+      "No abrir antes de que pare el tren.",
+      "Don't open before the train stops.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2768,
+      "Aquellos que viven en casas de cristal no deberían tirar piedras.",
+      "Those who live in glass houses should not throw stones.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2769,
+      "Se dice que el amor es ciego.",
+      "They say love is blind.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2770,
+      "Oh, lo siento.",
+      "Oh, I'm sorry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2771,
+      "Las mates son como el amor: una idea simple, pero puede complicarse.",
+      "Math is like love: a simple idea, but it can get complicated.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2772,
+      "Las únicas respuestas útiles son las que plantean nuevas preguntas.",
+      "The only useful answers are those that raise new questions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2773,
+      "Dudar de sí mismo es la primera señal de inteligencia.",
+      "To have doubts about oneself is the first sign of intelligence.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2774,
+      "No es pobre quien tiene muy poco, sino quien ansía demasiado.",
+      "Poor is not the one who has too little, but the one who wants too much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2775,
+      "Viendo que no estás sorprendido, creo que debes estar al corriente.",
+      "Seeing that you're not surprised, I think you must have known.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2776,
+      "¿Cuánto tiempo se tarda en llegar a la estación?",
+      "How long does it take to get to the station?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2777,
+      "Este será un buen souvenir de mi viaje a los Estados Unidos.",
+      "This will be a good souvenir of my trip around the United States.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2778,
+      "¿Hablas italiano?",
+      "Do you speak Italian?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2779,
+      "\"No puedo pensar con ese ruido,\" dijo ella, mirando fijamente su máquina de escribir.",
+      "\"I can't think with that noise,\" she said, as she stared at the typewriter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2780,
+      "Se dice que \"Hamlet\" es la obra más interesante jamás escrita.",
+      "It is said that \"Hamlet\" is the most interesting play ever written.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2781,
+      "¿Puedo hacer una pregunta?",
+      "May I ask a question?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2782,
+      "Es imposible para mí explicártelo.",
+      "It's impossible for me to explain it to you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2783,
+      "No quiero pasarme el resto de mi vida arrepintiéndome de ello.",
+      "I don't want to spend the rest of my life regretting it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2784,
+      "Nunca lo habría adivinado.",
+      "I would never have guessed that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2785,
+      "Me olvidarás algún día.",
+      "You'll forget about me someday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2786,
+      "Me pregunto cuánto tiempo tardará.",
+      "I wonder how long it's going to take.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2787,
+      "No puedo vivir sin tele.",
+      "I can't live without a TV.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2788,
+      "No podría haberlo hecho sin ti. Gracias.",
+      "I couldn't have done it without you. Thank you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2789,
+      "Nada se consigue sin esfuerzo.",
+      "Nothing is achieved without effort.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2790,
+      "Mucha gente vaga por la vida sin una meta.",
+      "Many people drift through life without a purpose.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2791,
+      "Hazme saber si necesito hacer cambios.",
+      "Let me know if I need to make any changes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2792,
+      "Creo que los exámenes están arruinando la educación.",
+      "I think exams are ruining education.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2793,
+      "No podemos dormir por el ruido.",
+      "We can't sleep because of the noise.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2794,
+      "¿Llevas condones?",
+      "Do you have a condom?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2795,
+      "\"¿Un gato?\" preguntó el hombre viejo.",
+      "\"A cat?\" asked the old man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2796,
+      "Haz lo que te diga.",
+      "Do whatever he tells you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2797,
+      "Puedo ir caminando a la escuela en 10 minutos.",
+      "I can walk to school in 10 minutes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2798,
+      "Ya son las once.",
+      "It is already eleven.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2799,
+      "¿Puedo hablar con la Sra. Brown?",
+      "May I talk to Ms. Brown?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2800,
+      "\"Sí, zumo de naranja por favor,\" dice Mike.",
+      "\"Yes, orange juice please,\" says Mike.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2801,
+      "\"¡Ah!\" es una interjección.",
+      "\"Ah!\" is an interjection.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2802,
+      "¿Qué quieres?",
+      "What do you want?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2803,
+      "Tengo una cuenta pendiente contigo.",
+      "I have a bone to pick with you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2804,
+      "¿Necesitas que te dé algo de dinero?",
+      "Do you need me to give you some money?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2805,
+      "París es la ciudad más bonita del mundo.",
+      "Paris is the most beautiful city in the world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2806,
+      "¡Eh! Puede que no tenga dinero, pero todavía tengo mi orgullo.",
+      "Hey, I may have no money, but I still have my pride.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2807,
+      "Tengo un sueño.",
+      "I have a dream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2808,
+      "Esta es mi amiga Rachel, fuimos al instituto juntos.",
+      "This is my friend Rachel. We went to high school together.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2809,
+      "El coste de la vida ha aumentado drásticamente.",
+      "The cost of life increased drastically.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2810,
+      "Todo lo que es inventado es verdadero.",
+      "All that which is invented, is true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2811,
+      "Sorprenderse, extrañarse, es comenzar a entender.",
+      "To be surprised, to wonder, is to begin to understand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2812,
+      "No cabe duda de que el universo es infinito.",
+      "There's no doubt that the universe is infinite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2813,
+      "Para ser perfecta sólo le faltaba un defecto.",
+      "To be perfect she lacked just one defect.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2814,
+      "Y sin embargo, también lo contrario es siempre verdadero.",
+      "And yet, the contrary is always true as well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2815,
+      "No vemos las cosas según son, sino según somos.",
+      "We don't see things as they are, but as we are.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2816,
+      "El mundo es una jaula de locos.",
+      "The world is a den of crazies.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2817,
+      "Me encontraste donde nadie estaba buscando.",
+      "You found me where no one else was looking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2818,
+      "¡¿Cómo que no sabes?!",
+      "What do you mean you don't know?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2819,
+      "Pareces estúpido.",
+      "You look stupid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2820,
+      "Creo que me voy a ir a la cama.",
+      "I think I'm gonna go to sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2821,
+      "Tengo que ir de compras, estaré de vuelta en una hora.",
+      "I have to go shopping. I'll be back in an hour.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2822,
+      "Me llamo Jack.",
+      "My name is Jack.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2823,
+      "Me gusta mucho.",
+      "I like it very much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2824,
+      "¿Nos vemos mañana?",
+      "We're meeting up tomorrow?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2825,
+      "¿Cómo se dice eso en italiano?",
+      "How do you say that in Italian?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2826,
+      "¿Está lejos de aquí?",
+      "Is it far from here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2827,
+      "¡Estas cosas no son mías!",
+      "These things aren't mine!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2828,
+      "Gracias, es todo.",
+      "Thanks, that's all.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2829,
+      "¿Bailas conmigo?",
+      "Would you like to dance with me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2830,
+      "¿Qué hora es?",
+      "What time is it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2831,
+      "¿De dónde vienes?",
+      "Where are you from?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2833,
+      "Italia es un país muy bonito.",
+      "Italy is a very beautiful country.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2834,
+      "¡No es culpa mía!",
+      "It's not my fault!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2835,
+      "Me gustaría quedarme por una noche.",
+      "I'd like to stay for one night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2836,
+      "¿Puedes marcarme el número? El teléfono está muy alto.",
+      "Could you dial for me? The telephone is too high.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2837,
+      "¿Hay algún albergue juvenil cerca de aquí?",
+      "Is there a youth hostel near here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2838,
+      "¿Dónde están las duchas?",
+      "Where are the showers?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2839,
+      "¡Abra la boca!",
+      "Open your mouth!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2840,
+      "¿Es grave?",
+      "Is it bad?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2841,
+      "He perdido mi monedero.",
+      "I have lost my wallet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2842,
+      "Yo estoy de acuerdo.",
+      "I agree with you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2843,
+      "Amar a alguien no es nunca un desperdicio.",
+      "Love is never wasted.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2844,
+      "La vida es lo que te pasa mientras estás ocupado haciendo otros planes.",
+      "Life is what happens to you while you're busy making other plans.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2845,
+      "No desear es lo mismo que poseer.",
+      "Not wanting is the same as having.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2846,
+      "Es muy sexy.",
+      "He's very sexy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2847,
+      "No eres lo bastante rápido.",
+      "You're not fast enough.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2848,
+      "¡Déjame en paz!",
+      "Leave me alone!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2849,
+      "\"Pásame la sal, por favor.\" \"Aquí tienes.\"",
+      "\"Pass me the salt, please.\" \"Here you are.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2850,
+      "¡Hay demasiadas cosas que hacer!",
+      "There are too many things to do!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2851,
+      "¿Cuántos años tienes?",
+      "How old are you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2852,
+      "Vamos, juega conmigo, ¡estoy tan aburrido!",
+      "Come on, play with me, I'm so bored!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2853,
+      "¡Ni siquiera pienses en comerte mi chocolate!",
+      "Don't you even think of eating my chocolate!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2854,
+      "Gracias a ti he perdido mi apetito.",
+      "Thanks to you I've lost my appetite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2855,
+      "Ha pasado tanto tiempo desde la última vez que fui a Disneyland con mi familia.",
+      "It has been so long since I last went to Disneyland with my family.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2856,
+      "Hace tanto calor que podrías cocer huevos sobre el capó de un coche.",
+      "It's so hot that you could cook an egg on the hood of a car.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2857,
+      "¿Quién no conoce este problema?",
+      "Who doesn't know this problem?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2858,
+      "Hoy hace mucho calor.",
+      "It is very hot today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2859,
+      "Nadie vino.",
+      "Nobody came.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2860,
+      "Nunca he visto una nevera roja.",
+      "I have never seen a red refrigerator.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2861,
+      "Él ha roto su palabra.",
+      "He broke his word.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2862,
+      "Mejor ser odiado por lo que eres que querido por lo que no eres.",
+      "Better to be hated for who you are than loved for who you're not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2863,
+      "¡No te preocupes, sé feliz!",
+      "Don't worry, be happy!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2864,
+      "Mis ojos son un océano en el que se reflejan mis sueños.",
+      "My eyes are an ocean in which my dreams are reflected.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2865,
+      "¡Mírame cuando te hablo!",
+      "Look at me when I talk to you!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2866,
+      "¿Qué sería del mundo sin las mujeres?",
+      "What would the world be without women?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2867,
+      "No sé qué decir para consolarte.",
+      "I don't know what to say to make you feel better.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2868,
+      "No es mi tipo.",
+      "This is not my type.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2869,
+      "Yo intentaba perder tiempo.",
+      "I was trying to kill time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2870,
+      "¿Cómo has llegado a esta idea loca?",
+      "How did you come up with this crazy idea?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2872,
+      "¿Quién quiere chocolate caliente?",
+      "Who wants some hot chocolate?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2873,
+      "Hable más despacio, ¡por favor!",
+      "Speak more slowly, please!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2874,
+      "No entiendo.",
+      "I don't get it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2875,
+      "¿En cuánto tiempo vamos a llegar?",
+      "When do we arrive?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2876,
+      "La cuenta, por favor.",
+      "The check, please.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2877,
+      "¿Y qué vamos a hacer?",
+      "And what are we going to do?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2879,
+      "¿Dónde podemos telefonear?",
+      "Where can we make a phone call?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2880,
+      "Debo admitir que ronco...",
+      "I must admit that I snore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2881,
+      "Esta noche nos vamos a la iglesia.",
+      "Tonight we're going to church.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2882,
+      "¿Cómo estás? ¿Has tenido un buen viaje?",
+      "How are you? Did you have a good trip?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2884,
+      "¡Llama a la policía!",
+      "Call the police!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2885,
+      "¡Es demasiado caro!",
+      "It's too expensive!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2886,
+      "Se está haciendo la dormida, por eso no ronca.",
+      "She's faking sleep. That's why she's not snoring.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2887,
+      "Mis zapatos son muy pequeños, necesito otros nuevos.",
+      "My shoes are too small. I need new ones.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2888,
+      "Salgamos de aquí, los polis vienen.",
+      "We're getting out of here. The cops are coming.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2889,
+      "¡Feliz Navidad!",
+      "Merry Christmas!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2890,
+      "¡Sería genial si pudiera hablar diez idiomas!",
+      "It would be so cool if I could speak ten languages!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2892,
+      "Deberías haberme escuchado.",
+      "You should have listened to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2894,
+      "¿Qué implica ello?",
+      "What does it involve?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2895,
+      "Se espera que ciento cincuenta mil parejas se casen en Shanghái en 2006.",
+      "One hundred and fifty thousand couples are expected to get married in Shanghai in 2006.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2896,
+      "Las bicicletas son una herramienta para la sostenibilidad urbana.",
+      "Bicycles are tools for urban sustainability.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2897,
+      "No preguntéis lo que piensan. Preguntad lo que hacen.",
+      "Don't ask what they think. Ask what they do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2898,
+      "Lo que cambia el mundo es la comunicación, no la información.",
+      "What changes the world is communication, not information.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2899,
+      "Me gustaría darle un regalo por su cumpleaños.",
+      "I would like to give him a present for his birthday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2900,
+      "¡Me muero de hambre!",
+      "I'm starving!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2901,
+      "¿Tienes amigos en Antigua?",
+      "Do you have friends in Antigua?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2902,
+      "Un metro cúbico corresponde a 1000 litros.",
+      "A cubic meter corresponds to 1000 liters.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2903,
+      "Tengo tanto trabajo que me quedo una hora más.",
+      "I have so much work that I will stay for one more hour.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2904,
+      "Estoy casada y tengo dos niños.",
+      "I am married and have two children.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2905,
+      "Él toca el piano muy bien.",
+      "He plays the piano very well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2906,
+      "Me gustaría estudiar en París.",
+      "I'd like to study in Paris.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2907,
+      "No sabéis quién soy.",
+      "You don't know who I am.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2908,
+      "¿Por qué no comes verdura?",
+      "Why don't you eat vegetables?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2909,
+      "¿Por qué la gente va al cine?",
+      "Why do people go to the movies?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2910,
+      "Me desnudo.",
+      "I'm undressing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2911,
+      "No hay visiones verdaderas.",
+      "There are no real visions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2912,
+      "¡No quiero pedir tu mano!",
+      "I don't want to propose to you!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2913,
+      "¡Dame tiempo para darte todo lo que tengo!",
+      "Give me time to give you everything I have!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2914,
+      "Querer es poder.",
+      "Where there's a will, there's a way.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2915,
+      "Quien busca, encuentra.",
+      "Who searches, finds.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2916,
+      "Tenemos Papa.",
+      "We have a Pope.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2917,
+      "Las matemáticas son como la lógica de la física.",
+      "Mathematics is like the logic of physics.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2918,
+      "Hay 10 tipos de personas en el mundo: las que entienden binario y las que no.",
+      "There are 10 types of people in the world: those who understand binary, and those who don't.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2919,
+      "No pienso, luego no existo.",
+      "I don't think, therefore I am not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2920,
+      "Encuentro las lenguas extranjeras muy interesantes.",
+      "I find foreign languages very interesting.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2921,
+      "No me gusta aprender los verbos irregulares.",
+      "I don't like learning irregular verbs.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2922,
+      "¡Toma un libro y léelo!",
+      "Take a book and read it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2923,
+      "¡Afronta la vida con una sonrisa!",
+      "Face life with a smile!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2924,
+      "Tú me haces soñar.",
+      "You make me dream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2925,
+      "Es la pura verdad.",
+      "That's the absolute truth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2926,
+      "Hace frío.",
+      "It's cold.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2928,
+      "Tienes razón.",
+      "You're right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2929,
+      "¡Has hecho esto intencionadamente!",
+      "You did this intentionally!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2930,
+      "¿No le has dicho nada?",
+      "You didn't tell him anything?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2931,
+      "Eres mi tipo.",
+      "You're my type.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2932,
+      "Eres irresistible.",
+      "You're irresistible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2933,
+      "¿Me podrías llamar más tarde por favor?",
+      "Could you call again later, please?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2934,
+      "¿Con quién hablo?",
+      "Who am I talking with?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2935,
+      "¡Sonríe ahora, llora después!",
+      "Smile now, cry later!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2936,
+      "La vida es bella.",
+      "Life is beautiful.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2937,
+      "¿Por qué casarse con una mujer si le gustan los hombres?",
+      "Why would you marry a woman if you like men?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2938,
+      "Adoro la lasaña.",
+      "I love lasagna.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2939,
+      "Necesito tu ayuda.",
+      "I need your help.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2940,
+      "Estaba releyendo las cartas que me enviaste.",
+      "I was rereading the letters you sent to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2941,
+      "No quiero ir a la escuela.",
+      "I don't want to go to school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2943,
+      "Es realmente inteligente, ¿verdad?",
+      "She's really smart, isn't she?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2944,
+      "La justicia es cara.",
+      "Justice is expensive.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2945,
+      "La vida es una enfermedad mortal sexualmente transmisible.",
+      "Life is a fatal sexually transmitted disease.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2946,
+      "Demasiado tarde.",
+      "Too late.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2947,
+      "He mirado la tele esta mañana.",
+      "I watched TV this morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2948,
+      "Fuimos a Londres el año pasado.",
+      "We went to London last year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2949,
+      "Mi hermano menor está mirando la tele.",
+      "My little brother is watching TV.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2950,
+      "Me gusta mucho mi trabajo.",
+      "I like my job very much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2951,
+      "He soñado contigo.",
+      "I dreamt about you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2952,
+      "Necesito un nuevo ordenador.",
+      "I have to get a new computer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2953,
+      "¡No voy a perder!",
+      "I won't lose!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2954,
+      "Las clases empiezan pronto de nuevo.",
+      "Classes are starting again soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2955,
+      "Este día sólo fue una pérdida de tiempo y de dinero.",
+      "This day was just a waste of time and money.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2956,
+      "¡Vamos! Háblame, Trang.",
+      "Come on! Talk to me, Trang.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2957,
+      "Estoy casi listo.",
+      "I'm almost done.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2958,
+      "¿Has dicho que yo no podría ganar nunca?",
+      "Did you say that I could never win?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2959,
+      "La vida empieza cuando te das cuenta de quién eres realmente.",
+      "Life begins when we realize who we really are.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2960,
+      "La vida empieza cuando decides lo que esperas de ella.",
+      "Life starts when you decide what you are expecting from it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2961,
+      "¿De qué estás hablando?",
+      "What are you talking about?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2962,
+      "Quiero un caramelo.",
+      "I want a piece of candy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2963,
+      "¿Cuándo comemos? ¡Tengo hambre!",
+      "When are we eating? I'm hungry!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2964,
+      "Tengo clase mañana.",
+      "I have class tomorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2965,
+      "\"Gracias.\" \"De nada.\"",
+      "\"Thank you.\" \"You're welcome.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2966,
+      "¿De qué país eres?",
+      "Which country are you from?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2967,
+      "Es rico, ¡no necesita dinero!",
+      "He's rich. He doesn't need money!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2968,
+      "Están haciendo demasiado ruido, no puedo concentrarme.",
+      "They're making too much noise. I can't concentrate.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2969,
+      "Llevaba un sombrero negro.",
+      "She was wearing a black hat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2970,
+      "La esencia de las matemáticas es la libertad.",
+      "The essence of mathematics is liberty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2971,
+      "Quiero ser más independiente.",
+      "I want to be more independent.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2972,
+      "La matemática no es simplemente la memorización de fórmulas.",
+      "Mathematics is not just the memorization of formulas.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2973,
+      "Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.",
+      "One, two, three, four, five, six, seven, eight, nine, ten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2974,
+      "¿Dónde están los servicios?",
+      "Where is the bathroom?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2975,
+      "La esencia de la libertad son las matemáticas.",
+      "The essence of liberty is mathematics.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2976,
+      "¿Cuántas horas de sueño necesitas?",
+      "How many hours of sleep do you need?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2977,
+      "Cada persona es un mundo.",
+      "Each person is a world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2978,
+      "Voy a comprarme una nueva cámara, esta vez digital.",
+      "I'm going to buy myself a new camera, digital this time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2979,
+      "Bebo los vientos por ti.",
+      "I'm crazy about you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2980,
+      "No sé qué es peor.",
+      "I don't know what is worse.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2981,
+      "¿Es necesario expandir el conocimiento humano con la exploración espacial?",
+      "Is it necessary to expand human knowledge with space exploration?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2982,
+      "La belleza está en los ojos del que mira.",
+      "Beauty lies in the eyes of the one who sees.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2983,
+      "¿Quién compra este tipo de arte?",
+      "Who buys this type of art?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2985,
+      "Las mujeres de verdad tienen curvas.",
+      "Real women have curves.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2986,
+      "¿Por qué no podemos hacernos cosquillas a nosotros mismos?",
+      "Why can't we tickle ourselves?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2987,
+      "La respuesta nos lleva a un círculo vicioso.",
+      "The answer leads us to a vicious circle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2988,
+      "¿Qué? ¿Todavía no sabes conducir?",
+      "What... you still don't know how to drive?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2989,
+      "Y conmigo ya somos uno más.",
+      "And with me, we are yet one more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2990,
+      "¿Ya tienes barba?",
+      "Have you got a beard already?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2991,
+      "Siento que soy libre.",
+      "I feel that I am free.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2993,
+      "La libertad no es gratis.",
+      "Freedom is not free.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2994,
+      "¿Cómo provocar el deseo de una mujer?",
+      "How to arouse a woman's desire?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2995,
+      "El deseo emerge entre necesidad y demanda.",
+      "The desire emerges between need and demand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2996,
+      "Mientras comíamos el postre crecía el deseo por viajar a este país.",
+      "As we ate dessert, the desire grew to travel in this country.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2997,
+      "¡Quiero un MP3!",
+      "I want an MP3 player!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2998,
+      "¿Dónde estás?",
+      "Where are you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2999,
+      "¿Adónde vas?",
+      "Where are you going to?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3001,
+      "Si no lo hago ahora, nunca lo haré.",
+      "If I don't do it now, I never will.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3002,
+      "Hay muchas cosas que no sabes sobre mi personalidad.",
+      "There are a lot of things you don't know about my personality.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3003,
+      "Quizás tengas razón, fui un egoísta.",
+      "Perhaps you are right, I have been selfish.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3004,
+      "Todo el mundo se merece una segunda oportunidad.",
+      "Everyone deserves a second chance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3005,
+      "¿Cuál es la ventaja de esta tecnología?",
+      "What is the advantage of this technology?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3006,
+      "Si usted no dispone de este programa puede descargarlo ahora.",
+      "If you do not have this program, you can download it now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3007,
+      "El hombre propone, Dios dispone.",
+      "Man proposes, God disposes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3008,
+      "Cuando hablas con los demás, lo haces con los brazos cruzados.",
+      "When you talk to others, you're doing it with your arms crossed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3009,
+      "Completa el siguiente formulario para saber quién pudiste haber sido en tu anterior vida.",
+      "Complete the following form to know who you could have been in a previous life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3010,
+      "González regala una bicicleta a todos sus empleados en Europa.",
+      "Gonzales offers a bike to all his employees in Europe.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3011,
+      "Hay 1000 películas que hay que ver antes de morir.",
+      "There are 1000 movies that one must watch before dying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3012,
+      "La creatividad es un aspecto importante para el desarrollo del ser humano.",
+      "Creativity is an important aspect of human development.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3013,
+      "La industria textil se adaptará a un mercado de libre competencia en los próximos años.",
+      "The textile industry will adapt to a market of free competition in the coming years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3014,
+      "¿Tiene dificultades para comprender lo que le dicen mujeres o niños pequeños?",
+      "Do you have difficulty understanding what women or small children say to you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3015,
+      "No hay que preparar un plato diferente para cada persona.",
+      "You don't have to make a different dish for every person.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3016,
+      "Me han dicho que soy pragmático, y lo soy.",
+      "I have been told that I am pragmatic, and I am.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3017,
+      "Prefiero buscarle solución a los problemas, no sólo denunciarlos.",
+      "I prefer to look for a solution to problems, not only to report them.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3018,
+      "¿Aún te sigues preguntando cuál es el sentido de la vida?",
+      "You are still asking yourself what the meaning of life is?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3019,
+      "¿Cuándo se puede decir que una persona tiene problemas con el alcohol?",
+      "When can one say that a person has alcohol issues?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3020,
+      "¡Recordad que estamos todos en el mismo barco!",
+      "Remember that we are all in the same boat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3021,
+      "Todo lo que necesito saber sobre la vida, lo aprendí de un muñeco de nieve.",
+      "All I need to know about life, I learned from a snowman.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3022,
+      "Verifica que tu usuario y contraseña estén escritos correctamente.",
+      "Check that your username and password are written correctly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3023,
+      "En cualquier caso hay que votar sí en el referéndum del 18 de febrero.",
+      "In any case, you need to vote \"yes\" in the February 18th referendum.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3024,
+      "Las despedidas siempre son tristes.",
+      "Goodbyes are always sad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3025,
+      "¡No te olvides de nosotros!",
+      "Don't forget about us!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3026,
+      "El tiempo ha pasado rapidísimo.",
+      "Time has passed very fast.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3027,
+      "¿Cuál es su maleta?",
+      "Which is your luggage?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3028,
+      "Tengo tos y un poco de fiebre.",
+      "I have a cough and a little fever.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3029,
+      "Abre el armario de la izquierda, allí están las botellas.",
+      "Open the cupboard to the left, the bottles are in there.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3030,
+      "Hay también clubs nocturnos donde se baila flamenco.",
+      "There are also nightclubs where you dance flamenco.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3031,
+      "La entrada incluye una bebida.",
+      "The entrée includes a beverage.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3032,
+      "Propongo que salgamos el viernes.",
+      "I suggest that we go out on Friday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3033,
+      "Mis zapatos negros necesitan un arreglo de los tacones.",
+      "My black shoes need heel repairs.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3034,
+      "Así mato dos pájaros de un tiro.",
+      "That way I kill two birds with one stone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3036,
+      "No me gustan estas tazas, las de la mesa me gustan más.",
+      "I don't like these cups; I prefer those on the table.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3037,
+      "¿Tiene experiencia profesional?",
+      "Do you have professional experience?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3038,
+      "No tuve tiempo ni para ir de compras ni para despedirme de mi madre.",
+      "I had neither the time to go shopping, nor to say goodbye to my mother.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3039,
+      "Me gustaría probarme la falda azul rayada.",
+      "I would like to try the blue striped skirt.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3040,
+      "¿Cuánto se da de propina en España?",
+      "How much do you leave for a tip in Spain?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3041,
+      "¿Quién ha pintado este cuadro?",
+      "Who painted this painting?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3042,
+      "A esta hora hay un tráfico increíble.",
+      "At this hour, there is incredible traffic.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3043,
+      "Los hombres estamos acostumbrados a esperar a las mujeres.",
+      "We men are used to waiting for the women.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3045,
+      "Ahora tengo que marcharme, están llamando para mi vuelo.",
+      "Now I have to leave, they're calling for my flight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3046,
+      "Es argentino y da clases de tenis.",
+      "He's Argentinean and he gives tennis lessons.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3047,
+      "¿Podría explicarnos cómo funciona el lavavajillas?",
+      "Could you explain how the dishwasher works?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3048,
+      "Por favor, indíquemelo en el mapa.",
+      "Please, can you indicate this to me on the map?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3049,
+      "El grifo gotea.",
+      "The tap is running.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3050,
+      "Por favor, díganos dónde hay una tienda de comestibles.",
+      "Please tell us where there is a grocery store.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3051,
+      "Quiero recuperar mis objetos de valor.",
+      "I want to recover my valuables.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3052,
+      "Estoy embarazada de cuatro meses.",
+      "I am four months pregnant.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3053,
+      "Llevo marcapasos.",
+      "I've got a pacemaker.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3054,
+      "Quisiera pilas para este aparato.",
+      "I would like batteries for this device.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3055,
+      "Lavar, cortar y secar, por favor.",
+      "Cut, wash and dry, please.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3056,
+      "Necesitamos una ambulancia.",
+      "We need an ambulance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3058,
+      "Todas las mañanas y todas las noches le doy de comer a mi gato.",
+      "I feed my cat every morning and every evening.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3059,
+      "¿Podría repetirlo, por favor?",
+      "Could you please repeat that?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3060,
+      "¿Generalmente quién visita más a sus padres, los hijos o las hijas?",
+      "Generally, who visits their parents more, sons or daughters?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3061,
+      "Todo esfuerzo merece una recompensa.",
+      "Every effort deserves a reward.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3062,
+      "Cuesta una barbaridad.",
+      "It costs an arm and a leg.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3064,
+      "¿Por qué costó tanto establecer que la neurona era la unidad básica del tejido nervioso?",
+      "Why was it so hard to establish that the neuron is the most basic unit of nervous tissue?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3067,
+      "Necesito tu consejo.",
+      "I need your advice.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3069,
+      "Sin embargo, la cantante no reniega de sus orígenes.",
+      "However, the singer does not deny her ancestry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3070,
+      "Quien ríe último, ríe mejor.",
+      "He laughs best who laughs last.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3071,
+      "¿De dónde eres?",
+      "Where do you come from?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3072,
+      "Es perro viejo.",
+      "He's an old timer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3073,
+      "Ahí está la madre del cordero.",
+      "That's the snag.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3074,
+      "No le conozco.",
+      "I don't know him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3075,
+      "La palabra es plata y el silencio oro.",
+      "Speech is silver, but silence is golden.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3078,
+      "Más vale tarde que nunca.",
+      "Better late than never.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3081,
+      "De noche todos los gatos son pardos.",
+      "All cats are grey in the dark.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3083,
+      "Si no hay noticias, son buenas noticias.",
+      "No news is good news.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3084,
+      "Lo tienes bien merecido.",
+      "It serves you right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3086,
+      "Las paredes oyen.",
+      "The walls have ears.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3087,
+      "Está usted en su casa.",
+      "Make yourself at home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3088,
+      "Este es el chico en quien pienso.",
+      "This is the boy I think about.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3089,
+      "¿Cómo puedes tener un ordenador portátil y no un móvil?",
+      "How can you have a laptop and not a cell phone?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3090,
+      "Florencia es la ciudad más bonita de Italia.",
+      "Florence is the most beautiful city in Italy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3222,
+      "Si no me conocías así, entonces simplemente no me conocías.",
+      "If you didn't know me that way then you simply didn't know me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6144,
+      "¿Dónde vives?",
+      "Where do you live?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      7022,
+      "George es muy hablador.",
+      "George is quite talkative.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      7193,
+      "Este es el muñeco que fabricó ella misma.",
+      "This is a doll which she made herself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      9264,
+      "\"¿Ella es joven?\" \"Sí.\"",
+      "\"Is she young?\" \"Yes, she is.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      9468,
+      "Quiero ir al extranjero.",
+      "I want to go abroad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      9911,
+      "Prefiero quedarme aquí mejor.",
+      "I would rather stay here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      9912,
+      "Estoy muy ocupado últimamente.",
+      "I've been very busy lately.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      9913,
+      "Sé pelar una manzana.",
+      "I can peel an apple.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      9921,
+      "Ayer compré un libro.",
+      "I bought a book yesterday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      9922,
+      "Yukio Mishima se suicidó en 1970.",
+      "Yukio Mishima killed himself in 1970.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      10041,
+      "El público aplaudió a la actriz.",
+      "The audience applauded the actress.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      10177,
+      "En general a los chicos les gustan las chicas de cabello largo.",
+      "Generally speaking, boys like girls with long hair.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      10454,
+      "La escuela estaba de vacaciones por Navidad.",
+      "School has closed for the Christmas holidays.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      10466,
+      "Casi no queda vino.",
+      "There is little wine left.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      10576,
+      "Por cierto, ¿estás libre esta tarde?",
+      "By the way, are you free this afternoon?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      10673,
+      "Ese anciano cruzó la carretera con gran precaución.",
+      "The old man walked across the road carefully.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      10906,
+      "¿De verdad ocurrió ese accidente el año pasado?",
+      "Did the accident really come to pass last year?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      11030,
+      "Perdone que le moleste, ¿le importaría indicarme el camino hasta la estación?",
+      "I'm sorry to trouble you, but could you tell me the way to the station?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      11089,
+      "Ésta es la razón de que él lo hiciera.",
+      "This is the reason why he did it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      11586,
+      "Es extraño que las luces de la empresa estén encendidas a esta hora.",
+      "It's odd that there should be a light on in the office at this hour.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      11593,
+      "Ven aquí, John.",
+      "Come here, John.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      11720,
+      "Hemos gastado toda la crema.",
+      "We have run out of cream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      12761,
+      "Él huyó al verme.",
+      "He ran away at the sight of me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      12820,
+      "\"Mi padre no bebe alcohol.\" \"El mío tampoco.\"",
+      "\"My father doesn't drink.\" \"Neither does my father.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      12864,
+      "En mi barrio hay un gran supermercado.",
+      "There is a big supermarket in my neighborhood.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      12865,
+      "Australia es más pequeña que Sudamérica.",
+      "Australia is smaller than South America.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      13517,
+      "A este equipo lo dirige un buen entrenador.",
+      "This team is trained by a good coach.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      13798,
+      "¿Cuándo viste esa película?",
+      "When did you see the film?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      13955,
+      "Comprendo lo que usted dice, pero no puedo estar de acuerdo.",
+      "While I see what you say, I can't agree with you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      13966,
+      "\"¿Estás cansado?\" \"No, en absoluto.\"",
+      "\"Are you tired?\" \"No, not at all.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      14126,
+      "John se quedó en casa como le dijeron.",
+      "John stayed at home as he was told.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      14177,
+      "¿Cuánto costaría aproximadamente ir en taxi desde aquí?",
+      "About how much would a taxi be from here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      15019,
+      "\"Carretera en obras.\"",
+      "\"Road under Repair.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      15040,
+      "Sin duda debes de estar agotado después de trabajar todo el día.",
+      "You must be worn out after working all day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      18744,
+      "Por favor, mantente cercano.",
+      "Please stay within earshot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      39722,
+      "A un hombre cuya mujer está muerta, se llama un viudo.",
+      "A man whose wife is dead is called a widower.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      39723,
+      "A una mujer, cuyo marido está muerto, se le llama viuda.",
+      "A woman whose husband is dead is called a widow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      56697,
+      "Por favor échame una mano.",
+      "Please give me a hand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      56698,
+      "Estás despedido.",
+      "You're fired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      89323,
+      "\"¿No nos hemos encontrado antes?\", preguntó el estudiante.",
+      "\"Haven't we met somewhere before?\" asked the student.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      108878,
+      "Rodaron la película en un verdadero desierto.",
+      "They shot the film in an actual desert.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      119806,
+      "Es un libro acerca de las estrellas.",
+      "This is a book about stars.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      119848,
+      "¿Qué hacía tu madre cuando volviste a casa?",
+      "What was your mother doing when you returned home?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      119865,
+      "Él casó a su hija con un hombre rico.",
+      "He married his daughter to a rich man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      120041,
+      "Mi jefe rechazó el presupuesto para el nuevo proyecto.",
+      "My boss rejected the budget for the new project.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      120042,
+      "Llevaré a cabo este trabajo.",
+      "I will carry through the work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      120046,
+      "He visitado la tumba de mi padre.",
+      "I visited my father's grave.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      120047,
+      "Hemos alcanzado la cima de la montaña.",
+      "We reached the top of the mountain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      120051,
+      "La guerra es un crimen contra la humanidad.",
+      "War is a crime against humanity.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      120055,
+      "Mi tía tiene tres hijos.",
+      "My aunt has three children.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      120060,
+      "Intentaron asesinar al presidente.",
+      "They attempted to assassinate the president.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      120062,
+      "Se fue sin despedirse.",
+      "He left without saying goodbye.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      126566,
+      "No sé dónde vive.",
+      "I don't know where he lives.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      126584,
+      "Cuando vi el dibujo, me acordé de la historia.",
+      "When I saw the picture, I remembered the story.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      126587,
+      "No puedes aparcar tu coche aquí.",
+      "You cannot park your car here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      127380,
+      "Me despierto habitualmente a las seis.",
+      "I usually wake up at six.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      127398,
+      "La imaginación afecta a todos los aspectos de nuestra vida.",
+      "Imagination affects every aspect of our lives.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      127399,
+      "—¿Cómo te sientes? —preguntó él.",
+      "\"How do you feel?\" he inquired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      135771,
+      "Depende de a lo que te refieras con \"creer\" en Dios.",
+      "It depends what you mean by \"believe\" in God.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      135772,
+      "Él estaría contento de escuchar eso.",
+      "He would be glad to hear that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      135779,
+      "Estamos preocupados por el abuelito y la abuelita.",
+      "We're worried about Grandma and Grandpa.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      135780,
+      "No tenemos clase hoy.",
+      "We have no school today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      135781,
+      "Mi reloj necesita una reparación.",
+      "My watch needs mending.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      135794,
+      "Ken me batió al ajedrez.",
+      "Ken beat me at chess.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      135806,
+      "Yamamoto también es uno de mis amigos.",
+      "Yamamoto is one of my friends too.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      135896,
+      "El próximo domingo iremos a visitar a nuestra tía.",
+      "We are going to visit our aunt next Sunday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      135987,
+      "\"¿Está ella leyendo un libro?\" \"Sí.\"",
+      "\"Is she reading a book?\" \"Yes, she is.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136209,
+      "¡Feliz Año Nuevo!",
+      "Happy New Year!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      138640,
+      "Sean tan amables de abstenerse de fumar aquí.",
+      "Please refrain from smoking cigarettes here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      138817,
+      "Es peligroso telefonear y conducir a la vez.",
+      "It's dangerous to talk on the phone and drive at the same time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      139495,
+      "Los españoles tienen dos apellidos.",
+      "Spaniards have two surnames.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      139496,
+      "Raúl no se sabe divertir sin los amigos.",
+      "Raúl can't have fun without his friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      139497,
+      "Rosa Montero es una mujer extraordinaria.",
+      "Rosa Montero is an extraordinary woman.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      139501,
+      "Rubén es padre de tres hijos.",
+      "Rubén is the father of three children.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180258,
+      "Tom es muy alto, así que lo identificarás enseguida.",
+      "You can easily identify Tom because he is very tall.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180324,
+      "—Vamos —me dijo él.",
+      "\"Let's go,\" he said to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180469,
+      "Una vida sin amor no tiene ningún sentido.",
+      "Life without love is just totally pointless.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180515,
+      "No tenéis nada que hacer excepto confiar el uno en el otro.",
+      "All you can do is trust one another.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180517,
+      "\"Una piedra rodante no junta musgo\" es un refrán.",
+      "\"A rolling stone gathers no moss\" is a proverb.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180518,
+      "Debemos aprender a vivir juntos como hermanos, o pereceremos juntos como tontos.",
+      "We must learn to live together as brothers, or we will perish together as fools.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180519,
+      "Eh... ¿Cómo está marchando eso?",
+      "Uh... How's that working?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180520,
+      "Su comunicación podría ser mucho más compleja de lo que pensamos.",
+      "Their communication may be much more complex than we thought.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180521,
+      "\"Eso es muy amable de tu parte\", respondió Willie.",
+      "\"That's very nice of you,\" Willie answered.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180523,
+      "El comunismo nunca será alcanzado mientras yo viva.",
+      "Communism will never be reached in my lifetime.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180524,
+      "El centeno fue llamado el grano de la pobreza.",
+      "Rye was called the grain of poverty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180546,
+      "Pon el mazo de cartas sobre la mesa de roble.",
+      "Place the deck of cards on the oaken table.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180548,
+      "Disculpe, permítame señalar tres errores que hay en el artículo de más arriba.",
+      "Excuse me; allow me to point out three errors in the above article.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180550,
+      "Es difícil mantener una conversación con alguien que sólo dice \"sí\" y \"no\".",
+      "It is difficult to keep up a conversation with someone who only says \"yes\" and \"no\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180551,
+      "Es bastante difícil dominar el francés en 2, 3 años.",
+      "It's quite difficult to master French in 2 or 3 years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180552,
+      "Sería divertido ver cómo las cosas cambian a través de los años.",
+      "It would be fun to see how things change over the years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180553,
+      "Eso es más bien inesperado.",
+      "That is rather unexpected.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180554,
+      "Me tomó más de dos horas traducir unas pocas páginas en inglés.",
+      "It took me more than two hours to translate a few pages of English.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180563,
+      "Me has abierto los ojos a cómo es cuando todo está bien.",
+      "You opened up my eyes to what it's like when everything is right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180564,
+      "Estás a mi lado, ahora todo está bien.",
+      "You're by my side; everything's fine now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180565,
+      "¡Deja ya de pedirme bebidas! ¿Por qué no te las pagas tú?",
+      "Stop asking me for a drink! Go get it yourself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180566,
+      "Realmente necesito golpear a alguien.",
+      "I really need to hit somebody.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180567,
+      "Mis padres siguen discutiendo por estupideces. ¡Es tan molesto!",
+      "My parents keep arguing about stupid things. It's so annoying!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180570,
+      "Odio a esas arañas, siempre están ahí para sacarme de quicio cuando hago limpieza.",
+      "I hate those spiders. They're always there to freak me out when I'm cleaning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180701,
+      "Me gusta viajar.",
+      "I like traveling.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180703,
+      "No tengo suficiente dinero para mi viaje.",
+      "I am short of money for my trip.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180709,
+      "He ayudado a mis padres con las tareas domésticas.",
+      "I helped my parents with the housework.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180713,
+      "Yo vivo con mis padres.",
+      "I live with my parents.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180721,
+      "¿Cuál es su nombre?",
+      "What is your name?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      181003,
+      "¡Qué irritante... Ahora me da dolor de cabeza cada vez que uso el computador!",
+      "So annoying... Now I get a headache whenever I use the computer!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      181004,
+      "Es solitario en la silla desde que el caballo murió.",
+      "It's lonely in the saddle since the horse died.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      181007,
+      "¿Y si dieras un discurso y nadie viniera?",
+      "What if you gave a speech and nobody came?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      181008,
+      "Los seleccionados tendrán que enfrentar extensas pruebas médicas y psicológicas.",
+      "Those selected will have to face extensive medical and psychological tests.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      181220,
+      "Quien calla otorga.",
+      "Silence gives consent.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      181221,
+      "No entiendo el alemán.",
+      "I don't understand German.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      181264,
+      "¿Dónde habías estado hasta ahora?",
+      "Where have you been?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      236588,
+      "Soy Paul, tu compañero de habitación.",
+      "I'm your flatmate Paul.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      236876,
+      "Su asiento a bordo era del lado del pasillo.",
+      "His seat in the plane was on the aisle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      267622,
+      "Las novelas no se leen tanto como se solía.",
+      "Novels aren't being read as much as they used to be.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329725,
+      "De tal palo, tal astilla.",
+      "Like father, like son.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329726,
+      "El coche se estrelló contra la pared.",
+      "The car crashed into the wall.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329727,
+      "No es del todo exacto.",
+      "It isn't totally exact.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329728,
+      "A veces los críticos no saben lo que critican.",
+      "Sometimes critics don't know what they criticise.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329729,
+      "¿Dónde están mis gafas?",
+      "Where are my glasses?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329730,
+      "¡Mira hacia atrás!",
+      "Look back!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329731,
+      "Será fácil acabar este trabajo antes del martes.",
+      "Finishing the job by Tuesday will be a piece of cake.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329732,
+      "Pero sé cocinar bien.",
+      "But I am able to cook well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329733,
+      "Tienes muy buen aspecto.",
+      "You're looking very well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329734,
+      "Me arrepiento de lo que hice.",
+      "I'm sorry for what I have done.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329735,
+      "He utilizado mapas durante mi viaje.",
+      "I made use of the maps during my journey.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329736,
+      "Paco dibuja panoramas de ciudades.",
+      "Paco draws cityscapes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329737,
+      "No se ganó Zamora en una hora.",
+      "Rome wasn't built in a day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329738,
+      "Le gusta viajar. A mí me gusta también.",
+      "He likes traveling and so do I.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329739,
+      "No tenían nada que comer.",
+      "They had no food.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329740,
+      "Felicitaciones por su victoria en el torneo.",
+      "Let me congratulate you on your victory in the tournament.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329741,
+      "Thomas Edison inventó la bombilla.",
+      "Thomas Edison invented the light bulb.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329742,
+      "Thomas salió apresurado para llegar a tiempo al tren.",
+      "Thomas hurried away so as to be in time for the train.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329761,
+      "En España existe democracia desde 1975.",
+      "Spain has been a democracy since 1975.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329762,
+      "Iremos a visitarlos pronto.",
+      "We will visit them soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329763,
+      "Su cara estaba pálida.",
+      "Her face was the color of chalk.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329764,
+      "El deporte es bueno para la salud.",
+      "Sport is good for your health.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329765,
+      "Ellos repudiaron a su hijo.",
+      "They renounced their son.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329766,
+      "El descanso es desde las 10:40h hasta las 11h.",
+      "We have a break from 10:40 to 11:00.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329767,
+      "Está abierto de 10h a 6h durante todo el año.",
+      "It's open ten to six daily throughout the year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329768,
+      "Son las diez en punto.",
+      "It's ten o'clock sharp.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329769,
+      "Terminamos el trabajo un poco antes de las diez.",
+      "We got through the work just before ten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329770,
+      "Ven a las diez en punto.",
+      "Come at ten o'clock sharp.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329771,
+      "Tenía un compromiso previo a las diez.",
+      "I have a previous engagement at ten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329772,
+      "Volveré a las diez.",
+      "I'll be back at ten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329773,
+      "Parte de Osaka hacia Tokio a las diez.",
+      "He leaves Osaka for Tokyo at ten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329774,
+      "Estaré aquí hasta las diez.",
+      "I'll stay here until ten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329775,
+      "Debes volver antes de las diez.",
+      "You must be back by 10 o'clock.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329776,
+      "Si vuelves antes de las diez, puedes ir al baile.",
+      "On condition you are back by ten o'clock, you may go to the dance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329777,
+      "El Sr. Jones nació en los Estados Unidos.",
+      "Mr. Jones was born in the United States.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329778,
+      "¿Está el Sr. Jones en la oficina?",
+      "Is Mr Jones in the office?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329779,
+      "Si no es molestia, por favor.",
+      "Only if it's not too much trouble.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329780,
+      "A quien vi esta mañana en la calle es a George.",
+      "It was George that I met in the street this morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329781,
+      "La información que me diste no me es de ayuda.",
+      "The information you gave me is of little use.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329782,
+      "Jugar a las cartas es divertido.",
+      "It is fun to play cards.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329783,
+      "Tanto Jesús como sus discípulos fueron invitados a aquella boda.",
+      "And Jesus and his disciples had also been invited to the wedding.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329784,
+      "Varios periódicos publicaron esa historia.",
+      "Several newspapers published the story.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329785,
+      "Numerosas personas murieron por la explosión.",
+      "A lot of people were killed by the blast.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329786,
+      "Ella sabía leer a los 4 años de edad.",
+      "She could read when she was four.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329787,
+      "Montones de estrellas brillan en el cielo.",
+      "Many stars are twinkling in the sky.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329788,
+      "Él devolvió al banco su deuda.",
+      "He paid his loan back to the bank.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329789,
+      "Para muchas mujeres, el amor es lo primero.",
+      "With many women, love always comes first.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329790,
+      "No tengo ganas de estudiar.",
+      "I don't feel like studying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329813,
+      "Robert nunca se ha retrasado a una reunión.",
+      "Robert has not yet been late for a meeting.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329814,
+      "Me gusta aquella ropa más que esta.",
+      "I like that dress better than this one.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329815,
+      "Ese plan avanza muy despacio.",
+      "That project is proceeding slowly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329816,
+      "No está lejos de París.",
+      "It is not far to Paris.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329817,
+      "La mayoría de los fallecidos a causa del tabaco no eran fumadores empedernidos.",
+      "Most people killed by smoking were not heavy smokers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329818,
+      "La leche se procesa para hacer mantequilla o queso.",
+      "Milk is made into butter and cheese.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329819,
+      "Seguramente él me llamará por teléfono esta noche.",
+      "Surely he'll phone me tonight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329820,
+      "El color que me encanta es el rojo.",
+      "My favorite color is red.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329821,
+      "No estoy de acuerdo con que una mujer joven vaya allí sola.",
+      "I don't agree to a young lady going there alone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329822,
+      "Él trabajó con más entusiasmo que nunca.",
+      "He worked harder than ever.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329823,
+      "Leer crítica literaria es muy útil para comprender la literatura.",
+      "Reading literary criticism is very helpful to understanding literature.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329824,
+      "Éste es el tren con destino a Nueva York.",
+      "This is the train for New York.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329826,
+      "¿Cuándo me podrán devolver esto?",
+      "When will this be returned to me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329827,
+      "Si no tuviera tu apoyo, habría abandonado ese plan.",
+      "Without your encouragement, I should have given up the plan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329828,
+      "Allí venden numerosos productos variados y de alimentación.",
+      "They sell many types of food and grocery products.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329829,
+      "Tras poner el despertador para sonar a las 7, ella se fue a dormir.",
+      "She went to bed, having set the alarm for seven.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329830,
+      "No hay nada que temer.",
+      "There's nothing to be afraid of.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329831,
+      "Hoy no hace calor especialmente.",
+      "It is not especially hot today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329832,
+      "Este fluido pegajoso sirvió como sustituto de adhesivo.",
+      "This sticky liquid can be substituted for glue.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329833,
+      "Este reloj no funciona.",
+      "This clock isn't working.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329834,
+      "En este jardín hay muchas rosas.",
+      "There are a lot of roses in this garden.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329835,
+      "Este sombrero no me queda bien.",
+      "This hat doesn't fit me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329836,
+      "Esta es la casa donde yo vivía de niño.",
+      "This is the house where I lived when I was a child.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329837,
+      "El ordenador está a la izquierda de ella.",
+      "The computer is placed to the left of the women.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329838,
+      "Él está deseando ir contigo.",
+      "He is anxious to go with you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329839,
+      "Johnny le propuso matrimonio a Alice, y ella aceptó.",
+      "Johnny proposed to Alice and she accepted.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329840,
+      "Soy Susan Greene.",
+      "I'm Susan Greene.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329841,
+      "Steve, tú eres el benjamín de la familia, ¿no?",
+      "Steve, I heard you were the baby of the family.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329842,
+      "¿Puede pasarme con el Sr. Smith?",
+      "Will you please connect me with Mr Smith?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329843,
+      "Esa revista se publica dos veces al mes.",
+      "The magazine is issued twice a month.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329844,
+      "Hay rumores de que encontraron oro en ese valle.",
+      "There is a rumor that gold has been found in the valley.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329845,
+      "Como no había taxis, volvimos caminando.",
+      "There being no taxis available, we walked home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329846,
+      "Tom tratará de hacer algo sobre ese asunto.",
+      "Tom is going to do something about it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329847,
+      "Él no pudo salir debido a una terrible tormenta.",
+      "He could not go out because of a bad storm.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329848,
+      "Una botella de vino, por favor.",
+      "Give me a bottle of wine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329849,
+      "Todos llaman \"Tora\" a ese gatito.",
+      "Everybody calls the small cat Tora.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329850,
+      "Finalmente él se decidió a proponerle matrimonio a ella.",
+      "At long last he made up his mind to propose to her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329852,
+      "Derrotamos al enemigo.",
+      "We defeated the enemy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329853,
+      "Enero es el primer mes del año.",
+      "January is the first month of the year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329854,
+      "Como llovió, no fuimos de picnic.",
+      "Since it rained, we did not go on a picnic.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329855,
+      "¿Vas progresando en tus estudios de inglés?",
+      "How are you getting along with your English study?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329856,
+      "Al llegar a la estación, telefoneé a mi amigo.",
+      "On arriving at the station, I called a friend of mine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329857,
+      "En épocas pasadas, las cosas eran distintas.",
+      "In days gone by, things were different.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329858,
+      "Parece que no queda dinero.",
+      "It seems like there's no money left.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329859,
+      "La cuerda se rompió al tensarse demasiado.",
+      "The rope broke under the strain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329861,
+      "Ya te encontré.",
+      "I found you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329862,
+      "Guárdeme un asiento, por favor.",
+      "Please save my place.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329863,
+      "La primera en venir fue Jane.",
+      "It was Jane who came first.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329864,
+      "Ayer jugamos al béisbol.",
+      "We played baseball yesterday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329865,
+      "Comimos filete y bebimos vino.",
+      "We ate steak and drank wine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329866,
+      "Llevamos tres años estudiando inglés.",
+      "We have been studying English for three years now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329867,
+      "Nosotros creemos en Dios.",
+      "We believe in God.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329868,
+      "Compré chocolate para Jim.",
+      "I bought the chocolate for Jim.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329869,
+      "Siento compasión por las personas con esa enfermedad.",
+      "I feel sympathy for people with that disease.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329870,
+      "Tengo una bicicleta.",
+      "I have a bicycle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329871,
+      "No fui porque estaba enfermo.",
+      "Because I was sick, I didn't go.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329872,
+      "Tengo mala vista.",
+      "I have weak sight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329873,
+      "El presidente abandonó esa idea por no ser realista.",
+      "The president gave up the idea because it was not practical.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329874,
+      "Había como mínimo cinco pasajeros a bordo del tren.",
+      "There were no fewer than five passengers on the train.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329875,
+      "No olvides pegar el sello a la carta.",
+      "Don't forget to put a stamp on your letter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329877,
+      "Firme al final del documento.",
+      "Sign your name at the end of the paper.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329878,
+      "Se oyó un sonido en el dormitorio.",
+      "I heard a noise in the bedroom.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329879,
+      "Merece la pena ir al nuevo museo.",
+      "The new museum is worth visiting.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329880,
+      "Una hora después, su fiebre era aún más alta.",
+      "Her fever was still higher an hour later.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329881,
+      "Ella me dio mucha comida.",
+      "She gave me plenty to eat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329882,
+      "Ella no sólo es guapa, sino también amable.",
+      "She is not only pretty, but also kind.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329884,
+      "Vayamos en tren.",
+      "Let's take a train.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329885,
+      "No cuelgue y espere un momento, por favor.",
+      "Hold the line, please.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329886,
+      "La esclavitud está abolida en casi todas las regiones del mundo.",
+      "Slavery has been abolished in most parts of the world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329887,
+      "Él cuenta con no poca experiencia.",
+      "He has not a little experience.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329888,
+      "El asunto de su propuesta está en consideración.",
+      "The proposal he made yesterday is now under consideration.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329889,
+      "Él tiene dos gatos.",
+      "He keeps two cats.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329890,
+      "Él era sospechoso de ser un espía.",
+      "He was under suspicion of being a spy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329891,
+      "Él tiene mucho dinero, pero casi ningún amigo.",
+      "He has much money but few friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329892,
+      "Él tiene unos ingresos mensuales de 2000 dólares.",
+      "He has a monthly income of 2,000 dollars.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329893,
+      "Hoy no me viene bien.",
+      "Today is not good for me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329894,
+      "El otro día su madre falleció en el hospital.",
+      "The other day her mother passed away in the hospital.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329895,
+      "Él es poco hablador.",
+      "He is a man of few words.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329896,
+      "¿Dónde está corriendo él ahora?",
+      "Where is he running now?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329897,
+      "Él vino a casa con el pretexto de verme.",
+      "He came to my house on the pretext of seeing me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329898,
+      "Él la acusó de haberle mentido.",
+      "He accused her of having lied to him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329899,
+      "Le dieron gracias a Dios.",
+      "They thanked God.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329900,
+      "Suelo oírla tocar el piano.",
+      "I often hear her play the piano.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329910,
+      "Lo conozco.",
+      "I know him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329911,
+      "Me las apañé para llegar a tiempo.",
+      "I managed to get there in time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329912,
+      "Mañana es mi cumpleaños, y cumpliré 17.",
+      "Tomorrow is my birthday and I will be seventeen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329913,
+      "Aquel profesor tiene habilidad para tratar a los alumnos.",
+      "The teacher handles his pupils well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329914,
+      "Sea como sea, mañana toma ese tren.",
+      "In any case, catch the train tomorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329915,
+      "No, aún no lo he escrito.",
+      "No, I haven't written it yet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329916,
+      "Merece la pena leer aquel libro.",
+      "That book is worth reading.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329917,
+      "Estas hamburguesas están más ricas que las de aquel local.",
+      "This store's hamburgers taste better than that one's.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329918,
+      "Él es muy rápido corriendo.",
+      "He can run so fast!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329919,
+      "¿Quién es él?",
+      "Who is he?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329920,
+      "¿Sabes por qué dejaron de hablar?",
+      "Do you know why they stopped talking?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329921,
+      "Empezaron a investigar sobre ese problema.",
+      "They began to look into the problem.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329922,
+      "Ella parece poseída por un espíritu maligno.",
+      "She seems to be possessed by an evil spirit.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329923,
+      "Ella decidió dejar el trabajo.",
+      "She decided to resign her job.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329924,
+      "Ella abre la ventana.",
+      "She opens the window.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329925,
+      "Ella pasa las tardes de los sábados jugando al tenis.",
+      "She spends every Saturday afternoon playing tennis.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329926,
+      "Mi padre suele ayudarme con los deberes.",
+      "Father often helps me with my homework.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329927,
+      "Venga a ayudarnos, por favor.",
+      "Come and help us.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329928,
+      "Él llevaba un abrigo azul.",
+      "He had a blue jacket on.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329929,
+      "Él volvió a casa tras mucho tiempo.",
+      "He returned home after a long absence.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329930,
+      "Él es científico a la vez que músico.",
+      "He is a scientist and musician.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329931,
+      "Él golpeó la puerta muchas veces, pero no hubo respuesta.",
+      "He knocked at the door again and again, but there was no answer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329932,
+      "Él se esforzó todo lo que pudo para detener esa reforma.",
+      "He made great efforts to stop the reform as best he could.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329933,
+      "Él tiene unos 40 años.",
+      "He is about forty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329934,
+      "Estoy de acuerdo con la mayor parte de lo que él dijo.",
+      "For the most part, I agree with what he said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329935,
+      "Su bolsa está aquí, así que no puede haberse ido a la escuela aún.",
+      "His bag is right here, so he cannot have gone to school yet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329936,
+      "No es importante que él venga o no.",
+      "It doesn't matter whether he comes or not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329937,
+      "No sé cuándo vendrá él.",
+      "I don't know when he will come.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329938,
+      "Siento como si hubieran pasado años desde la mañana del domingo.",
+      "It seems like years since Sunday morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329939,
+      "Muchos jóvenes murieron por la democracia durante esa guerra.",
+      "Many young men died in the cause of democracy during the war.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329940,
+      "Pongámosle ese trabajo a mi hijo.",
+      "My son shall do the work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329941,
+      "Tras la guerra, Gran Bretaña tenía numerosas colonias.",
+      "After the war, Britain had many colonies.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329942,
+      "El bebé empezó a llorar.",
+      "The baby started to cry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329943,
+      "Jugamos según las nuevas reglas.",
+      "We played the game in accordance with the new rules.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329944,
+      "Mi jefe me invitó a cenar.",
+      "My boss invited me to dinner.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329945,
+      "Me arrepiento de haberle dicho eso al profesor.",
+      "I regret having said such a thing to my teacher.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329946,
+      "Estaba acostumbrado al calor.",
+      "I was used to the heat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329947,
+      "Tengo intención de ir a Izu durante el fin de semana.",
+      "I'm going to Izu over the weekend.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329948,
+      "Oí cómo llamaban mi nombre.",
+      "I heard my name called.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329949,
+      "Voy a la escuela porque quiero aprender.",
+      "I go to school because I want to learn.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329950,
+      "Sé que el dinero no lo es todo.",
+      "I know that money isn't everything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329951,
+      "Procuro levantarme a las seis.",
+      "I make it a rule to get up at six.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329952,
+      "Mi bicicleta necesita una reparación.",
+      "My bicycle needs fixing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329953,
+      "Estuvimos esperándote un día entero.",
+      "We waited for you all day long.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329954,
+      "En nuestra clase hay 25 chicos y 20 chicas.",
+      "Our class has twenty-five boys and twenty girls.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329955,
+      "Ojalá no nos salga nada mal esta vez.",
+      "I just hope nothing goes wrong this time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329956,
+      "Esta semana hay tres exámenes parciales.",
+      "This week I had three midterms.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329957,
+      "Ponme un poco de brandy en el té rojo.",
+      "Put a dash of brandy in my tea.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329958,
+      "El banco tiene una hipoteca sobre su edificio.",
+      "The bank holds a mortgage on his building.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329959,
+      "Cuando venga por aquí cerca, pase a visitarnos.",
+      "Please drop in when you happen to be in the neighborhood.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329960,
+      "Aquí hay un libro.",
+      "Here is a book.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329961,
+      "Ken tiene muchos más libros que tú.",
+      "Ken has many more books than you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329962,
+      "Si encontráis cosas que os interesen mutuamente, podréis llevaros bien.",
+      "Find mutual interests, and you will get along with each other.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329963,
+      "Este invierno nevó mucho.",
+      "We have had a lot of snow this winter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329964,
+      "Este es un libro tremendamente viejo.",
+      "This is a very old book.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329965,
+      "Vaya a buscar un médico inmediatamente, por favor.",
+      "Send for a doctor at once.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329966,
+      "Ese grupo se compone de seis miembros.",
+      "The group is made up of six members.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329967,
+      "No merece la pena reparar ese coche.",
+      "The car isn't worth repairing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329968,
+      "Ese aeropuerto está en la Bahía de Osaka.",
+      "The airport is in Osaka Bay.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329969,
+      "Eso lo dejé metido en el cajón.",
+      "I put it in the drawer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329970,
+      "Es posible que eso sea cierto.",
+      "It may be true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329971,
+      "Pero no es necesario quedarse hasta el final.",
+      "But you don't have to stay to the end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329972,
+      "No consigo entender eso de ninguna manera.",
+      "I cannot understand it for the life of me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329973,
+      "La pizza es mi comida favorita.",
+      "Pizza is my favorite food.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329974,
+      "¿Te gusta el béisbol, Bin?",
+      "Do you like baseball, Bin?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329975,
+      "Es posible que el partido de fútbol se suspenda a causa de la lluvia.",
+      "The football game might be called off on account of rain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329976,
+      "Oiga, ¿me pasa con el Sr. Johnson, por favor?",
+      "Hello. May I speak to Mr Johnson, please?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329977,
+      "Si me retrasara, no me esperes.",
+      "In case I am late, you don't have to wait for me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329978,
+      "Ojalá tuviera alas para volar, y poder ir a rescatarla.",
+      "If I had wings to fly, I would have gone to save her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329979,
+      "El hijo del gran actor se convirtió en buen actor con su propio esfuerzo.",
+      "The son of a great actor became a good actor in his own right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329980,
+      "No puedo levantar mi brazo derecho.",
+      "I can't lift my right arm.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329981,
+      "Se pensaba que los viajes espaciales eran imposibles.",
+      "Space travel was thought to be impossible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329982,
+      "Déjeme en la estación, por favor.",
+      "Please drop me off at the station.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329983,
+      "Comamos mientras esté caliente.",
+      "Let's eat while the food is warm.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329985,
+      "Como hacía mucho calor, fuimos a bañarnos.",
+      "It was so hot that we went swimming.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329986,
+      "Hay una manzana sobre el pupitre.",
+      "There is an apple on the desk.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329987,
+      "Tienes que actuar según te indique el director.",
+      "You must act under the leadership of your supervisor.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329988,
+      "Los estudiantes son formales en su mayoría.",
+      "The students are for the most part diligent.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329989,
+      "La casa de la esquina es la nuestra.",
+      "The house on the corner is ours.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329990,
+      "En general, los japoneses son conservadores.",
+      "On the whole, the Japanese are conservative.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329991,
+      "Con ese trabajo tuvimos pérdidas.",
+      "We lost on that job.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329993,
+      "Véase arriba.",
+      "See above.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329994,
+      "¿Vienes a ver una película conmigo?",
+      "Why don't you come to the movies with me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329995,
+      "Ella dice ser la mujer más amable del mundo.",
+      "She says she's the nicest woman in the world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329996,
+      "Paseo todos los días, excepto cuando llueve.",
+      "I take a walk every day except when it rains.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329997,
+      "Algún día mi sueño se hará realidad.",
+      "Some day my dream will come true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329998,
+      "Esa casa se quemó por completo en un incendio.",
+      "The house was altogether destroyed by the fire.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      329999,
+      "Cantemos esa canción en inglés.",
+      "Let's sing the song in English.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330000,
+      "Corre lo más rápido que puedas.",
+      "Run as fast as you can.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330001,
+      "Tom no es igual de perseverante que Bill.",
+      "Tom is no more hardworking than Bill is.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330003,
+      "Hablamos durante un momento.",
+      "We talked to each other for a while.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330004,
+      "¿Qué opina del arte contemporáneo?",
+      "What do you think of modern art?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330005,
+      "Todos estamos unidos por la amistad.",
+      "We're all linked in friendship.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330006,
+      "Él me retuvo a toda costa para que me quedara un poco más.",
+      "He pressed me to stay a little longer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330007,
+      "Él me dio una palmada en el hombro.",
+      "He tapped me on the shoulder.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330008,
+      "No puede ser que lo haya escrito ella misma.",
+      "She can't have written it herself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330009,
+      "Ella tenía el cabello largo y rubio.",
+      "She had long blond hair.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330010,
+      "Mi padre acaba de volver a casa.",
+      "My father has just come home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330011,
+      "La cuestión es dónde comprar ese libro.",
+      "The question is where to buy the book.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330019,
+      "\"¿Ella tiene perro?\" \"No.\"",
+      "\"Does she have a dog?\" \"No, she doesn't.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330020,
+      "Me hicieron esperar cerca de 30 minutos.",
+      "I was kept waiting for nearly half an hour.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330021,
+      "Seguro que mañana hará buen tiempo.",
+      "It will be fine tomorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330022,
+      "En el alfabeto, la \"A\" viene antes que la \"B\".",
+      "'A' comes before 'B' in the alphabet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330023,
+      "Mi tío me compró un reloj, que es muy exacto.",
+      "My uncle bought me a watch, which keeps good time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330024,
+      "Escriba aquí, por favor.",
+      "Write it down here, please.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330025,
+      "Jane es una chica terriblemente atractiva.",
+      "Jane is a most charming girl.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330026,
+      "Jane llevaba un lazo amarillo en el pelo.",
+      "Jane had a yellow ribbon in her hair.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330027,
+      "Esa noche hacía mucho frío.",
+      "The night was so cold.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330028,
+      "¿Dónde está París?",
+      "Where is Paris?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330029,
+      "Me gustaría charlar contigo por e-mail.",
+      "I would like to chat with you by e-mail.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330030,
+      "Me he dejado olvidado el mechero en algún sitio y no lo encuentro.",
+      "I put my lighter down somewhere and now I can't find it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330031,
+      "El médico me dijo que dejara el tabaco.",
+      "My doctor advised me to give up smoking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330032,
+      "Decidí trabajar con todo el alma.",
+      "I decided that I was going to work as hard as I can.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330033,
+      "¿De qué es abreviatura esto?",
+      "What is this the abbreviation for?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330034,
+      "Nuestro encuentro fue totalmente casual.",
+      "Our meeting was just an accident.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330035,
+      "Nademos un poco por la tarde.",
+      "Let's have a swim in the afternoon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330036,
+      "Me di cuenta de que esa caja estaba vacía.",
+      "I realized that that box was empty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330037,
+      "Mejor te llevo hasta tu casa en coche.",
+      "I'd better drive you home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330038,
+      "Probé el sabor del alcohol a los 16 años.",
+      "I tasted the flavor of alcohol at sixteen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330039,
+      "Odio que me hagan esperar mucho tiempo.",
+      "I don't like to be kept waiting for a long time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330040,
+      "La verdad es que es totalmente como tú dices.",
+      "In fact, you are quite right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330041,
+      "La primera edición se publicó hace diez años.",
+      "The first edition was published ten years ago.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330042,
+      "Una mujer me preguntó por una calle.",
+      "A woman asked me for directions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330044,
+      "El bebé dejó de llorar.",
+      "The baby stopped crying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330045,
+      "El profesor tiene el triple de libros que yo.",
+      "The teacher has three times as many books as I do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330046,
+      "Hay un poco de dinero en la bolsa.",
+      "There is a little money in the bag.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330047,
+      "Comencemos desde la lección 3.",
+      "Let's begin with Lesson 3.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330048,
+      "¿Ha terminado con el teléfono?",
+      "Are you through with the phone?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330049,
+      "La vista nocturna de Tokio es magnífica.",
+      "The night view of Tokyo is wonderful.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330050,
+      "Él se metió en el agua antes que yo.",
+      "He went into the water before me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330051,
+      "Lo vi correr.",
+      "I saw him running.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330052,
+      "Lo obligaron a hacerlo así.",
+      "He was made to do so.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330053,
+      "Agotó toda su energía en ese trabajo.",
+      "The task absorbed all his energies.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330054,
+      "Pasé muchas horas leyendo libros.",
+      "I spent hours reading books.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330055,
+      "Parece que ella viene.",
+      "She is likely to come.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330056,
+      "¿Tú sabes por qué razón está ella tan enfadada?",
+      "Do you know the reason why she is so angry?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330057,
+      "Ella encerró al niño en la habitación hasta que parara de llorar.",
+      "She shut the child in his room until he stopped crying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330058,
+      "Él apagó la luz y se acostó.",
+      "He turned off the light and he went to bed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330059,
+      "Llevó a cabo su propio plan.",
+      "He carried out his plan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330060,
+      "No pude contener mi alegría.",
+      "I could hardly contain myself for joy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330061,
+      "A causa de la lluvia, el picnic se celebró en el gimnasio.",
+      "The picnic was held in the gym on account of the rain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330062,
+      "¿Se puede adquirir ese libro en la librería de Akita?",
+      "Is it possible to buy the book at the bookstore in Akita?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330063,
+      "Estábamos todos comiendo agradablemente.",
+      "All of us were happy at the table.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330064,
+      "Se hizo rico gracias a los terrenos.",
+      "Land made him a rich man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330065,
+      "Ella tiene aptitudes de nacimiento como artista.",
+      "She is artistic by nature.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330066,
+      "Hay personas que se bañan todos los días, y personas que no.",
+      "Some people take a bath every day and others don't.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330067,
+      "He hecho negocios con esta tienda durante muchos años.",
+      "I've dealt with this store for years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330068,
+      "Las apariencias de las personas engañan.",
+      "Men are not always what they seem to be.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330069,
+      "Ese nuevo país está bajo la influencia económica de Japón.",
+      "The new nation is under the economic influence of Japan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330070,
+      "\"¿A qué hora volviste?\" \"Anteayer.\"",
+      "\"When did you return?\" \"I came back the day before yesterday.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330071,
+      "Espero respuesta de usted.",
+      "I have been hoping to hear from you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330072,
+      "Este coche es mejor comparado con aquel.",
+      "This car is better as compared with that one.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330073,
+      "Estoy harto de este mal tiempo.",
+      "I'm fed up with this wet weather.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330074,
+      "Por este camino siempre pasan muchos coches.",
+      "There are always a lot of vehicles on this road.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330075,
+      "Por fin el autobús hizo una parada.",
+      "At last, the bus stopped.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330076,
+      "El rosbif lleva normalmente pudin de Yorkshire.",
+      "Roast beef is usually accompanied by Yorkshire pudding.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330077,
+      "Nosotros los alemanes tememos a Dios, pero a nada más en este mundo.",
+      "We Germans fear God, but nothing else in the world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330078,
+      "No sé qué ocurrirá a partir de ahora.",
+      "You never can tell what is going to happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330079,
+      "Yo leí 60 páginas, mientras que él apenas leyó 10.",
+      "I have read sixty pages, while he has read only ten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330080,
+      "Les expliqué las reglas del juego.",
+      "I explained the rules of the game to them.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330081,
+      "Fuimos a la montaña a esquiar.",
+      "We went to the mountain to ski.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330082,
+      "Él me mintió.",
+      "He lied to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330083,
+      "Él no sabe nadar en absoluto, pero esquiando es el número uno.",
+      "He can't swim at all, but when it comes to skiing, he is the best.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330084,
+      "Ya la había conocido.",
+      "I have seen her before.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330085,
+      "La historia se ponía más y más interesante.",
+      "The story got more and more exciting.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330086,
+      "Cámbiemelo por otro, por favor.",
+      "Could you exchange it with another one?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330087,
+      "El sueño es el mayor de los ladrones. Nos roba la mitad de la vida.",
+      "Sleep is the greatest thief, for it steals half one's life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330088,
+      "Tienes que jurar que cumplirás la promesa.",
+      "You must bind yourself to keep the promise.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330090,
+      "¿Qué ocurrirá si fallo?",
+      "What if I fail?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330091,
+      "Está nevando.",
+      "Snow is falling.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330092,
+      "Comer demasiado no es bueno para el cuerpo.",
+      "Eating too much is bad for the health.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330093,
+      "Al llegar la primavera, todo el mundo se despierta temprano.",
+      "In spring, everyone wakes up early.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330094,
+      "¿Le importa decirme su peso?",
+      "May I ask you what your weight is?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330095,
+      "Muchos soldados sufrieron terribles heridas en la lucha.",
+      "Many men were badly wounded in the battle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330096,
+      "Yo vivo en este barrio.",
+      "I live in this neighborhood.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330097,
+      "Muéstreme su permiso de conducción, por favor.",
+      "Could I see your driver's license?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330098,
+      "Estudia.",
+      "Study!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330099,
+      "El arroz se vende por kilos.",
+      "Rice is sold by the kilogram.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330100,
+      "El Monte Fuji es la montaña más alta de Japón.",
+      "Mt. Fuji is the highest mountain in Japan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330101,
+      "Voy estando cansado y viejo.",
+      "I'm getting older and tired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330102,
+      "Tengo la impresión de que ella vendrá hoy.",
+      "I have an idea she will come today.",
+      "CC BY 2.0 FR"
+    ]
+  ]
+}

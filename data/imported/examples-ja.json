@@ -1,0 +1,6017 @@
+{
+  "language": "ja",
+  "source": "Tatoeba",
+  "source_url": "https://tatoeba.org/",
+  "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+  "attribution": "Tatoeba contributors; sentence IDs preserved",
+  "imported_at": "2026-12-15",
+  "count": 1000,
+  "fields": [
+    "sentence_id",
+    "target",
+    "english",
+    "license"
+  ],
+  "entries": [
+    [
+      1297,
+      "きみにちょっとしたものをもってきたよ。",
+      "I brought you a little something.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4702,
+      "何かしてみましょう。",
+      "Let's try something.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4703,
+      "私は眠らなければなりません。",
+      "I have to go to sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4704,
+      "何してるの？",
+      "What are you doing?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4705,
+      "今日は６月１８日で、ムーリエルの誕生日です！",
+      "Today is June 18th and it is Muiriel's birthday!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4706,
+      "お誕生日おめでとうムーリエル！",
+      "Happy birthday, Muiriel!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4707,
+      "ムーリエルは２０歳になりました。",
+      "Muiriel is 20 now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4708,
+      "パスワードは「Muiriel」です。",
+      "The password is \"Muiriel\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4709,
+      "すぐに戻ります。",
+      "I will be back soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4710,
+      "知らない。",
+      "I don't know.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4711,
+      "何と言ったら良いか分かりません。",
+      "I'm at a loss for words.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4712,
+      "きりがない。",
+      "This is never going to end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4713,
+      "何と言ったらいいか・・・。",
+      "I just don't know what to say.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4715,
+      "私は山にいました。",
+      "I was in the mountains.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4716,
+      "それは最近の写真？",
+      "Is it a recent picture?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4717,
+      "時間があるか分かりません。",
+      "I don't know if I have the time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4718,
+      "先程、どういうわけかマイクが入りませんでした。",
+      "For some reason the microphone didn't work earlier.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4720,
+      "この世界の教育にはがっかりしてしまう。",
+      "Education in this world disappoints me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4726,
+      "私は一日に100ユーロ稼ぎます。",
+      "I make €100 a day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4727,
+      "すぐに諦めて昼寝をするかも知れない。",
+      "I may give up soon and just nap instead.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4728,
+      "それはあなたが一人になりたくないからです。",
+      "It's because you don't want to be alone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4729,
+      "そんなことは起きないでしょう。",
+      "That won't happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4730,
+      "彼は時々変です。",
+      "Sometimes he can be a strange guy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4731,
+      "あなたの勉強を邪魔しないようにします。",
+      "I'll do my best not to disturb your studying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4732,
+      "みんなもそうなのかな、と思うことくらいしかできない。",
+      "I can only wonder if this is the same for everyone else.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4733,
+      "長い目で見れば違ってくると思います。",
+      "I suppose it's different when you think about it over the long term.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4734,
+      "心配しないで。",
+      "Don't worry about it!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4735,
+      "会えなくて淋しい。",
+      "I miss you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4736,
+      "明日帰ったら電話します。",
+      "I'll call them tomorrow when I come back.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4737,
+      "私はいつも不思議な性格の方が好きだった。",
+      "I always liked mysterious characters more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4738,
+      "眠った方がいいよ。",
+      "You should sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4739,
+      "行くよ。",
+      "I'm going to go.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4740,
+      "私は彼らにチケットをもう一枚送ってくれるように頼んだ。",
+      "I told them to send me another ticket.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4741,
+      "君は僕にとてもいらいらしている。",
+      "You're so impatient with me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4742,
+      "私はそんな風には生きられない。",
+      "I can't live that kind of life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4743,
+      "私は一時期、天体物理学者になりたかった。",
+      "I once wanted to be an astrophysicist.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4744,
+      "生物学は好きになれません。",
+      "I never liked biology.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4745,
+      "僕が最後に自分の考えを伝えた人は、僕を気違いだと思ったようだ。",
+      "The last person I told my idea to thought I was nuts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4746,
+      "残念ながらそれは本当なのです。",
+      "It is unfortunately true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4747,
+      "大抵の人は僕を気違いだと思っている。",
+      "Most people think I'm crazy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4748,
+      "私は違います。あなたです。",
+      "No I'm not; you are!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4749,
+      "それは私の台詞だよ！",
+      "That's MY line!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4750,
+      "彼は私を蹴っています！",
+      "He's kicking me!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4751,
+      "本当？",
+      "Are you sure?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4752,
+      "そうしたらひとつ問題があって・・・。",
+      "Then there is a problem...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4753,
+      "あ！蝶々がいる！",
+      "Oh, there's a butterfly!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4754,
+      "急いで！",
+      "Hurry up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4755,
+      "驚くことではないね。",
+      "It doesn't surprise me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4757,
+      "私はなぜか夜の方が元気だ。",
+      "For some reason I feel more alive at night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4758,
+      "それは文脈による。",
+      "It depends on the context.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4759,
+      "冗談でしょ！？",
+      "Are you freaking kidding me?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4760,
+      "こんな馬鹿なことは言ったことが無い。",
+      "That's the stupidest thing I've ever said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4762,
+      "大きくなったら王様になりたい。",
+      "When I grow up, I want to be a king.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4763,
+      "お金を稼ぎたいならアメリカが一番だ。",
+      "America is a lovely place to be, if you are here to earn money.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4764,
+      "僕はすごく太ってる。",
+      "I'm so fat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4765,
+      "だから何？",
+      "So what?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4766,
+      "こらしめてやる。",
+      "I'm gonna shoot him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4767,
+      "言ってみただけだよ！",
+      "I'm just saying!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4768,
+      "それで彼らの気が変わったのかも知れない。",
+      "That was probably what influenced their decision.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4769,
+      "兄弟がいるとどんなだろうといつも思う。",
+      "I've always wondered what it'd be like to have siblings.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4770,
+      "私ならそう言っただろうと思う。",
+      "This is what I would have said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4771,
+      "いつまでかかっても全部を説明するのは無理だ。",
+      "It would take forever for me to explain everything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4772,
+      "あなたが女の子だからよ。",
+      "That's because you're a girl.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4773,
+      "時々感情が抑えられないことがある。",
+      "Sometimes I can't help showing emotions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4774,
+      "これは代わりになるものをみつけたい単語だ。",
+      "It's a word I'd like to find a substitute for.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4775,
+      "自分勝手にするつもりはない。",
+      "I don't intend to be selfish.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4776,
+      "最悪の場合を考えておこう。",
+      "Let's consider the worst that could happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4777,
+      "親友は何人いる？",
+      "How many close friends do you have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4778,
+      "私は反社会的かもしれないけれど人と話さないわけではない。",
+      "I may be antisocial, but it doesn't mean I don't talk to people.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4779,
+      "そういうものなんです。",
+      "This is always the way it has been.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4780,
+      "失礼に振舞ったりしないのが一番だと思う。",
+      "I think it is best not to be impolite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4781,
+      "時間はいくらでも作れる。",
+      "One can always find time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4782,
+      "僕は不幸かも知れないけれど自殺はしない。",
+      "I'd be unhappy, but I wouldn't kill myself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4783,
+      "高校生の時は毎朝6時に起きていた。",
+      "Back in high school, I got up at 6 a.m. every morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4784,
+      "起きた時私は悲しかった。",
+      "When I woke up, I was sad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4785,
+      "あなたは新しいことを勉強したいのだと思った。",
+      "I thought you liked to learn new things.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4786,
+      "多くの人が日常のことについて文を書く。",
+      "Most people write about their daily life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4787,
+      "それをするためには危険を冒さなければならない。",
+      "In order to do that, you have to take risks.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4788,
+      "孤独な人は、他人を恐れるから一人なのだ。",
+      "Every person who is alone is alone because they are afraid of others.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4789,
+      "なんで聞くの？",
+      "Why do you ask?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4790,
+      "私は芸術家ではない。全然向いていない。",
+      "I am not an artist. I never had the knack for it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4791,
+      "もう彼女には言えないよ。そんなに単純なことではなくなってきたからね。",
+      "I can't tell her now. It's not that simple anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4792,
+      "傷を付けたのは私だけど、こんなの簡単に直せる傷よ。",
+      "I was the one who scratched it, but this kind of scratch is easy to fix.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4793,
+      "欲しいものがみつかると、決まって高いものだ。",
+      "Whenever I find something I like, it's too expensive.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4794,
+      "どのくらいいたの？",
+      "How long did you stay?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4795,
+      "たぶん彼にしてみれば同じことよ。",
+      "Maybe it will be exactly the same for him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4796,
+      "潔白であることは美しいことだ。",
+      "Innocence is a beautiful thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4797,
+      "人間は決して永遠には生きられないものだ。",
+      "Humans were never meant to live forever.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4798,
+      "行き過ぎたものであっても、僕は自分の考えをなくしたくない。",
+      "I don't want to lose my ideas, even though some of them are a bit extreme.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4799,
+      "それは面白い。",
+      "That is intriguing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4800,
+      "自分のかっこ良さをわざと隠すということ？",
+      "You are saying you intentionally hide your good looks?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4801,
+      "もし誰かにこの話の要点は何かって尋ねられても、私はさっぱりわからないわ。",
+      "If anyone was to ask what the point of the story is, I really don't know.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4802,
+      "それがどこから来たのか分からなかった。",
+      "I didn't know where it came from.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4803,
+      "僕が君と一緒に住んだことは君の人生観に影響を与えたと思う。",
+      "I think my living with you has influenced your way of living.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4804,
+      "これは重要ではない。",
+      "This is not important.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4805,
+      "好きにはなれなかった。",
+      "I didn't like it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4806,
+      "彼女は、どうしてそんなことが可能なのかと尋ねている。",
+      "She's asking how that's possible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4807,
+      "君はただ人生の問題から逃げているだけだよ。",
+      "You're just running away from life's problems.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4808,
+      "歌詞を見てみれば、あまり意味が無いことに気付くでしょう。",
+      "If you look at the lyrics, they don't really mean much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4809,
+      "君の気付いていない問題がある。",
+      "There's a problem there that you don't see.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4810,
+      "できるよ！",
+      "You can do it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4811,
+      "私の物理の先生は授業をサボっても気にしない。",
+      "My physics teacher doesn't care if I skip classes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4812,
+      "日本へ行けたらいいのに。",
+      "I wish I could go to Japan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4813,
+      "人ごみは大嫌い。",
+      "I hate it when there are a lot of people.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4814,
+      "私は寝なければなりません。",
+      "I have to go to bed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4815,
+      "その後私はそこを出るんだけど、鞄を忘れてきたことに気付くんだ。",
+      "After that, I left, but then I realized that I forgot my backpack at their house.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4816,
+      "今日はもう聞かないよ。",
+      "I won't ask you anything else today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4817,
+      "来週には凍るかも知れない。",
+      "It may freeze next week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4818,
+      "謝罪はあったにせよ、私はまだ彼に腹を立てている。",
+      "Even though he apologized, I'm still furious.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4819,
+      "警察はあなたに弾丸をみつけさせるでしょう。",
+      "The police will get you to find the bullets.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4820,
+      "なぜみんなが私のことを気違いだと思うのか、遂に説明してくれてありがとう。",
+      "Thanks for having explained to me at last why people take me for an idiot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4821,
+      "そんなつもりではなかったんだ。",
+      "That wasn't my intention.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4822,
+      "説明してくれてありがとう。",
+      "Thanks for your explanation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4823,
+      "理論的には、私は数学をしている。",
+      "Theoretically, I'm doing math.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4824,
+      "何が起きたの？",
+      "What happened?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4825,
+      "丸一日オンラインで君を見ないなんてびっくりだよ。",
+      "It almost scared me not to see you online for a whole day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4826,
+      "何が言いたいのか分からないなあ。",
+      "I don't know what you mean.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4827,
+      "私のパソコンは何かの役に立つはずだ。",
+      "My computer has got to be useful for something.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4828,
+      "自由について私に話したかったの？",
+      "You wanted to tell me about freedom?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4829,
+      "ああ、凄く変だなあ・・・。",
+      "Uh, now it's really weird...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4830,
+      "恐い話が聞きたいなら、数週間前に私が見た夢のことを話してあげるよ。",
+      "If you want to hear a scary story, I'll tell you about a dream I had a few weeks ago.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4831,
+      "学校に全てを求めることはできない。",
+      "One can't expect everything from schools.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4832,
+      "分からない言葉がたくさんある。",
+      "There are many words that I don't understand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4833,
+      "私よりも物知りな数学者が自分のことをはっきりと表現できていないのを見るのは心地の良いものではない。",
+      "I don't like it when mathematicians who know much more than I do can't express themselves explicitly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4834,
+      "君は本当は馬鹿ではない。",
+      "You are not actually an idiot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4835,
+      "バカな質問があるんだ。",
+      "I need to ask you a silly question.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4836,
+      "こんなに明らかなことをわざわざどうやって説明したらいいのか分からない。",
+      "I don't know how to demonstrate it, since it's too obvious!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4837,
+      "ウィキペディアでいつかバイアグラを検索するなんて思ってもみなかったわ。",
+      "I wouldn't have thought I would someday look up \"Viagra\" in Wikipedia.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4838,
+      "何か他の言い方はある？",
+      "Can it be phrased in another way?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4839,
+      "誰にも分からないよ。",
+      "No one will know.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4840,
+      "答えが分かったんだ、でもあまりにすぐに分かったものだから正解であるはずがないんだ。",
+      "I found a solution, but I found it so fast that it can't be the right solution.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4841,
+      "面白そう！",
+      "It seems interesting to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4843,
+      "私はロウソクの灯りって好きだな。",
+      "I like candlelight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4844,
+      "何て答えたの？",
+      "What did you answer?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4845,
+      "違うよ、新しい彼じゃない。",
+      "No, he's not my new boyfriend.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4846,
+      "痩せる必要がないというのは残念だ。",
+      "It's too bad that I don't need to lose weight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4847,
+      "授業が全然無いとでも言うの？！",
+      "You never have class or what?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4848,
+      "何が問題なの？",
+      "Where is the problem?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4849,
+      "待つしかない。",
+      "I can only wait.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4850,
+      "そんなに驚くことじゃないよね？",
+      "It's not much of a surprise, is it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4851,
+      "愛してる。",
+      "I love you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4852,
+      "もう好きじゃない。",
+      "I don't like you anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4853,
+      "私は好奇心が強いです。",
+      "I am curious.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4854,
+      "おめでとうございます。",
+      "Congratulations!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4855,
+      "そんなに待ちたくない。",
+      "I don't want to wait that long.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4856,
+      "家に来ませんか。",
+      "Why don't you come visit us?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4857,
+      "でも可能性は低そうだね。",
+      "But the possibility seems unlikely.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4858,
+      "ログアウトするんじゃなかったよ。",
+      "I shouldn't have logged off.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4860,
+      "もう何をしたらいいか分からない。",
+      "I don't know what to do anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4861,
+      "いつかフランスに行くことは避けられない、それがいつかは分からないけれど。",
+      "It is inevitable that I go to France someday, I just don't know when.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4862,
+      "化学が嫌いだ。",
+      "I hate chemistry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4863,
+      "こんなことにはなって欲しくなかった。",
+      "I didn't want this to happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4864,
+      "君には何が起こるか分かるんじゃないかと思うけどね。",
+      "You can probably guess what happens though.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4865,
+      "君が次に分かることは君が新聞に載るってことだ。",
+      "Next thing you know, you'll be in the papers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4866,
+      "他にどんな選択肢があるの？",
+      "What other options do I have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4867,
+      "僕はそんなに旅行好きではない。",
+      "I am not much of a traveller.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4868,
+      "それをするより他はない。",
+      "I have nothing better to do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4869,
+      "説明もできないよ。",
+      "I can't explain it either.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4870,
+      "誰にでも長所と短所がある。",
+      "Everyone has strengths and weaknesses.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4871,
+      "でもほんとに、エピソード21には涙が出るほど笑ったよ。",
+      "Seriously though, episode 21 made me almost cry while laughing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4872,
+      "君がロボットではないってことは分かる。",
+      "It only shows you're not a robot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4873,
+      "ロボットなんかに私がなるわけないでしょう？ロボットは夢を見ないんだから。",
+      "How could I be a robot? Robots don't dream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4875,
+      "それは誰にでもできるというものではない。",
+      "It's not something anyone can do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4876,
+      "まだ持ってるか分からないなあ。",
+      "I don't know if I still have it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4877,
+      "何をしてたと思う？",
+      "What do you think I've been doing?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4878,
+      "私の力を甘く見ないで。",
+      "Don't underestimate my power.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4879,
+      "私の母はあまり英語が上手に話せない。",
+      "My mom doesn't speak English very well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4880,
+      "私はフランス語がそんなにきちんとは話せない。",
+      "I don't speak French well enough!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4881,
+      "今日君は来るのかなと思っていたところだよ。",
+      "I was wondering if you were going to show up today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4882,
+      "そこに問題がある。",
+      "Therein lies the problem.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4883,
+      "宇宙でどうやって食べ物をみつけるの？",
+      "How do you find food in outer space?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4884,
+      "お互いを信頼し合うしかない。",
+      "All you can do is trust one another.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4885,
+      "みんなあなたに会いたがってる。あなたは有名なのよ！",
+      "Everyone wants to meet you. You're famous!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4886,
+      "してもいないことをどうして謝るの？",
+      "Why are you sorry for something you haven't done?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4887,
+      "堅い書き物は大嫌いだ。",
+      "I utterly despise formal writing!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4888,
+      "外国人って面白いなあ。",
+      "Foreign people intrigue me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4889,
+      "私が何をしようと彼女はもっとうまくできると言うんだ。",
+      "Whatever I do, she says I can do better.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4890,
+      "何でこんなに遅くまで起きてるの？",
+      "What keeps you up so late?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4891,
+      "一週間でどれほどのことが学べるか、自分でもびっくりするはずだよ！",
+      "You'd be surprised what you can learn in a week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4892,
+      "一緒に旅行してくれる人がいないんだ。",
+      "I don't have anyone who'd travel with me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4893,
+      "忍耐が耐えられないこともある。",
+      "Bearing can be unbearable.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4894,
+      "真実のみが美しい。",
+      "Nothing is beautiful but the truth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4895,
+      "明日、彼は月に着陸する。",
+      "Tomorrow, he will land on the moon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4896,
+      "私は日本語が話せない。",
+      "I don't speak Japanese.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4897,
+      "これは駄洒落です。",
+      "This is a pun.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4898,
+      "誰も私のことを分かってくれない。",
+      "Nobody understands me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4899,
+      "僕は彼女無しに生きる術を学んだ。",
+      "I learned to live without her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4900,
+      "これ以上考えても無駄だ。",
+      "It's useless to keep on thinking any more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4901,
+      "最近考えることが多過ぎる。",
+      "I have too many things on my mind these days.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4902,
+      "メールをチェックしたかっただけ。",
+      "I just wanted to check my email.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4903,
+      "その答えを知るのにあなたは本当にその質問をする必要があるのかしら。",
+      "Do you really need to ask the question to know the answer?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4904,
+      "私達がしなければならないことそれぞれの背後には自分たちがしたい何かがあると思うんだ。",
+      "I suppose that behind each thing we have to do, there's something we want to do...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4905,
+      "何でうまくいかないか君に説明するにはずいぶん時間がかかりそうだ。",
+      "It would take me too much time to explain to you why it's not going to work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4906,
+      "うまく言えないんだけど・・・自分も理解していないことを君に説明しようとしてるんだ。",
+      "I'm so dumb... I'm trying to explain things to you that I don't understand myself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4907,
+      "私のことを凡人だと思うのはやめて！",
+      "Stop seeing me as a \"normal\" person!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4910,
+      "有り得ない！",
+      "It can't be!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4912,
+      "「転がる石は苔をもつけず」はことわざである。",
+      "\"A rolling stone gathers no moss\" is a proverb.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4913,
+      "何かお飲みになりますか？",
+      "Would you like something to drink?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4914,
+      "「どなたですか」「お母さんよ」",
+      "\"Who is it?\" \"It's your mother.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4915,
+      "「いつ戻りますか」「天候次第です」",
+      "\"When will you be back?\" \"It all depends on the weather.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4916,
+      "「どうかしたの？」と小さな白いウサギが聞きました。",
+      "\"What's the matter?\" asked the little white rabbit.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4917,
+      "「洞穴の中で何が起こっているんだろう？すごく知りたいなあ」「見当もつかないよ」",
+      "\"What's going on in the cave? I'm curious.\" \"I have no idea.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4920,
+      "私たちは兄弟として共に生きることを知らなければならない。さもなくば、愚か者として共に滅びるであろう。",
+      "We must learn to live together as brothers, or we will perish together as fools.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4922,
+      "「実を言うと、俺、高所恐怖症なんだ」「臆病者っ！」",
+      "\"To tell you the truth, I am scared of heights.\" \"You are a coward!\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4923,
+      "「信用して」と彼は言った。",
+      "\"Trust me,\" he said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4924,
+      "「これが探していたものだ」と彼は叫んだ。",
+      "\"This is what I was looking for!\" he exclaimed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4925,
+      "「これはとてもおもしろそうだね」とひろしが言います。",
+      "\"This looks pretty interesting,\" Hiroshi says.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4926,
+      "彼らのコミュニケーションは我々が考えてきたものよりはるかに複雑かもしれません。",
+      "Their communication may be much more complex than we thought.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4927,
+      "「電話が鳴っているよ」「私が出ます」",
+      "\"The phone is ringing.\" \"I'll get it.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4929,
+      "「手伝ってくれてありがとう」「どういたしまして」",
+      "\"Thank you for helping me.\" \"Don't mention it.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4930,
+      "またいつか風のように走るんだ。",
+      "Someday I'll run like the wind.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4931,
+      "「彼女は音楽が好きだ」「私もそうだ」",
+      "\"She likes music.\" \"So do I.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4932,
+      "お願いだから泣かないで。",
+      "Please don't cry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4933,
+      "何か私にできることがありましたらお知らせ下さい。",
+      "Let me know if there is anything I can do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4934,
+      "そこで私たちを待っている幸福が、私たちが望むような幸福ではないかもしれない。",
+      "It may be that the happiness awaiting us is not at all the sort of happiness we would want.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4935,
+      "私たちがそこへ行くかどうかを決めるのは君の責任だ。",
+      "It is up to you to decide whether we will go there or not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4936,
+      "授業は八時三十分から始まるから。",
+      "Class doesn't begin until eight-thirty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4937,
+      "ここから遠くまで行けるボートが欲しいです。",
+      "I want a boat that will take me far away from here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4938,
+      "「トランプしたいなあ」「私も」",
+      "\"I feel like playing cards.\" \"So do I.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4939,
+      "「以前にどこかで会ったことがありませんか」とその学生はたずねた。",
+      "\"Haven't we met somewhere before?\" asked the student.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4940,
+      "日本人ならそんなことはけっしてしないでしょう。",
+      "A Japanese would never do such a thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4942,
+      "射手は鹿を射た。",
+      "The archer killed the deer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4943,
+      "私の生きているうちに共産主義が効力を持つことは無いだろう。",
+      "Communism will never be reached in my lifetime.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4944,
+      "ライ麦は貧困の穀物と称されていた。",
+      "Rye was called the grain of poverty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4945,
+      "もし間違いを見つけたら訂正してください。",
+      "If you see a mistake, then please correct it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4946,
+      "トランプを樫のテーブルに置いて。",
+      "Place the deck of cards on the oaken table.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4947,
+      "ドイツ人はとてもずる賢い。",
+      "The Germans are very crafty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4948,
+      "人は食事を取らなければ死んでしまう。",
+      "If you don't eat, you die.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4949,
+      "「ｐｒｅｔｔｙ」の綴りは？",
+      "How do you spell \"pretty\"?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4950,
+      "家に帰りましょうか。",
+      "Why don't we go home?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4951,
+      "申し訳ないけど長居できないんですよ。",
+      "I'm sorry, I can't stay long.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4952,
+      "１０年は待つには長い時間だ。",
+      "Ten years is a long time to wait.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4953,
+      "「どうして行かないの？」「行きたくないからだよ」",
+      "\"Why aren't you going?\" \"Because I don't want to.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4954,
+      "１００万人の人々がその戦争で命を落とした。",
+      "One million people lost their lives in the war.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4955,
+      "３年前に東京へ来て以来ここに住んでいる。",
+      "I came to Tokyo three years ago and have been living here ever since.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4956,
+      "１か月あまり名古屋に居たことがある。",
+      "I lived for more than a month in Nagoya.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4957,
+      "９０歳以上生きることは決してまれではない。",
+      "It is not rare at all to live over ninety years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4959,
+      "まず新しいサイトの概説をしようと思う。",
+      "First, I'm going to do an outline of my new website.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4960,
+      "自分の顔が、パスポートの顔写真のようになってきたら、旅に出た方がいい。",
+      "When you're beginning to look like the photo in your passport, you should go on a holiday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4961,
+      "あぁ私の白いズボンが！新しいのに。",
+      "Oh, my white pants! And they were new.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4962,
+      "多くの人に囲まれて彼は自然と少し緊張しだした。",
+      "With so many people around he naturally became a bit nervous.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4963,
+      "私が駅を出た時、男の人を見た。",
+      "When I left the train station, I saw a man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4964,
+      "それで誰もあなたを助けなかったの？",
+      "And nobody helped you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4965,
+      "君は天使のような人だ！",
+      "You're an angel!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4966,
+      "マドリードから来た人たちは変わっている。",
+      "People from Madrid are weird.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4967,
+      "あぁまだ、宵の口だね。",
+      "Well, the night is quite long, isn't it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4968,
+      "彼にだまされなかったなんてついてるね。",
+      "You're lucky you weren't fooled by him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4969,
+      "わたしがいなくて淋しいと思った？",
+      "Did you miss me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4970,
+      "それらはみんな同じかい？",
+      "Are they all the same?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4971,
+      "ありがとうございます！",
+      "Thank you very much!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4972,
+      "すみません、卵はどこにありますか？",
+      "Where are the eggs, please?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4973,
+      "びっくりだ。",
+      "It's a surprise.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4974,
+      "良い考えだね！",
+      "That's a good idea!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4975,
+      "往復旅行？片道だけです。",
+      "Round trip? Only one-way.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4976,
+      "誰かが亡くなったときは悲しいものだよ。",
+      "It's a pity when somebody dies.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4977,
+      "洗ったあと引っ張って形にして。",
+      "Pull into shape after washing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4978,
+      "最初着る前に洗濯してください。",
+      "Wash before first wearing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4979,
+      "電車が停まるまで開けないで。",
+      "Don't open before the train stops.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4981,
+      "こわれやすいガラス張りの家に住む者は石を投げてはいけない。",
+      "Those who live in glass houses should not throw stones.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4982,
+      "「あばたもえくぼ」って言うからね。",
+      "They say love is blind.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4983,
+      "あら、申し訳ございません。",
+      "Oh, I'm sorry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4984,
+      "数学は恋のようだ。単純だけど複雑にもなりうる。",
+      "Math is like love: a simple idea, but it can get complicated.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4985,
+      "有意義な回答とは、新たな疑問を生むようなそれである。",
+      "The only useful answers are those that raise new questions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4986,
+      "自分自身に疑問を持つことは良識の第一歩だ。",
+      "To have doubts about oneself is the first sign of intelligence.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4987,
+      "貧しい人とはほんのわずかしか持っていない人ではなく欲のありすぎる人である。",
+      "Poor is not the one who has too little, but the one who wants too much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4988,
+      "驚かない所をみると知ってたのね。",
+      "Seeing that you're not surprised, I think you must have known.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4989,
+      "あなたが駅に着くのにどのくらいかかりますか。",
+      "How long does it take to get to the station?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4991,
+      "失礼だが、上記の記事にある３つの誤りを指摘しておきたい。",
+      "Excuse me; allow me to point out three errors in the above article.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4993,
+      "「はい」と「いいえ」しか言わない人と会話を続けるのは難しい。",
+      "It is difficult to keep up a conversation with someone who only says \"yes\" and \"no\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4994,
+      "イタリア語を話せますか？",
+      "Do you speak Italian?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4995,
+      "「あの音で考え事ができないわ」と、彼女はタイプライターを見つめながら言った。",
+      "\"I can't think with that noise,\" she said, as she stared at the typewriter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4996,
+      "「ハムレット」はこれまでで最もおもしろい戯曲だと言われている。",
+      "It is said that \"Hamlet\" is the most interesting play ever written.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5000,
+      "ひとつ質問してもいいですか。",
+      "May I ask a question?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5001,
+      "「気分はどうですか」と彼は尋ねた。",
+      "\"How do you feel?\" he inquired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5002,
+      "２、３年でフランス語に熟達するのはきわめて難しい。",
+      "It's quite difficult to master French in 2 or 3 years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5003,
+      "それをあなたに説明することは私には無理です。",
+      "It's impossible for me to explain it to you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5004,
+      "そのことを後悔しながら余生を送りたくない。",
+      "I don't want to spend the rest of my life regretting it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5005,
+      "年月を経て物事がどう変わっていくか見るのは面白そうだ。",
+      "It would be fun to see how things change over the years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5006,
+      "そのことは全く予想していませんでした。",
+      "I would never have guessed that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5007,
+      "想像力は私たちの生活のどの側面にも影響を与える。",
+      "Imagination affects every aspect of our lives.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5008,
+      "いつか私のことは忘れちゃうわ。",
+      "You'll forget about me someday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5009,
+      "それはいささか唐突だ。",
+      "That is rather unexpected.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5010,
+      "どれくらいかかるのかしら。",
+      "I wonder how long it's going to take.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5011,
+      "テレビがなかったら生きていけないよ。",
+      "I can't live without a TV.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5012,
+      "君がいなければできなかった。ありがとう。",
+      "I couldn't have done it without you. Thank you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5013,
+      "努力なくしては何も得られない。",
+      "Nothing is achieved without effort.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5014,
+      "多くの人が目的なく人生を漂う。",
+      "Many people drift through life without a purpose.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5015,
+      "愛のない人生など全く無意味だ。",
+      "Life without love is just totally pointless.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5016,
+      "もし変更が必要でしたら、お知らせください。",
+      "Let me know if I need to make any changes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5017,
+      "試験が教育を駄目にしていると思う。",
+      "I think exams are ruining education.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5018,
+      "うるさくて眠れないんです。",
+      "We can't sleep because of the noise.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5019,
+      "コンドーム持ってる？",
+      "Do you have a condom?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5021,
+      "あの方が言われる事を、何でもしてあげて下さい。",
+      "Do whatever he tells you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5022,
+      "学校まで１０分で歩いて行ける。",
+      "I can walk to school in 10 minutes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5023,
+      "２、３ページの英語を訳すのに２時間以上もかかりました。",
+      "It took me more than two hours to translate a few pages of English.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5024,
+      "１１時になっているよ。",
+      "It is already eleven.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5025,
+      "ブラウンさんをお願いします。",
+      "May I talk to Ms. Brown?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5026,
+      "「ええ、オレンジジュースをお願いします」マイクは言った。",
+      "\"Yes, orange juice please,\" says Mike.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5027,
+      "「ああ！」は感嘆詞だ。",
+      "\"Ah!\" is an interjection.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5028,
+      "あなたは何を求めているのですか。",
+      "What do you want?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5030,
+      "あなたに不満があります。",
+      "I have a bone to pick with you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5031,
+      "君にお金をあげるから俺が必要なのか。",
+      "Do you need me to give you some money?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5032,
+      "パリは世界で最も美しい街である。",
+      "Paris is the most beautiful city in the world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5033,
+      "私はいつも思っていた、心筋梗塞を患うことは死期を知らせる前兆だと。",
+      "I always thought that suffering a heart attack was an omen of death.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5034,
+      "なぁ、金は無いかもしれないけどまだプライドは捨てちゃいないんだ。",
+      "Hey, I may have no money, but I still have my pride.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5035,
+      "私には夢がある。",
+      "I have a dream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5036,
+      "こちらは私の友達のレイチェルです。私たちは同じ高校に通っていました。",
+      "This is my friend Rachel. We went to high school together.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5037,
+      "生活費が断然上がった。",
+      "The cost of life increased drastically.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5038,
+      "作り事はすべて、真実だ。",
+      "All that which is invented, is true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5039,
+      "驚くこと、不思議に思うことは理解し始めるということなんだ。",
+      "To be surprised, to wonder, is to begin to understand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5040,
+      "だが宇宙は無限だ。",
+      "But the universe is infinite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5041,
+      "完璧であるには、欠点だけが欠けていた。",
+      "To be perfect she lacked just one defect.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5042,
+      "しかし、逆もまた真である。",
+      "And yet, the contrary is always true as well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5043,
+      "物事は、ありのまま見るのではなく、自分自身をそこに見る。",
+      "We don't see things as they are, but as we are.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5044,
+      "世界は奇人の巣だ。",
+      "The world is a den of crazies.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5045,
+      "あなたは他の誰も見ていなかった場所で私を見つけた。",
+      "You found me where no one else was looking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5046,
+      "君が側にいてくれれば何もいらない。",
+      "You're by my side; everything's fine now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5047,
+      "知らないってどういうこと？！",
+      "What do you mean you don't know?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5048,
+      "馬鹿みたい！",
+      "You look stupid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5049,
+      "寝ようと思う。",
+      "I think I'm gonna go to sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5050,
+      "私の名前はジャックです。",
+      "My name is Jack.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5051,
+      "買い物に行かなければならない。一時間で戻るよ。",
+      "I have to go shopping. I'll be back in an hour.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5052,
+      "とっても好きよ。",
+      "I like it very much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5053,
+      "明日会いましょうか？",
+      "We're meeting up tomorrow?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5054,
+      "イタリア語では何て言うんですか。",
+      "How do you say that in Italian?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5055,
+      "ここから遠いの？",
+      "Is it far from here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5056,
+      "これらの物は私の物ではない。",
+      "These things aren't mine!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5057,
+      "ありがとう、それだけだよ。",
+      "Thanks, that's all.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5058,
+      "僕と踊ってくれませんか。",
+      "Would you like to dance with me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5059,
+      "何時ですか。",
+      "What time do you have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5060,
+      "ご出身はどちらですか。",
+      "Where do you come from?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5061,
+      "あなたの名前は？",
+      "What is your name?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5062,
+      "イタリアはとても美しい国です。",
+      "Italy is a very beautiful country.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5063,
+      "私のせいじゃない！",
+      "It's not my fault!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5064,
+      "一晩泊めてもらいたいんだけど。",
+      "I'd like to stay for one night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5065,
+      "この辺りにユースホステルはありますか？",
+      "Is there a youth hostel near here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5066,
+      "シャワーはどこですか。",
+      "Where are the showers?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5067,
+      "口を開けてください！",
+      "Open your mouth!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5069,
+      "財布をなくしたの。",
+      "I have lost my wallet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5070,
+      "賛成です。",
+      "I agree with you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5071,
+      "愛情は浪費されるものではない。",
+      "Love is never wasted.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5072,
+      "人生とは、他の予定を立てることに忙しくしている時に起こる現象のことだ。",
+      "Life is what happens to you while you're busy making other plans.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5073,
+      "欲しくないという事は持っていると同じことだ。",
+      "Not wanting is the same as having.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5074,
+      "彼はとてもセクシーだ。",
+      "He's very sexy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5075,
+      "ひとりにさせて！",
+      "Leave me alone!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5076,
+      "「塩を取って下さい」「はい、どうぞ」",
+      "\"Pass me the salt, please.\" \"Here you are.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5077,
+      "やらなければならない事がありすぎる！",
+      "There are too many things to do!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5078,
+      "おいくつですか？",
+      "How old are you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5079,
+      "ねぇ遊んでよ、とっても退屈なの！",
+      "Come on, play with me, I'm so bored!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5080,
+      "私のチョコレートを食べることを考えさえしないで。",
+      "Don't you even think of eating my chocolate!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5081,
+      "飲み物を俺に頼まないでくれよ。自分で買いにいけばいいだろ。",
+      "Stop asking me for a drink! Go get it yourself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5082,
+      "あんたのせいで食欲をなくしたよ。",
+      "Thanks to you I've lost my appetite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5083,
+      "とにかく誰かをぶたないと気が済まない。",
+      "I really need to hit somebody.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5084,
+      "最後に家族でディズニーランドへに行ってからもう随分になる。",
+      "It has been so long since I last went to Disneyland with my family.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5085,
+      "両親がくだらないことで言い争っていて、とてもいらいらするよ。",
+      "My parents keep arguing about stupid things. It's so annoying!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5086,
+      "日焼け止めを塗りたくないならそれは君の問題だからいいけれど、でも日焼けしたからって僕に不満を言うのは止めてくれよ。",
+      "If you don't want to put on sunscreen, that's your problem. Just don't come complaining to me when you get a sunburn.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5087,
+      "友達はいつも僕のこととても落ち着いてるって言うけれど、家族にはいつもいらいらしているって言われるんだ。",
+      "My friends always say I'm too calm, but my family always says I'm too annoying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5088,
+      "あの蜘蛛が大嫌い。いつもそこにいて私が掃除するときいらいらさせるの。",
+      "I hate those spiders. They're always there to freak me out when I'm cleaning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5089,
+      "あぁいらいらする・・・今やパソコンを使うたびに頭痛がするよ。",
+      "So annoying... Now I get a headache whenever I use the computer!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5090,
+      "とても暑くて、車のボンネットで卵が焼けるよ。",
+      "It's so hot that you could cook an egg on the hood of a car.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5091,
+      "誰がこの問題をしらないんだ？",
+      "Who doesn't know this problem?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5092,
+      "今日はとても暑い。",
+      "It is very hot today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5093,
+      "誰も来なかった。",
+      "Nobody came.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5094,
+      "赤い冷蔵庫を見たことがない。",
+      "I have never seen a red refrigerator.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5095,
+      "彼は約束を破った。",
+      "He broke his word.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5096,
+      "偽りの姿を愛されるくらいなら、嫌われた方がましだ。",
+      "Better to be hated for who you are than loved for who you're not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5097,
+      "心配しないで、楽しくいこう！",
+      "Don't worry, be happy!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5098,
+      "馬が亡くなってから鞍が淋しい。",
+      "It's lonely in the saddle since the horse died.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5099,
+      "私の目は夢を反映する海である。",
+      "My eyes are an ocean in which my dreams are reflected.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5100,
+      "私が話しているときは私を見て！",
+      "Look at me when I talk to you!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5101,
+      "女性がいなければ世界はどうなっていただろう。",
+      "What would the world be without women?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5102,
+      "君が演説をして誰も来なかったらどうするの？",
+      "What if you gave a speech and nobody came?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5103,
+      "君を元気にさせるのに何と言っていいか分からないよ。",
+      "I don't know what to say to make you feel better.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5104,
+      "私のタイプじゃない。",
+      "This is not my type.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5105,
+      "時間を潰そうとしていた。",
+      "I was trying to kill time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5106,
+      "こんな馬鹿げた考えをどうやって思いついたんだ？",
+      "How did you come up with this crazy idea?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5107,
+      "疲れているんだ。",
+      "I'm tired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5108,
+      "ホットチョコレート欲しい人ー？",
+      "Who wants some hot chocolate?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5109,
+      "もっとゆっくり話してください！",
+      "Speak more slowly, please!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5111,
+      "いつ着くの？",
+      "When do we arrive?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5112,
+      "勘定お願いします。",
+      "The check, please.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5113,
+      "それで何をしようとしているの？",
+      "And what are we going to do?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5114,
+      "頭痛がする。",
+      "I have a headache.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5115,
+      "電話はどこでできる？",
+      "Where can one make a phone call?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5116,
+      "いびきをかくことは認めるよ・・・。",
+      "I must admit that I snore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5117,
+      "今夜教会に行くよ。",
+      "Tonight we're going to church.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5118,
+      "元気？旅行は良かった？",
+      "How are you? Did you have a good trip?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5119,
+      "気分がよくないんだ。",
+      "I don't feel well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5120,
+      "警察を呼んで！",
+      "Call the police!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5121,
+      "値段が高すぎる！",
+      "It's too expensive!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5122,
+      "彼女は寝たふりをしているからいびきをかいていないんだ。",
+      "She's faking sleep. That's why she's not snoring.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5123,
+      "靴が小さすぎるから新しいのを買う必要があるな。",
+      "My shoes are too small. I need new ones.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5124,
+      "逃げよう。サツが来てる。",
+      "We're getting out of here. The cops are coming.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5125,
+      "メリークリスマス！",
+      "Merry Christmas!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5126,
+      "10ヶ国語を話せたらどんなにかっこいいだろう！",
+      "It would be so cool if I could speak ten languages!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5127,
+      "「もし疲れているなら寝たらどう？」「僕が今寝たらあまりに早く目覚めてしまうから」",
+      "\"If you're tired, why don't you go to sleep?\" \"Because if I go to sleep now I will wake up too early.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5128,
+      "私の言う事を聞くべきだったのに。",
+      "You should have listened to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5131,
+      "2006年上海では15万組の夫婦が結婚すると予想されている。",
+      "One hundred and fifty thousand couples are expected to get married in Shanghai in 2006.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5132,
+      "ニジェールでは50万人もの子供たちが未だ栄養失調に直面している。",
+      "Half a million children still face malnutrition in Niger.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5133,
+      "技術が追いつくまでに5年はかかるだろう。",
+      "It must be five years before the technology catches up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5134,
+      "自転車は都会の環境を破壊することなく資源利用を持続することのできる道具である。",
+      "Bicycles are tools for urban sustainability.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5135,
+      "仏政府は国家予算の帳尻を合わせるよう納税者に挑むオンラインゲームを売り出した。",
+      "The French government has launched an online game that challenges taxpayers to balance the national budget.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5136,
+      "彼がそれを聞いたら喜ぶよ。",
+      "He would be glad to hear that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5137,
+      "証明もできないのに、一体何を真実だと信じるのだ？",
+      "What do you believe is true even though you cannot prove it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5138,
+      "コンピューターのおかげで人間は馬鹿になる。",
+      "Computers make people stupid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5139,
+      "考えていることを聞くな。やることを聞け。",
+      "Don't ask what they think. Ask what they do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5140,
+      "何かを証明しようとする場合、それが真実であるという確信を持つことは何らかの手助けになる。",
+      "When you're trying to prove something, it helps to know it's true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5141,
+      "世界を変えるのは情報ではなくコミュニケーションだ。",
+      "What changes the world is communication, not information.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5142,
+      "ほとんどの科学的進歩は当然のことについての発見に過ぎない。",
+      "Most scientific breakthroughs are nothing else than the discovery of the obvious.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5144,
+      "過去は知られているが変えられない。未来は未知だが変えることができる。",
+      "The past can only be known, not changed. The future can only be changed, not known.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5145,
+      "鍵となる問題は何を得ることができるかではなく、何を失わなければならないかである。",
+      "The key question is not what can I gain but what do I have to lose.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5146,
+      "誤解され得るものはいずれすべて誤解されるであろう。",
+      "Anything that can be misunderstood will be.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5147,
+      "何で人生はこんなに苦悩でいっぱいなんだ？",
+      "Why is life so full of suffering?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5148,
+      "睡眠は重要であるにもかかわらず、その役割は謎である。",
+      "Despite the importance of sleep, its purpose is a mystery.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5149,
+      "情熱は苦悩を生む。",
+      "Passion creates suffering.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5150,
+      "ジュネーブから来る列車が駅に到着します。",
+      "The train from Geneva will arrive at the station.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5151,
+      "彼の誕生日に贈り物をあげたいんです。",
+      "I would like to give him a present for his birthday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5152,
+      "おなか空いた！",
+      "I'm starving!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5153,
+      "アンティグアに友達はいますか？",
+      "Do you have friends in Antigua?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5154,
+      "一立方メートルは千リットルにあたる。",
+      "A cubic meter corresponds to 1000 liters.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5155,
+      "私は結婚していて子どもが二人いる。",
+      "I am married and have two children.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5156,
+      "彼はピアノを上手に弾く。",
+      "He plays the piano very well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5157,
+      "あまり見えない。",
+      "I see it rarely.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5158,
+      "パリで勉強したい。",
+      "I'd like to study in Paris.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5159,
+      "あなた私が誰か知らないのね。",
+      "You don't know who I am.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5160,
+      "野菜を食べたら？",
+      "Why don't you eat some vegetables?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5161,
+      "なぜ人々は映画を見に行くのか？",
+      "Why do people go to the movies?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5162,
+      "私は服を脱いでいる。",
+      "I'm undressing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5163,
+      "このような辞書には、「冷蔵庫」という言葉を使った例文が少なくとも2つは載っているはずだ。",
+      "In a dictionary like this one there should be at least two sentences with \"fridge\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5164,
+      "創造説は擬似科学だ。",
+      "Creationism is pseudoscience.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5165,
+      "風がおだやかになった。",
+      "The wind calmed down.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5166,
+      "私の持っている全てをあなたに与えるために時間をちょうだい。",
+      "Give me time to give you everything I have!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5167,
+      "意志あるところには道がある。",
+      "Where there's a will, there's a way.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5168,
+      "ローマは一日にして成らず。",
+      "Rome wasn't built in a day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5169,
+      "沈黙は同意を表す。",
+      "Silence gives consent.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5170,
+      "「おわったの」「それどころかまだ始めていないよ」",
+      "\"Have you finished?\" \"On the contrary, I have not even begun yet.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5171,
+      "「おはよう」とトムは微笑みながら言った。",
+      "\"Good morning\", said Tom with a smile.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5172,
+      "ワインとは、ボトルに詰められた詩である。",
+      "Wine is poetry in bottles.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5173,
+      "あの日が私の人生で最高の日だった。",
+      "That was the best day of my life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5174,
+      "ドイツ語は分かりません。",
+      "I don't understand German.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5175,
+      "決めました。",
+      "I made my decision.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5176,
+      "約束するよ。",
+      "I give you my word.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5178,
+      "不規則動詞の勉強は好きではない。",
+      "I don't like learning irregular verbs.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5179,
+      "本を取ってそれを読みなさい。",
+      "Take a book and read it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5180,
+      "あなたは私に夢を見させてくれるのね。",
+      "You make me dream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5181,
+      "うれしさで舞い上がっています。",
+      "I'm beside myself with joy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5182,
+      "それは全くの真実です。",
+      "That's the absolute truth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5183,
+      "寒い。",
+      "It's cold.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5184,
+      "喉が渇いた。",
+      "I'm thirsty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5186,
+      "したいことが出来なければ出来ることをしなさい。",
+      "When you can't do what you want, you do what you can.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5187,
+      "親切にしてやればつけあがる。",
+      "Give him an inch and he'll take a yard.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5188,
+      "あなたは正しい。",
+      "You're right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5189,
+      "わざとやったのね！",
+      "You did this intentionally!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5190,
+      "彼に何も言わなかったの？",
+      "You didn't tell him anything?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5191,
+      "あなたは私の好みのタイプです。",
+      "You're my type.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5192,
+      "あなたは抵抗できない。",
+      "You're irresistible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5193,
+      "また後でかけ直していただけませんか？",
+      "Could you call again later, please?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5194,
+      "私は誰と話しているの？",
+      "Who am I talking with?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5195,
+      "さぁ笑って、泣くのは後！",
+      "Smile now, cry later!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5196,
+      "人生は美しい。",
+      "Life is beautiful.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5197,
+      "彼はあなたにあなたのセックスライフを語って欲しくないんだよ。",
+      "He doesn't want you to tell him about your sex life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5198,
+      "男性が好きなのになぜ女性と結婚するの？",
+      "Why would you marry a woman if you like men?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5199,
+      "なんで考えを変えたの？",
+      "What made you change your mind?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5200,
+      "あなたがじゃがいもを買うように奇蹟を買うことができないなんて本当に残念だわ。",
+      "It's a pity that you can't buy miracles like you would buy potatoes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5201,
+      "この赤ちゃんペンギンとっても可愛い！",
+      "This baby penguin is too cute!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5202,
+      "病院にいるよ。雷に打たれたんだ。",
+      "I'm at the hospital. I got struck by lightning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5203,
+      "君の助けが必要なんだ。",
+      "I need your help.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5204,
+      "止めて！あなたは彼女の気分を害してるわ。",
+      "Stop it! You're making her feel uncomfortable!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5205,
+      "あなたにとってひらめきの最大の源は何？",
+      "What is your greatest source of inspiration?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5206,
+      "一緒に暮らせる誰かと結婚するのではなく、その人なしでは生きていけない人と結婚するのよ。",
+      "You don't marry someone you can live with — you marry the person whom you cannot live without.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5207,
+      "理論上、理論と実行の間には何の違いもないが、実際上違いはあるものだ。",
+      "In theory, there is no difference between theory and practice. But, in practice, there is.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5208,
+      "あまりに馬鹿げていて言葉にできないことは歌うことで生み出される。",
+      "Anything that is too stupid to be spoken is sung.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5209,
+      "私はあなたが送ってくれた手紙を読んでいました。",
+      "I was reading the letter you sent me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5210,
+      "学校へ行きたくない。",
+      "I don't want to go to school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5211,
+      "私たちはもう終わったわ。指輪を返して！",
+      "It's over between us. Give me back my ring!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5212,
+      "雨が降っている。",
+      "It is raining.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5213,
+      "今日海岸に行こうと思っていたのに雨が降ってきた。",
+      "I was planning on going to the beach today, but then it started to rain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5214,
+      "彼女は本当に賢いよね？",
+      "She's really smart, isn't she?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5215,
+      "明日図書館で勉強するつもりです。",
+      "Tomorrow, I'm going to study at the library.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5216,
+      "遅すぎる。",
+      "Too late.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5217,
+      "昨日動物園に行った。",
+      "I went to the zoo yesterday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5218,
+      "私たちは戦いに勝った。",
+      "We won the battle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5220,
+      "毎日お昼ご飯を作っているよ。",
+      "I make lunch every day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5221,
+      "今朝テレビを見ました。",
+      "I watched TV this morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5222,
+      "食事中本を読んだ。",
+      "I read a book while eating.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5223,
+      "僕はあまりに疲れていたので昼休みにひと眠りした。",
+      "I slept a little during lunch break because I was so tired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5224,
+      "先週中国語を習い始めました。",
+      "I started learning Chinese last week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5225,
+      "私は海の近くに住んでいるのでよく海岸に行きます。",
+      "I live near the sea, so I often get to go to the beach.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5226,
+      "君のめがねが床に落ちたよ。",
+      "Your glasses fell on the floor.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5227,
+      "一日に何回鏡で自分を見ているの？",
+      "How many times a day do you look at yourself in the mirror?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5228,
+      "昨年ロンドンへ行きました。",
+      "We went to London last year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5229,
+      "彼女はそのことについて話したくないんだよ。",
+      "She doesn't want to talk about it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5230,
+      "もっと時間が必要だ。",
+      "I need more time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5231,
+      "私の弟はテレビを見ている。",
+      "My little brother is watching TV.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5232,
+      "彼は常時彼の才能をねたむ人々から中傷されることにうんざりしていた。",
+      "He was sick of being vilified all the time by people who were jealous of his ability.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5233,
+      "カトリックを信じていない人々でさえ象徴的指導者として法王を敬っている。",
+      "Even people who don't believe in the Catholic church venerate the Pope as a symbolic leader.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5234,
+      "飛行機が乱気流に近付いていたため操縦士は乗客にシートベルトを締めるよう呼びかけた。",
+      "As the plane was approaching turbulence, the pilot asked the passengers aboard the plane to fasten their seat belts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5235,
+      "ジェイソンは無口な人だったので彼が何かを言うたび驚いていた。",
+      "Jason was a taciturn individual, so it was always a real surprise when he said anything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5236,
+      "国王はいつも自分を褒めるおべっか使いにうんざりしていたので彼らを遠くへ飛ばした。",
+      "The king was tired of his sycophants always praising him, so he sent them away.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5237,
+      "スペンサーはいたずらをした友達に仕返しをするひそかな計画を誰にも言わないだろう。",
+      "Spenser would not tell anyone his surreptitious plan to get back at his friends for pranking him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5238,
+      "もしスペンサーが文を足して訳し続けなければ、他の貢献者がきっと彼を追い抜くだろう。",
+      "If Spenser doesn't keep adding and translating sentences, the other contributors will surely surpass him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5241,
+      "この評論を優勝作品に選んだ基準は何ですか。",
+      "What criterion did you use when you elected this essay as the winner?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5242,
+      "私は自分の仕事を気に入っています。",
+      "I like my job very much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5243,
+      "殺人犯は有罪判決を受けて終身刑に処せられた。",
+      "The murderer was convicted and sentenced to life in prison.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5244,
+      "小規模の森林火災はみるみる広がり大火災となった。",
+      "A small forest fire quickly spread and became a huge conflagration.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5245,
+      "全生徒がプロムの夜礼儀正しく振る舞っているのを見て驚いた。",
+      "It was a surprise to see all the students behaving with decorum on prom night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5246,
+      "わたしはあなたの夢を見ました。",
+      "I dreamt about you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5247,
+      "新しいパソコンを買わねばなりません。",
+      "I have to get a new computer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5248,
+      "負けない！",
+      "I won't lose!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5249,
+      "学校に遅刻した。",
+      "I was late to school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5250,
+      "もうすぐ授業が再開する。",
+      "Classes are starting again soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5251,
+      "くしゃみが出そう・・・ティッシュちょうだい。",
+      "I think I'm gonna sneeze. Give me a tissue.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5252,
+      "この日はただ時間とお金の無駄だった。",
+      "This day was just a waste of time and money.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5253,
+      "でもあなたは私に言ってくれなかったでしょ！",
+      "But you've never told me about this!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5254,
+      "自分のウェブサイトの構成を変えた。",
+      "I've changed my website's layout.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5255,
+      "まだ晴れている間に洗濯をしなければなりません。",
+      "I have to do laundry while it's still sunny.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5256,
+      "ごめん。出来るとは思えないよ。",
+      "Sorry, I don't think I'm gonna be able to.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5257,
+      "時間はたっぷりあった。",
+      "You had plenty of time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5258,
+      "私を批判するのは止めて！",
+      "Stop criticizing me!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5259,
+      "ねぇ私に話してよ、トラング。",
+      "Come on! Talk to me, Trang.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5260,
+      "ほぼ終わった。",
+      "I'm almost done.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5261,
+      "いくつサンドイッチ残ってるの？",
+      "How many sandwiches are there left?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5262,
+      "窓から日が沈むのを見ることができるだろう。",
+      "We could see the sunset from the window.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5263,
+      "私が絶対勝てないってあなた言った？",
+      "Did you say that I could never win?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5264,
+      "外は真っ暗だ。",
+      "It's all dark outside.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5265,
+      "何が起こったの？アパート全体水浸しだよ。",
+      "What happened? There's water all over the apartment.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5266,
+      "夏休みの間、私は夜中に夕食を食べていた。",
+      "During summer breaks, I ate dinner at midnight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5267,
+      "自殺なんてするんじゃない。",
+      "Never try to die.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5268,
+      "この業界ではもう年をとりすぎている。",
+      "I am too old for this world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5269,
+      "税金を払ったら実生活の始まりだ。",
+      "Life begins when you pay taxes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5270,
+      "彼は彼の人生の話を私にしてくれた。",
+      "He told me the story of his life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5271,
+      "何を話しているの？",
+      "What are you talking about?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5272,
+      "飴がほしい。",
+      "I want a piece of candy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5273,
+      "今日はきっと楽しくなると思っていたよ。",
+      "I knew that today would be fun.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5274,
+      "いつご飯食べるの？お腹空いたよ。",
+      "When are we eating? I'm hungry!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5275,
+      "学校は好きじゃない。",
+      "I don't like school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5276,
+      "明日授業があります。",
+      "I have class tomorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5278,
+      "「ありがとう」「どういたしまして」",
+      "\"Thank you.\" \"You're welcome.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5279,
+      "冬は私の一番好きな季節です。",
+      "Winter is my favorite season.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5280,
+      "あなたからさまざまなことを学びました。",
+      "I learned a lot from you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5281,
+      "彼女は無理なお願いをしている。",
+      "She's asking for the impossible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5282,
+      "彼は跡形もなく姿を消してしまったんだ。",
+      "He disappeared without a trace.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5283,
+      "コミュニケーションなしに進展はあり得ない。",
+      "There cannot be progress without communication.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5284,
+      "私はひざを曲げずに両方の手のひらを床に付けることができる。",
+      "I can place the palms of my hands on the floor without bending my knees.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5285,
+      "誰しも、夢はかなうと信じたいものだ。",
+      "Everyone would like to believe that dreams can come true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5286,
+      "夢を実現するのに一番良いのは目を覚ますことである。",
+      "The best way to make your dreams come true is to wake up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5287,
+      "世界は君を中心に回っているわけではないんだよ。",
+      "The world doesn't revolve around you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5288,
+      "この世は、愚か者だらけ。",
+      "The world is full of fools.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5289,
+      "私の命が危ないと言ってるわけですか？",
+      "Are you saying my life is in danger?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5290,
+      "僕の人生がどんなものか、君は分かっているのか？",
+      "Do you have any idea what my life is like?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5291,
+      "この場所には不思議な雰囲気がある。",
+      "This place has a mysterious atmosphere.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5292,
+      "これにつきまして、お考えをお聞かせ願えればと存じます。",
+      "I look forward to hearing your thoughts on this matter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5293,
+      "同性愛者ですが何か？それが犯罪だとでも？",
+      "So what if I am gay? Is it a crime?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5294,
+      "彼のいない人生はむなしい。",
+      "My life is hollow without him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5295,
+      "私の母はオレンジジュースを二本買った。",
+      "My mother bought two bottles of orange juice.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5296,
+      "彼女は黒い帽子をかぶっていた。",
+      "She was wearing a black hat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5297,
+      "私たちは朝食にパンケーキを作った。",
+      "We made pancakes for breakfast.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5298,
+      "きょう何を昼食に食べましたか。",
+      "What did you eat for lunch today?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5299,
+      "午後はずっと友人とおしゃべりをして過ごした。",
+      "I spent the whole afternoon chatting with friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5300,
+      "私はもっと自立したいと思っている。",
+      "I want to be more independent.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5301,
+      "そこに一日中ただ立っているつもりかい？",
+      "Are you just going to stand there all day?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5302,
+      "ウサギには長い耳と短い尾がある。",
+      "A rabbit has long ears and a short tail.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5303,
+      "私の心は幸福感でいっぱいだった。",
+      "My heart was filled with happiness.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5304,
+      "彼は嫌な思い出が消えることを願っている。",
+      "He wishes to erase bad memories.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5305,
+      "私は秘密を漏らしたりしません。",
+      "Your secret will be safe with me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5306,
+      "君の愚痴はもう聞きたくないよ。",
+      "I don't want to hear any more of your complaining.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5307,
+      "そんな不当な提案は、拒否すべきだったのに。",
+      "You should have refused such an unfair proposal.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5308,
+      "数学はただ公式を暗記すればいいというものではない。",
+      "Mathematics is not just the memorization of formulas.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5309,
+      "そういう印象を与えるつもりではなかったんです。",
+      "I didn't mean to give you that impression.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5310,
+      "やった！2回続けて勝っちゃった！",
+      "Yes! I won twice in a row!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5311,
+      "ファストフードはもう飽きた。",
+      "I'm tired of eating fast food.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5312,
+      "バカンスに行くのが待ち遠しい。",
+      "I can't wait to go on a vacation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5313,
+      "うんざりするのにももう疲れた。",
+      "I'm sick and tired of being sick and tired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5314,
+      "もし電気がないと、私たちの暮らしがどのようなものになるか想像できますか。",
+      "Can you imagine what our lives would be like without electricity?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5316,
+      "彼の話はあまりにも馬鹿げていたので誰も信じなかった。",
+      "His story was too ridiculous for anyone to believe.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5317,
+      "私はこのプロジェクトに参加できることを誇りに思います。",
+      "I am proud to be a part of this project.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5319,
+      "どこにいますか？",
+      "Where are you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5320,
+      "どこに行きますか？",
+      "Where are you going to?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5321,
+      "体を大事にしなさい。",
+      "Take good care of yourself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5322,
+      "日本には美しい都市が多い。例えば京都、奈良だ。",
+      "Japan is full of beautiful cities. Kyoto and Nara, for instance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5323,
+      "どこから来ましたか？",
+      "Where are you from?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5324,
+      "彼のことを知らない。",
+      "I don't know him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5325,
+      "何歳ですか。",
+      "How old is he?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5326,
+      "土曜日までに本を返さなければなりません。",
+      "I have to give back the book before Saturday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5327,
+      "ハロー、問題が解決したよ。以上お知らせでした。",
+      "Hi, I just wanted to let you know that the problem is fixed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5328,
+      "どうしてノートパソコンは持っているのに携帯電話は持っていないの？",
+      "How can you have a laptop and not a cell phone?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5329,
+      "私は友達とビールを飲みに行った。",
+      "I went to drink a beer with friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5330,
+      "彼らは言い争いをした。",
+      "They quarreled.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5331,
+      "私はキャビアを食べた。",
+      "I ate caviar.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5332,
+      "いくらですか？",
+      "How much is it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5333,
+      "クレジットカードでも良いですか？",
+      "Do you accept credit cards?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5334,
+      "すぐに伝票をお持ちします。",
+      "I'll bring you the bill immediately.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5335,
+      "ごめん、お釣りが無い。",
+      "I'm sorry, I don't have change.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5336,
+      "状況は私たちが思っていたよりも悪い。",
+      "The situation is worse than we believed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5337,
+      "彼らはなぜなのかさえ知らない。",
+      "They don't even know why.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5338,
+      "私はあなたに本当のことを言って欲しい。",
+      "I want you to tell me the truth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5339,
+      "あなたは私が出発してから到着した。",
+      "You arrived at the moment I left.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5340,
+      "私は友達に話しかけた。",
+      "I talked to friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5341,
+      "映画は2時に始まった。",
+      "The film started at 2 o'clock.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5342,
+      "映画は2時間続いた。",
+      "The film lasted 2 hours.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5343,
+      "あなたが戻って来てくれて嬉しいです。",
+      "I'm glad to see you back.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5344,
+      "あなたはすっかり変わりましたね。",
+      "You changed a lot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5345,
+      "何が起きたのか話して下さい。",
+      "Tell me what happened.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5346,
+      "彼女達は真面目な子たちです。",
+      "They are sensible girls.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5347,
+      "あなたって、なんてきれいなんでしょう！",
+      "How beautiful you are!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5348,
+      "あなたはもっと仕事をしなければなりません。",
+      "You must work more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5349,
+      "成功だ！",
+      "We succeeded!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5993,
+      "マリアさんの髪は長いです。",
+      "Maria has long hair.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5996,
+      "あしたは、来なくていいよ。",
+      "You don't have to come tomorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6001,
+      "薬を飲まなければなりません。",
+      "I have to take medicine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6004,
+      "ここで写真を撮らないでください。",
+      "Please do not take photos here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6006,
+      "奈良は静かで、きれいな町です。",
+      "Nara is a quiet and beautiful city.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6010,
+      "公園を散歩しています。",
+      "I'm taking a walk in a park.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6013,
+      "私の趣味は音楽を聞くことです。",
+      "My hobby is to listen to music.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6015,
+      "いくら考えても、わかりません。",
+      "No matter how much I consider it I do not understand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6018,
+      "暇だったら、手伝ってください。",
+      "If you are free, give me a hand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6021,
+      "日曜日でも、働きます。",
+      "I work even on Sunday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6039,
+      "どうしてそんなに日本の歴史に詳しいの？",
+      "How come you know so much about Japanese history?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6056,
+      "彼は1888年7月28日に生まれました。",
+      "He was born on July 28th, 1888.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      48301,
+      "休みは終わった。",
+      "The vacation is over now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      48302,
+      "どこに住んでいますか？",
+      "Where do you live?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74008,
+      "この天気とは気長に付き合っていくしかない。",
+      "You have to learn to put up with this weather.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74009,
+      "10分だけ付き合おう。",
+      "I can spare you just 10 minutes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74010,
+      "私は気が短いし、口も軽い男だ。",
+      "I'm short-tempered, and a loose-tongued man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74011,
+      "彼氏が留置所に入って10日経ちました。",
+      "It's been 10 days since my boyfriend went to jail.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74012,
+      "汚い行為の報いは必ず自分に返ってくる。",
+      "What goes around comes around.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74013,
+      "そちら様のお電話番号をいただけますか。",
+      "May I please have your telephone number?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74014,
+      "そうしたなかで急速な進歩を遂げてきたのが、ITである。",
+      "In the midst of this, it is IT that has made great progress.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74015,
+      "いいからさっき盗ったモノを、カバンの中から出しなさい。",
+      "Never mind that, just take out what you've just nicked from your bag.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74016,
+      "肩慣らしには丁度いいかも。",
+      "It could be just right for a warm up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74017,
+      "社長さんの車種と色は？",
+      "The colour and make of the president's car are?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74018,
+      "虫歯を侮ると命に係わる場合もあるのです。",
+      "Making light of cavities can be a matter of life and death.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74019,
+      "馬鹿が移るまえにそのような宗教に関わらんほうがいい。",
+      "You should stay away from cults like that before you turn into a moron.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74020,
+      "バカがうつる、近づくな。",
+      "Stay away from me, I'll catch the stupid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74021,
+      "前の歯医者さんに、たばこをやめるなら、ヤニ取りしてあげる・・・といわれたそうです。",
+      "He said that his previous dentist told him that he'd remove nicotine stains if he stopped smoking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74022,
+      "歯医者で歯についたたばこのヤニを取ってもらうと、費用はどれくらいかかるでしょう？",
+      "About how much does it cost to have a dentist remove cigarette tar from your teeth?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74023,
+      "どこの関節がはずれたの？",
+      "Which joint did you dislocate?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74025,
+      "PC内部のタイマー用ボタン電池が切れた。",
+      "The button battery in the PC's internal timer has gone flat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74026,
+      "そして、この遊具には滑り台のデッキに上がる方法がもう一つあります。",
+      "And there is one more method of climbing up to the slide deck.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74028,
+      "あなたの行くところなら、どこへでも付いてゆくと決めたのだもの。",
+      "You see I've resolved to follow you wherever you go.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74029,
+      "無関係の人を殺るな！",
+      "Don't kill off bystanders!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74030,
+      "私も親の面倒とか見られないですね。",
+      "I can't look after my parents and such either.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74031,
+      "『北の国から』は、北海道富良野市を舞台にしたフジテレビジョン制作のテレビドラマ。",
+      "\"From the North Country\" is a TV drama produced by Fuji TV and set in Furano in Hokkaido.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74032,
+      "髪も上げたほうが私は好きだ。",
+      "I also prefer it with the hair worn up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74033,
+      "前髪が、おでこにかからないように髪を上げることをおすすめします。",
+      "I recommend putting up your hair so your fringe doesn't get on your forehead.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74034,
+      "どうしてこんな上等のぶどう酒を今まで取って置いたのか。",
+      "Why have you kept such an excellent wine back till now?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74035,
+      "身命をかけて職務を実践し、すべての警察官の心に火をともしてくれました。",
+      "He risked his life to carry out his duty and inspired police officers everywhere.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74036,
+      "この新聞はロハだ。",
+      "This newspaper is free.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74037,
+      "政府が住民に問う一般投票を実施しました。",
+      "The government put the question to the people in a referendum.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74039,
+      "妹の咲子です。俺と年子で、今受験生です。",
+      "This is my little sister Sakiko. She was born the same year as me and is now studying for her exams.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74040,
+      "0.3のシャー芯って何であんなに高いのですか？",
+      "Why are '0.3' pencil leads so expensive?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74041,
+      "幼なじみが春から大阪の大学に行くらしい。",
+      "Apparently an old friend of mine is going to a university in Osaka in Spring.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74042,
+      "手が寒さで震えたは、少しオーバーですみません。",
+      "Sorry, \"my hands shuddered with the cold\" was a bit over the top.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74044,
+      "いい監督を探すのに3年費やしたが、見つからなかった。",
+      "I spent three years looking for a good director, but couldn't find one.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74045,
+      "今まで使っていたものを今朝部屋でボール遊びをしていて、わってしまったのです。",
+      "I broke the one I've been using till now this morning while playing with a ball in the room.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74046,
+      "結果、雨の日は部屋の中でボール遊びをしています。",
+      "As a result, we play ball inside on rainy days.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74047,
+      "勧工場には約２０の出店が並んだ。",
+      "There was a row of about 20 stalls at the fair.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74048,
+      "マリア・カラスは有名なオペラ歌手でした。",
+      "Maria Callas was a famous opera singer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74049,
+      "「何を考えてるの？」「別に・・・」",
+      "\"What are you thinking about?\" \"Nothin'...\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74050,
+      "Windows95対応のゲームを動かしたいのです。",
+      "I want to run a Windows 95 game.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74051,
+      "選挙に勝つには「見た目」が何割？",
+      "How much of winning an election is down to looks?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74052,
+      "義務は、許可通知の後、発行料を支払った後も続く点に留意。",
+      "It should be noted that the duty continues after a notice of allowance is mailed and the issue fee is paid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74053,
+      "それは確かに一案です。",
+      "That's certainly one possibility.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74054,
+      "納税者の目線で努力を致したいと思います。",
+      "I want to work from the taxpayers' point of view.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74055,
+      "６月末に参加者を募ったら１週間弱で約５００席が予約でいっぱいになった。",
+      "When participants were sought at the end of June all, about 500, seats were reserved in under a week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74057,
+      "いつから日本人は精白米を食べるようになったのですか？",
+      "When did the Japanese start eating polished rice?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74058,
+      "ハバロフスク市が極東ロシアで大都会の一つです。",
+      "Khabarovsk is among the largest cities of the Russian Far East.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74059,
+      "ただ、調子を合わせているんじゃない。本当に、私の気持ちを分かっていて同情している目だった。",
+      "He wasn't just humouring me. Those were the eyes of someone who really understood my feelings and sympathised.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74060,
+      "女性に彼氏がいるかいないかの探りを入れるベストな方法が有れば教えてください。",
+      "If there's a good way to sound out whether a woman has a boyfriend or not please tell me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74061,
+      "たまには偏差値の高い人とレベルの高い会話してみたい。",
+      "I like to have a deep conversation with a more academic person from time to time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74062,
+      "このオンボードというのは平たく言えば「グラフィックカードがついていない」ものだ。",
+      "Frankly speaking, this 'on board' means \"doesn't have a graphics card\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74063,
+      "殺人事件の背後に潜むミステリーを解き明かせ。",
+      "Solve the mystery lurking behind the murder!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74064,
+      "同じ頃、事務員・有村夏恵は、今月を限りに退職する旨を五鬼上に申し入れた。",
+      "At the same time, the clerk Natsue Arimura told Gokijo of her intent to resign after this month.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74065,
+      "いよいよ今週を限りに、しばらくのお休みです。",
+      "I've finally got some vacation coming as of the end of this week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74066,
+      "考えたんだけど、やっぱりこういうのはよくないから、今日を限りに別れよう。",
+      "I've thought about it, and what we're doing is just not right, so let's break up after today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74067,
+      "非会員は50ドル増しとなります。",
+      "Non-members pay an additional 50 dollars.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74068,
+      "彼女は哀れを誘う有様だった。",
+      "She was in a piteous state.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74069,
+      "俺を哀れに思って助けてくれたのさ。",
+      "He took pity on me and helped me out.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74070,
+      "彼はくたくたの背広を着ていた。",
+      "He was wearing a threadbare suit.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74071,
+      "彼はトロフィーを高々と差し上げた。",
+      "He held the trophy up high.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74072,
+      "木造建築物は火がつきやすい。",
+      "Wooden buildings catch fire easily.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74073,
+      "靴ひもがとけた。",
+      "My shoelaces came undone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74074,
+      "カーテンに火が点いた。",
+      "The curtain caught fire.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74075,
+      "赤鉛筆を忘れた子どもには、きちんと借りに来させた。",
+      "I made sure that children who'd forgotten their red pencil came to borrow one.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74076,
+      "「じゃ留年しなかったら付き合ってくれんの？」「タラレバ話って好きじゃないの」",
+      "\"So, you'll go out with me if I don't have to repeat a year?\" \"I don't care for 'what if' stories.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74077,
+      "「少しうちに寄っていかない？」「いいの？」「うち共働きで親は遅いの」",
+      "\"Want to drop round my place?\" \"Can I?\" \"My parents come home late as they both work.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74078,
+      "早川くん、中間テストの結果でてたわよ。またトップ！",
+      "Hayakawa, the midterm results are out. You're top again!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74079,
+      "木工芸では、木を、硬木、軟木と、唐木に分類します。",
+      "In woodworking, we classify wood as hardwood, softwood or exotic wood.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74080,
+      "軟木の絶縁された部屋およびよいヒーターはサウナのための絶対必要である。",
+      "An insulated soft-wood room and a good heater are the absolute necessities for a sauna.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74081,
+      "２回目の人工内耳移植への低所得者医療扶助制度の適用不許可を取り下げる。",
+      "Decision to disallow Medicaid for second cochlea implant withdrawn.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74082,
+      "あなたの美意識を満足させるものは何ですか？",
+      "What is it that satisfies your aesthetic sense?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74083,
+      "職場でOutlookのスケジュールを使用していますが、ＰＤＡを購入しシンクロさせたいと考えています。",
+      "I use Outlook's scheduler at work and I think I'd like to buy a PDA and synchronize them.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74085,
+      "迷彩のショートパンツを履く場合、上は何色のTシャツが合いますか？",
+      "When you wear camo shorts, what colour t-shirt goes with that?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74086,
+      "例えば、たばこをぷかぷか吸う先生が、たばこを吸う生徒に注意してもその注意は矛盾しているだろう。",
+      "For example, if a chain-smoking teacher cautions a pupil for smoking, that warning is self-contradictory.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74087,
+      "Xbox 360については「いいハードです」と開口一番切り出した。",
+      "On the Xbox 360 the very first thing he said was \"good hardware.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74088,
+      "「ご注文は？」「オレンジジュース」「アイス付きで？」「そう」「まいど」",
+      "\"Your order?\" \"Orange juice.\" \"With ice?\" \"Yes.\" \"Thanks for your business.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74089,
+      "我々を見てにたりと笑った。",
+      "He grinned broadly at us.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74090,
+      "「ちょっとカタいかな～」「カタい？」「粘度が高すぎるってことさ」",
+      "\"Might be a bit stiff...\" \"Stiff?\" \"I mean the viscosity is too high.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74091,
+      "「何も聞いていないので何も言えない」と困惑の表情を浮かべた。",
+      "He said with a perplexed expression, \"I've heard nothing, so I can't say anything.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74093,
+      "私たちはとっても仲良しでお互いの家をよく行き来する仲でした。",
+      "We were very good friends and often visited each other's homes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74094,
+      "ほお紅や口紅を差すだけで表情や笑顔がどんどん変わってくるんです。",
+      "Expressions and smiles change like that just from applying rouge and lipstick.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74095,
+      "初期の自覚症状としては、排尿障害がありますが、多くの場合、はっきりとした症状がありません。",
+      "One of the early noticeable symptoms is trouble with urination, but often there are no clear symptoms.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74096,
+      "私の娘は尻が重いので困る。",
+      "My daughter's slowness to take action is a pain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74097,
+      "副作用としては、視力障害があります。",
+      "This has visual impairment as a side effect.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74098,
+      "「お見事、よくやった」と小川選手を褒め称える報道が多かった。",
+      "There were many journalists who praised Ogawa with, \"bravo, good show!\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74099,
+      "ママ～！あのお姉ちゃんとお兄ちゃん、お手手繋いで、すっごく仲良しさんだね～！",
+      "Mama! That lady and man are holding hands, they're great friends aren't they!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74100,
+      "カミナリが光ったその後【くわばらくわばら】と唱えたもしくは、唱える人を見たことがあるだろう。",
+      "I expect you've chanted \"kuwabara kuwabara\" after a lightning flash, or have seen somebody do so.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74101,
+      "東北・秋田新幹線が運転を見合わせるなど交通も混乱した。",
+      "Traffic was also disrupted including the suspension of the Akita, Tohoku bullet train.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74102,
+      "気をつけて。警察の犬がかぎ回ってる。",
+      "Watch out! A police spy is snooping around.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74103,
+      "ワインを冷やしておいてくれたとは気が利いてるね。",
+      "How thoughtful of you to have chilled some wine for us.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74104,
+      "官軍に入城を許すとはどういう了見だ。",
+      "What do you think you're doing letting the loyalists into the castle?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74105,
+      "なんとかそこで支えよ。入市を許すな。",
+      "Hold them there! Don't let them into the city!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74106,
+      "「クレオパトラ」は美人の代名詞になっている。",
+      "The name Cleopatra has become a byword for a beautiful woman.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74107,
+      "「親父これって・・・真剣？」「当たり前だろう、決闘なのだからな」",
+      "\"Dad, this a real sword?\" \"Of course, it is a duel after all.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74108,
+      "あなたはどこの国の出身ですか。",
+      "Which country are you from?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74109,
+      "日本語のソフトを落とすコツ・いいサイトありませんか？",
+      "Are there any knacks, or good sites, for downloading Japanese software?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74110,
+      "赤ちゃんは泣かせたままにしてはいけないのでしょうか？",
+      "Is it wrong to leave my baby crying?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74111,
+      "たまには赤ちゃんを泣かせておくのもいい。",
+      "It's OK to leave the baby to cry on occasion.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74112,
+      "本状の持参人は友人の鈴木君です。",
+      "The bearer of this letter is my friend Suzuki.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74113,
+      "この百科事典は検索に便利である。",
+      "This encyclopaedia is convenient for looking up things.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74114,
+      "その車は動こうとしなかった。",
+      "The car wouldn't start.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74115,
+      "私は料理をしますが、とんでもなく下手くそです。",
+      "I cook, but I'm really crap at it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74116,
+      "たまにはビール以外のお酒をちびちび舐めるのも良いでしょう。",
+      "It's nice to sip and savour drinks other than beer as well from time to time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74117,
+      "ここのソースは舐めてみるとちょっと塩っぱい。",
+      "If you taste this sauce you'll find it a bit salty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74118,
+      "彼は敵を料理した。",
+      "He easily licked his opponent.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74119,
+      "良い所：様々なコンボで自由に敵を料理する楽しさ。",
+      "Good points: The pleasure of disposing of enemies with a variety of combos.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74120,
+      "ようやく夜が明けて長い夜が終わった。",
+      "Finally dawn broke; the long night had ended.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74121,
+      "年を取ると目ざとくなる。",
+      "As one grows old, one becomes a light sleeper.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74122,
+      "彼は古代史の分野で突っ込んだ研究をしている。",
+      "He's doing in-depth research on ancient history.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74123,
+      "「なあ、そこの姉さん」「え？」「ちょっと相談に乗ってくれないか？」",
+      "\"Say, you, the lady over there.\" \"Eh?\" \"Could you give me a bit of advice?\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74124,
+      "実も結ぶが、挿し木でも根付くらしい？",
+      "It bears fruit, but it seems it may even set root from cuttings?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74125,
+      "先ずは憧れの作家の文章の呼吸をつかむためにひたすら筆写、丸写しをする。",
+      "First, in order to get a feel for your favourite author's work, transcribe and copy in full.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74126,
+      "ついに剣道の呼吸をつかんだ。",
+      "I've finally got the knack of kendo.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74127,
+      "4つのレジスタは、呼び出された関数側が保存する。",
+      "The contents of the four registers are preserved by the called subroutine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74128,
+      "黒魔法の話を聞きたいです。学院ではさわりしか聞いたことがないんですが興味があります。",
+      "I'd like to hear about black magic. I was only told the highlights in the academy, and it interests me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74129,
+      "それは君の腕次第かな。期待してるよ。",
+      "I suppose that depends on how good you are. I'm counting on you!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74130,
+      "ここの下りも手掛かりがないので危険だ。",
+      "The downclimb here is also dangerous as there are no handholds.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74131,
+      "明るい笑顔で2人は光り輝く未来を歩み始めたんだ。",
+      "Smiling cheerfully, the two began to walk off into their brilliant future.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74132,
+      "彼は思ったことを口にする。",
+      "He's a plain speaker.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74133,
+      "美術館の東の陳列棟は清掃のため閉鎖されていた。",
+      "The museum's eastern gallery was closed for cleaning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74134,
+      "条約の精神が没却されていた。",
+      "The spirit of the treaty was ignored.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74135,
+      "電話で済まそうと思いました。",
+      "I thought I could settle it by phone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74138,
+      "社長が社員の主体的な取り組みを促した。",
+      "The president urged employees to act on their initiative.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74139,
+      "私たちは姉妹３人で喫茶店を始めた。",
+      "We three sisters opened a coffee shop.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74140,
+      "パックマンが、ある条件を満たすと追ってくるモンスターを逆襲して食べることができる。",
+      "Pac-Man, when a certain condition is reached, can counter attack and eat the monsters chasing him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74141,
+      "サダムが脅威でないなどと言うのは、赤がかった反戦運動の人達くらい。",
+      "It's only the anti-war pinkos who say things like Saddam isn't a threat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74142,
+      "わははは！そりゃ傑作だ！",
+      "A-ha-ha-ha! What a blunder!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74143,
+      "母ちゃんも同じ事いってたな。だからどうしたってんだよ。オレにゃ関係ない。",
+      "Mum said the same thing. But, so what? It's got nothing to do with me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74144,
+      "ご読了ありがとございました～。",
+      "Thank you for reading to the end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74145,
+      "終わったあとも足が軽い感じがしました。",
+      "I felt very light on my feet afterwards.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74146,
+      "それが高1の時だから17年が経ちました。",
+      "That was when I was in the first year at high school, so 17 years have passed since then.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74147,
+      "彼女は率直にものを言う。",
+      "She's a plain speaker.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74148,
+      "これは兄です。かっこいいですね。",
+      "This is my brother. Handsome, isn't he?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74149,
+      "会社に入ると、自分が望むと望まざるとにかかわらず、会社のために働かなくてはいけない。",
+      "Once you enter a company, you have to work for the company, whether you want to or not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74150,
+      "貧困者が乞食をしていた。",
+      "The pauper was begging for a living.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74151,
+      "上司は僕の仕事振りがいい加減だと決め付けた。",
+      "My boss took me to task for the poor quality of my work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74152,
+      "これは一押しのレストランなんだ。",
+      "This is a highly recommended restaurant.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74153,
+      "アジア諸国などから出稼ぎにきた外国人をメイドとして使うのが常識のようになっている。",
+      "It has become common practise to employ foreigners working abroad from Asian countries as maids.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74154,
+      "東京ミッドタウンは緑がいっぱい！",
+      "There's a lot of greenery in Tokyo Midtown!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74155,
+      "犯人だと思っていた男は事件とは何の関係もなかった。",
+      "The man I thought was the criminal didn't have any connection to the incident.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74156,
+      "しかし、その貸金庫に預けているものを狙った男達に、ハナを誘拐されてしまう。その誘拐犯達とは、実は刑事だった。",
+      "However men, seeking the contents of that safe, kidnap Hana. And those men were really detectives.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74157,
+      "サイレンが急変を知らせました。",
+      "The siren sounded an emergency.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74158,
+      "誰がどんな趣味だろうと君の知ったことか？",
+      "Is it any of your business what someone's hobby is?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74159,
+      "ママー、今あのおにいちゃんすごいころんだよー。",
+      "Mummy, that man just fell flat on his face!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74160,
+      "大学院生のケンは去年アメリカに行った。",
+      "Ken, who is a graduate student, went to the United States last year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74161,
+      "娘はいつも、約束を守らない母親に苛立っていた。",
+      "The daughter was irritated with her mother, who always broke her promises.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74162,
+      "パソコンを持ってない人は、このMP3プレーヤー機能をフルに使いこなせません。",
+      "People who don't have a computer can't make full use of this MP3 player function.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74163,
+      "窓を開ける時は、カーテンは閉めないで下さい。",
+      "Please don't draw the curtains when the window is open.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74164,
+      "しかし、使徒たちはその危険に気付いた。",
+      "However the disciples awoke to that danger.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74165,
+      "僕には彼女の言うことが分かった。",
+      "I got what she was saying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74166,
+      "私は先月結婚式を挙げました。",
+      "I held a wedding ceremony last month.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74167,
+      "私自身も、当社に入社する前の会社では、２度ほどトップに直言した経験があります。",
+      "I myself have, before becoming employed by this company, twice spoken bluntly to the people at the top.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74168,
+      "『極道の妻たち』は、1986年、東映配給網により公開されたヤクザ映画。",
+      "\"Gang Wives\" is a Yakuza movie released in 1986 by Toei Distribution Network.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74169,
+      "日本ではリング状のものが早くから普及したため「避妊リング」と呼ばれることも多い。",
+      "In Japan the ring shaped ones came into use first so they're also often called \"contraceptive rings\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74170,
+      "儲けようとする投機筋に操られているのです。",
+      "It's being manipulated by investors trying to make it rich.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74171,
+      "第１３週：絶対運動と相対運動について学習する。",
+      "Week 13: Learn about absolute, and relative, motion.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74172,
+      "これは遠心力ですがニュートンは絶対運動と見なしています。",
+      "This is centrifugal force; Newton viewed it as absolute motion.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74173,
+      "芝居小屋跡地に学校が建てられたのが1905年4月でした。",
+      "It was April 1905 when a school was built on the site of the theatre.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74174,
+      "心情的には賛成、けれど現実的に反対します。",
+      "I agree on an emotional level, but on the pragmatic level I disagree.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74175,
+      "僕的にはもっと地味ってか渋い服が欲しいんですけどね。",
+      "For my tastes, I'd prefer plainer, or rather, more tasteful clothing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74177,
+      "それを発明した教授は大学から相当の対価を受ける権利がある。",
+      "The professor who invented it has the right to reasonable remuneration from the university.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74178,
+      "特殊能力があるかどうかは分かりませんが、普通の人間以上の力はあった事でしょう。",
+      "I don't know if he has any special powers or not, but he's probably stronger than a normal human.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74179,
+      "化学物質に敏感な人々への配慮がない。",
+      "No consideration is paid to people who are sensitive to chemicals.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74180,
+      "惰性に身を任せているがために今のような現在があるんですね。",
+      "I've ended up in my present state from having indulged myself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74181,
+      "彼の声は悪霊の突然の咆哮にかき消される。",
+      "His voice was drowned out by the wraith's sudden howl.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74182,
+      "結局、法案は提出断念に追い込まれたのだった。",
+      "In the end the bill was forced into being withdrawn.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74183,
+      "殺してやる！ぶっ殺して、踏み潰してやる！くそったれ！死ね！",
+      "I'll kill you! Knock your block off and grind you underfoot! You shithead! Die!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74184,
+      "本書の欠点は、既婚者である著者が非婚をすすめても、説得力を欠く事である。",
+      "The weak point of this book is that it's less than persuasive when the married author recommends not being married.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74185,
+      "町田は古いものと新しいものが入り交じった面白い街です。",
+      "Machida is an interesting city that's a mix of the old and the new.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74186,
+      "このシステムのもとでは、生徒は交替で教えあい、お互いに助け合わなければなりません。",
+      "The basis of this system is that the students must take turns in teaching, they have to help each other.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74187,
+      "だからお互いに助け合う必要があったので、そういう意味では妹との絆は強かった。",
+      "Therefore we had to help each other and in that way the bonds between me and my sister were strong.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74188,
+      "ムクドリのヒナを親鳥に返せますか。",
+      "Can you return starling chicks to their parents?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74189,
+      "最近寝てるときにこむらがえりを起こします。",
+      "Recently I get leg cramps when I sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74190,
+      "ＯＥＣＤの調査で北欧諸国が税率において世界の上位をキープした。",
+      "In the OECD survey, northern European countries are keeping their high ranking in tax-rates.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74191,
+      "当時の農家の暴利はすさまじかった。",
+      "The bloated profits of farmers at the time were something again.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74192,
+      "それを皮切りとして欧州の詩や文学を多数紹介するようになりました。",
+      "With that as a start many European poems and much literature came to be introduced.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74193,
+      "あんな物を投げ下ろせば、運悪く当たった人は、ケガをする。",
+      "If you throw something like that down, if someone's unlucky enough to be hit they'll be injured.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74194,
+      "それは定石通りというだけで、手を抜いたわけではないのです。",
+      "That's just standard practise, it's not like they're cutting corners.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74195,
+      "今日は不燃物のゴミの日です。",
+      "Today is a non-burnable rubbish day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74196,
+      "非の打ち所がない計画は、窮屈だなあ。",
+      "A faultless plan is stifling, isn't it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74197,
+      "２．身頃の肩を縫い合わせる。",
+      "2. Sew together the shoulder of the garment body.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74198,
+      "そうです、異常音は空冷ファンの最後の断末魔だったのです。",
+      "That's right, that strange sound was the final death scream of the cooling fan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74199,
+      "男でも女でも腹が据わっているってのはカッコいいですよね。",
+      "People are cool when they're gutsy, doesn't matter if they're men or women.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74202,
+      "味も濃厚で、炒め物、スープなど中華料理に深みを与えます。",
+      "It also has a strong flavour, and adds depth to Chinese food such as soups and stir-fries.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74203,
+      "toのつかない不定詞を原形不定詞と言う。",
+      "An infinitive without a 'to' attached is called a bare infinitive.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74204,
+      "「ソフトウェア開発」は「モノ作り」ではない。",
+      "\"Software development\" isn't \"manufacture\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74205,
+      "ここで使われている文法形式は現在進行形である。",
+      "The grammatical form employed here is the present progressive.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74206,
+      "制度的に大きな枷となるのは、著作権の問題である。",
+      "Institutionally, a major restraint is the copyright problem.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74208,
+      "人物画を描けるスクールを探しています。",
+      "I'm looking for a school where I can paint portraits.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74209,
+      "彼が新進気鋭の学者と新聞で紹介された男かい。",
+      "Is he the man painted by the newspapers as an up-and-coming scholar?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74210,
+      "面白半分なら来ないで欲しい。",
+      "If you're doing it in fun, I'd rather you didn't come.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74211,
+      "そしてこの法律案が通らなかった場合において、おまえはどういう責任をとるのだ。",
+      "And how will you take responsibility in the case that this bill doesn't pass?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74212,
+      "療養病床が減ればそれができず、一般病床の医療にも支障をきたします。",
+      "If long-term beds are reduced, then it won't be possible to do that and normal sickbeds will also be adversely affected.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74213,
+      "遊び相手がなくて孤独だった。",
+      "I was lonely, with nobody to play with.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74214,
+      "英日の翻訳と日英の翻訳では、英日の翻訳を希望する人のほうが多いようです。",
+      "Between E→J translations and J→E, it appears that more people want English-Japanese translations.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74215,
+      "面疔ができた。小鼻の奥に1個、痛い塊がある。",
+      "I have a facial boil. There's a painful lump at the back of one nostril.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74216,
+      "そんなことを考えながら『我輩はカモである』を再見しました。",
+      "Thinking about those sorts of things, I watched \"Duck Soup\" again.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74217,
+      "ちなみに、それはこの話の後日談にする予定です。",
+      "By the way, I plan to do that for this story's sequel.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74218,
+      "朝夕は冷えるので服装などに注意したい。",
+      "It gets cold in the mornings and evenings, so I want to take care how I dress.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74219,
+      "一生懸命磨きました。困ったのは、意外と低級宝石のストックがないことです。",
+      "I polished for all I was worth. The trouble is that my stock of low-grade gems was surprisingly low.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74220,
+      "小学５年の息子が静岡から名古屋の小学校に転入しました。",
+      "My fifth-year junior school son has transferred into a school in Nagoya from Shizuoka.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74221,
+      "強い乱視はコンタクトレンズのほうが矯正できます。",
+      "Contact lenses are more able to correct strong astigmatism.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74222,
+      "普通、アマチュアでは250ヤード飛べばすごい飛距離だと言われます。",
+      "Normally you'd call 250 yards a great distance for an amateur.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74223,
+      "ふたをして始めは強火、沸騰したら中火にして約７分間煮ます。",
+      "Put the lid on and start at high flame, when it boils set to medium flame and boil for about seven minutes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74225,
+      "私なんぞには野牛と鹿と馬とを描き分けることなど到底出来ない。",
+      "Me? I can't even begin to draw buffalo, deer and horses so you can tell them apart.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74226,
+      "細かい意訳誤訳は気にしないでください。",
+      "Please don't worry about the finer details of free vs mis-translation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74227,
+      "今回、まだ両替していなかったので、日本円を人民元に替える必要があった。",
+      "This time I hadn't converted my money yet, so I needed to change Yen into Yuan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74228,
+      "予定日の夕方に破水しました。",
+      "My water broke on the evening of the predicted birth date.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74229,
+      "椎間板ヘルニアは背骨の間にある椎間板という軟骨が飛び出すものです。",
+      "Disk herniation is when cartilage, called 'intervertebral disk' and found between each vertebra, slips out.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74231,
+      "太陽熱は日本では発電より太陽熱温水器として利用されています。",
+      "In Japan solar heat is used more for solar water heaters than for electricity generation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74232,
+      "こんな歌を残している明治天皇の一面を知っている日本人は少ないのではないだろうか。",
+      "I think there are probably few Japanese who know this side of the Emperor Meiji, the side that left a song like this.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74233,
+      "社屋や従業員に被害はなく、平常通り営業している。",
+      "There was no damage to the office, or workers, and we're in business as usual.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74234,
+      "基本的に俺は短詩が好きだ。短詩の中では、この詩がトップだった。",
+      "Basically I like short poems. Among them this poem was my favourite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74235,
+      "そのろくでなしどもはクビになりましたよ。",
+      "Those good-for-nothing layabouts were sacked.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74236,
+      "占星学は科学的な根拠もないのに、とても人気があって、占星学は信じている人が多いようです。",
+      "Although astrology has no scientific basis, it's very popular and it seems that many people believe in it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74237,
+      "女ってどうして連れションしたがるの？物凄く理解不能。",
+      "Women - why do they want to go to toilet in groups? I don't get it at all.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74238,
+      "微生物学の基本から最新の情報までを網羅する。",
+      "It covers everything from the fundamentals of microbiology to the latest news.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74239,
+      "as may be の文法解釈を教えてください。",
+      "Please explain the grammar of 'as may be'.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74241,
+      "結果次第では、両社に対して2月以来の行政指導が行われる。",
+      "Depending on the results both companies may be put under administrative guidance from February.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74242,
+      "偏頭痛がおこったときに対処するだけではなく、普段の生活のなかで、偏頭痛をなるべく防いでいくのも大事なことです。",
+      "It's the prevention of migraines during daily life that's important, not dealing with migraines when they occur.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74243,
+      "流産はとても辛い経験です。",
+      "Miscarriage is a heart-breaking experience.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74244,
+      "職場・仕事の変化で、かなりストレスがたまっているのもある。",
+      "I've also built up a lot of stress from the change in job and work-place.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74245,
+      "私はストレスがたまると食欲がなくなるのではなく、逆に何か食べないと気が済まなくなる。",
+      "I don't lose my appetite when I get stressed, rather I can't calm down unless I eat something.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74246,
+      "1/4カットの白菜を太めの千切りにザクザク切る。",
+      "Cut the quartered pak-choi into, slightly wide, strips.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74247,
+      "町中見物でもするか？",
+      "Shall we go sightseeing around town?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74248,
+      "「何名様ですか」「３名です」",
+      "\"For how many?\" \"Three.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74249,
+      "「馬鹿」という言葉は、悪い言葉だと言われているが、私の成長してきた環境では、 それほど悪い言葉ではなかったように思う。",
+      "I'm told \"idiot\" is a bad word, but where I grew up it doesn't really feel that bad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74250,
+      "REM睡眠中の脳波は起きている時と同じ脳波であり、夢を見るステージです。",
+      "The brain waves during REM sleep are the same as when awake, and it's the stage when you have dreams.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74252,
+      "ストレスが胃の粘膜を荒らす原因のひとつは次のように考えられています。",
+      "The following is thought to be one of the reasons stress damages the stomach's mucous membrane.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74253,
+      "アルミニウム、マグネシウム、シリコンなどの粉末が爆発する。",
+      "Powders of aluminium, magnesium, silicon, etc. explode.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74254,
+      "道具としての実需がないから品揃えに深みがでない。",
+      "There's no demand for them as tools, so the product line-up is poor.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74255,
+      "細菌などから隔離するため、面会謝絶となっています。",
+      "In order to isolate him from bacteria, and such, he is not allowed visitors.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74257,
+      "教育産業に関する情報を掲載したインターネットサイトには以下のようなものがあります。",
+      "Among the Internet sites that publish information on education related businesses are those given below.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74258,
+      "一戸建より共同住宅に住む世帯の増加率の方が高い。",
+      "The rate of increase in households is higher for apartment houses than for individual houses.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74259,
+      "楽器・機材の質は完全にプロ仕様！ですが値段は何処よりも安い！",
+      "The musical instruments and parts are completely professional quality! And yet the prices are lower than anywhere!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74260,
+      "安価な簡易住宅を提供します。",
+      "We offer low-cost prefabricated houses.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74261,
+      "パプアニューギニアに住むメラネシア人の多くは、かなり強い天然パーマですね。",
+      "Most of the Melanesians living in Papua New Guinea have very curly hair, don't they?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74262,
+      "スーパーボウルを見るために会社を休んでいた事もありました。",
+      "I've sometimes taken time off work to watch the Super Bowl.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74263,
+      "次の動詞はｔｏ不定詞だけを目的語にとります。",
+      "The following verbs only take the to-infinitive as their object.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74264,
+      "ガーデニングの本を見てたら、ドクロマークのついたのがいっぱいあって驚きました。",
+      "When I looked in a gardening book I was surprised by how many were marked poisonous.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74265,
+      "このドクロマークは17世紀後半にイギリスで活動した世界的に有名な海賊キャプテン・キッドにちなんでつけられた。",
+      "This skull and crossbones was named based on the world-famous Captain Kidd who was active in late 17th century Britain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74266,
+      "小学校のときから、酸性・アルカリ性という性質をリトマス紙で調べたりしてきていますね。",
+      "Since primary school we've been checking for the qualities known as acidity and alkalinity with litmus paper.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74268,
+      "中国がより積極的な役割を発揮していくものと信じる。",
+      "I trust that China will go on to take a more active part.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74269,
+      "以前はタバコを吸い、かなりのヘビースモーカーでした。",
+      "I used to smoke. I was quite a heavy smoker.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74270,
+      "恵子は私ほど背が高くない。",
+      "Keiko isn't as tall as I.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74271,
+      "あなた同様私もヤフオクの評価が信じられません。",
+      "I also, same as you, don't trust Yahoo Auction ratings.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74272,
+      "ドアを開けて入ってきたのは、まったく見知らぬ人だった。",
+      "The person who opened the door and came in was an utter stranger.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74273,
+      "私は質問に答えたでしょうか。",
+      "Have I answered your question?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74274,
+      "「寝てた？」「爆睡」「そ、そうか？」「なんかうなされてたよ。怖い夢でも見てた？」",
+      "\"I fell asleep?\" \"Totally.\" \"Really?\" \"You were very restless, did you have a scary dream?\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74275,
+      "仕事を生半可に知っている人が書くことは、できれば避けたい。",
+      "I'd rather not have those written by people who only know their work imperfectly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74276,
+      "もうよろしくてよ。実のない会話にはうんざりですわ。",
+      "That is enough. I have had it with fruitless conversation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74277,
+      "食べられることなくそのたこは、海に帰ったのであった。",
+      "That octopus returned to the sea without being eaten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74278,
+      "足が遅い彼は、もちろんすでに2m差がついた。",
+      "He, being slow-footed, was of course already lagging two meters.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74279,
+      "神は創造者です。天も地も人も、神以外は全て被造物です。",
+      "God is the creator. Heaven and Earth and people and everything apart from God are created.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74280,
+      "彼は戦災孤児をひきとって養女として育てています。",
+      "He adopted a war orphan and is bringing her up as a foster daughter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74281,
+      "生き地獄は、言い過ぎだと私も思う。",
+      "I also think 'living hell' is putting it too strongly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74282,
+      "ゴムをすると確かに性感が落ちるので、出来れば生でしたいです。",
+      "The sensitivity certainly drops if I use a condom, so if possible I'd like to do it bareback.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74283,
+      "インコを飼うために必要なものを揃えましょう。",
+      "Let's get what we need to keep a parrot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74284,
+      "特定の企業を賞賛する書き込みや、逆にライバル企業を貶める書き込みが多い2ch。",
+      "2ch, where there are many posts praising specific companies, or, conversely, denigrating their rivals.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74285,
+      "彼女は無邪気なのか羞恥心がないのか。",
+      "Is she an innocent, or is she just shameless?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74286,
+      "そこそこ腕が立つようになるにはどれくらいの時間がかかるものでしょうか？",
+      "How long does it take to get reasonably skilled?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74287,
+      "彼女たちの口から職場の労働問題が出てくることはほとんどなかった。",
+      "They rarely spoke of the labour problem at their workplace.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74288,
+      "「西遊記」の中には錬金術の話が数多く登場します。",
+      "Many tales of alchemy show up in \"Journey to the West\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74289,
+      "そのため、派遣労働者は劣悪な労働条件の下で働いている。",
+      "For that reason, temporary workers are working under inferior conditions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74290,
+      "彼ほど平々凡々たる主人公は珍しい。",
+      "A protagonist as plain and ordinary as him is rare indeed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74291,
+      "避妊はちゃんとコンドームつけてたのよね？",
+      "You used a condom for birth control, right?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74292,
+      "ロバート・ハンセンが、旧ソ連に秘密情報を売りさばいた容疑で逮捕された。",
+      "Robert Hansen was arrested on suspicion of having sold off secret information to the former Soviet Union.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74293,
+      "夫との間に波風が立つのが恐くて、愛人の存在は知らない振りをしています。",
+      "I'm afraid of discord arising with my husband so I'm turning a blind eye to his mistress.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74294,
+      "ついに我がデジタルグルーヴクラブの定款が完成しました。",
+      "The articles of incorporation have finally been completed for our Digital Groove Club.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74295,
+      "中日間は本当にお互いを知り合うところまでは到達していない。",
+      "The point of true mutual understanding has not yet been reached between Japan and China.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74296,
+      "Boston Dynamicsのロボット「RHex」は、いろんな地形を走れるすごいやつです。",
+      "Boston Dynamic's robot, RHex, is an amazing piece of work that can run over various terrains.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74297,
+      "私の駄文を見ていただきありがとうございます。",
+      "Thank you for looking at my poor scribblings.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74298,
+      "仕事をそつなくこなすことを会社は求めていることはわかります。",
+      "I know companies are looking for work carried out flawlessly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74299,
+      "う～む、相貌から判断するに上海からか。",
+      "Hrmmm, to judge from their looks they might be from Shanghai.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74300,
+      "水道水で年1回、井戸水なら年2回の水質検査をお勧めします。",
+      "We recommend that mains water have a water-quality test carried out once a year, well water twice a year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74303,
+      "くれぐれも浄水器の悪質訪問販売業者や無料点検商法にはご注意ください。",
+      "Please exercise every caution against cowboy salesmen of water purifiers and fraudulent-test sales.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74304,
+      "飼鳥の医学―病気の診断とその治療。",
+      "Avian medicine - diagnosis and treatment of illnesses.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74305,
+      "山越えの道は狭く、しかも急勾配だった。",
+      "The road across the mountain was narrow, and what's more, it was a steep slope.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74306,
+      "そこに赤井選手も加わり、ゴール前は混戦模様となった。",
+      "There Akai joins them and it becomes a free-for-all in front of the finish line.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74307,
+      "トップのリーダーは犬の行動学では「アルファ」と呼ばれ、以下「ベータ」「ガンマ」と続きます。",
+      "In dog ethology the leader is called 'alpha'; after that it continues with 'beta' and 'gamma'.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74308,
+      "当事者が公証役場に行く場合、下記のものが必要になります。",
+      "When one goes to the notary public's office, the following are required.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74309,
+      "では、CGを作る場合はどのように光源を使用すればよいのであろうか。",
+      "Then, when you're making CG, how should you use light sources?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74311,
+      "企業経営で活躍するために必要となるのが多くの仲間と仕事を遂行するための協調精神です。",
+      "What you need to take part in business management is the team spirit to work with many colleagues.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74313,
+      "なお、会社説明会後でも、会社見学は随時受け付けております。",
+      "Furthermore, even after the company information session, we sometimes hold company tours.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74314,
+      "王手をかけられたほうは、玉を逃げるなどの方法で王手を防がねばなりません。",
+      "The checked player must find a way for the king to escape and block the check.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74315,
+      "直径23m(下段)及び18m(上段)、高さ5ｍの二段式の円墳である。",
+      "It is a two level style round burial mound, 23m diameter (lower level), 18m (higher).",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74316,
+      "陰影に気をつけてみたのですがなかなかうまくいかないです。",
+      "I tried to take care with the shadows, but it just doesn't go very well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74317,
+      "ワインにはいろいろなタイプがあり、それによって育成の仕方もさまざまです。",
+      "There are various types of wines and the way they are matured varies accordingly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74318,
+      "玄関にも取り付け可能な暗証タイプです。",
+      "This is a code lock type that you can use on the entranceway as well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74320,
+      "テクトロニクスの新ソフトウェアは、ロジック・アナライザを使う顧客のニーズにまさしく応えるものです。",
+      "Tektronix's new software perfectly responds to the needs of customers using logic analysers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74321,
+      "皆さんは、モラルを大切にしていますか。",
+      "Do you all place great importance on morals?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74322,
+      "ペットロスとは、ペットを失った飼い主に起きるショックや怒りなどの反応をいう。",
+      "\"Pet loss\" refers to the reactions of shock and anger that occur in owners who have been bereaved of their pets.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74323,
+      "リスクマネーとは、ハイリスクながらハイリターンを求める投資に投入される資金のことをいう。",
+      "\"Risk money\" refers to funds placed in investments that seek high-return, although high-risk, investments.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74324,
+      "米国にノウと言えるのか？",
+      "Can we say \"No\" to America?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74325,
+      "今年もいくつか怪しいグッズを見つけたので、それらをまとめて紹介しよう。",
+      "This year again I found a number of dodgy goods so I'll introduce them all here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74326,
+      "カウンターの値が指定の「キリ番」になったら記念メッセージを表示させます。",
+      "When the counter value reaches the assigned 'lucky-number' it displays a congratulatory message.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74328,
+      "まずはオシロでタイミングを確認してみて下さい。",
+      "First, try to confirm the timing by oscilloscope.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74329,
+      "『うぐいす侍』人間愛とユーモア溢れる侍物語。",
+      "\"The Nightingale Samurai\" is a samurai tale full of humanity and humour.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74330,
+      "良い医者は患者に説明する時、人体模型を使うなどして、わかりやすく説明してくれる。",
+      "Good doctors explain things to patients in easily understandable ways, using anatomical models and such.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74331,
+      "いわゆる裏方仕事もたくさんあります。",
+      "There's also a great deal of so called behind-the-scenes work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74333,
+      "若い男女が人里離れた洋館で恐怖の一夜を過ごすという、ホラーの定番スタイルだ。",
+      "It's textbook horror: young men and women spending a night of terror in a secluded mansion.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74334,
+      "さらに、横から見ると、前歯は出っ歯の状態にあります。",
+      "Moreover, when viewed from the side, the front teeth are protruding.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74335,
+      "排卵の有無を調べる方法はありますか？",
+      "Is there some way to check for ovulation?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74336,
+      "MPEG-4 AVC録画の実力テスト：使いやすさはもとより、画質・音質の実力も高い。",
+      "MPEG-4 AVC recording practical test: It was always easy to use, now the picture and sound quality is high too.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74337,
+      "ニワトリの赤く立派なトサカは性別や種類を見分けるときに役立っていると考えられている。",
+      "The cockerel's splendid red cockscomb is thought to play a part in determining gender and breed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74338,
+      "せっかく採用した派遣社員がすぐに辞めてしまった。",
+      "The temporary workers that we managed to employ left work right away.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74339,
+      "どこかへ逃避行したい。蒸し暑い夏はそんな気分になりがち。",
+      "I want to disappear somewhere! I tend to feel like that in sultry summers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74340,
+      "トピ主さんが親思いの娘さんであることはわかります。",
+      "I can tell that you're a daughter who cares much for your parents.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74341,
+      "そのため、いつも清新な雰囲気に包まれますが、今回もその通りの充実した一日となりました。",
+      "For that reason it's always held in a fresh atmosphere, and this time too it was a fulfilling day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74342,
+      "野球人でこれほど神格化された男もいない。",
+      "No baseball player has been as deified as this man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74343,
+      "よって流通するマネーが減り、物価上昇は鎮静化する。",
+      "Thus money in circulation drops, and price escalation quietens down.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74344,
+      "いびつな野菜はお嫌いですか？",
+      "Do you hate misshapen vegetables?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74345,
+      "とにかくよさげな事は試してみようと思っているとこです。",
+      "In any case, now I'm considering trying out some likely things.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74346,
+      "セーラは恨むような女の子ではないだろうが。",
+      "Well, I don't think Sara is the sort of girl to bear grudges.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74347,
+      "平成１６年１月１日から、改正労働基準法が施行されます。",
+      "The reformed Labour Standards Act will be in force from Jan 1st 2004.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74348,
+      "ひんぱんに吐血する場合は、救急車を呼ぶか、近くの内科医に往診してもらう。",
+      "If you frequently spit-up blood you should call an ambulance or have a nearby physician make a house call.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74349,
+      "なんてつむじ曲がりなやつだ。",
+      "What a crank he is!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74350,
+      "わびをいれるなら早い方がいいだろう。",
+      "If you're going to apologise, sooner is better.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74351,
+      "気になる男性の性欲を刺激するにはどうすればよいのでしょうか？",
+      "What should I do to arouse desire in the man I'm interested in?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74352,
+      "今日の豆知識コーナー！ 今日は「カルピス」の由来について。",
+      "Today's trivia corner! Today it's about the origin of Calpis.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74353,
+      "女性ホルモン分泌の乱れが不妊症の大きな原因です。",
+      "Female hormone imbalance is a major cause of infertility.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74354,
+      "シロオニタケは毒菌だけど、存在感があって好きだなあ。",
+      "Shiroonitake is a poisonous mushroom but it has real presence, and I like it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74356,
+      "自然な状態の髪の毛には、油分が含まれています。",
+      "There is oil in hair in its natural state.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74357,
+      "暴力や脅しによって金品を奪い去る事件も多発している。",
+      "Also many incidents of robbery by threats and violence are occurring.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74358,
+      "この大分類には、金融業又は保険業を営む事業所が分類される。",
+      "Into this broad category fall companies that run money lending and insurance businesses.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74359,
+      "このブログは情報インフラを中心としたトピックを取り上げています。",
+      "This blog covers topics that centre on information infrastructure.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74360,
+      "まだ水温低いから泳ぐつもりはないんよ？",
+      "The water temperature's still low so you're not going to swim, are you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74361,
+      "祖母の遺灰は寺院に置かれた骨壷に入っている。",
+      "Grandmother's ashes are in an urn at the temple.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74362,
+      "ヒートアイランド現象の実体解析と対策のあり方について。",
+      "An analysis of the nature of the heat island phenomenon and countermeasures.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74363,
+      "Windows Vistaのセキュリティ機能を迂回する方法を研究者が公表します。",
+      "Researchers announce method of circumventing Windows Vista security features.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74364,
+      "ドルペッグの意味は、強い国につけということです。",
+      "The meaning of the 'dollar peg' is \"stick with the strong countries.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74366,
+      "ダイエット中脱力感がでます、どうすればよい？",
+      "I feel lethargic when I diet, what should I do?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74367,
+      "そう言えば、鯔背な男だった記憶が有るがどうしてるんだろな？",
+      "Now that you mention it, I remember he was a dashing man. I wonder how he's doing?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74368,
+      "研究者は頭脳の新しい受容器の複合体を識別する。",
+      "Researchers Identify New Receptor Complex in Brain",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74371,
+      "日本の養殖真珠は世界の真珠市場の６割を占めるまでになった。",
+      "Japanese cultured pearls have come to monopolise as much as 60% of the world pearl market.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74372,
+      "金銭的に余裕があるのなら併用しても構わないが催眠だけで、十分に効果がある。",
+      "If you have the money, then you may use it with other treatments, but the results from hypnotism alone should be plenty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74373,
+      "休日を除き3日以内にお届けできるケースがほとんどです。",
+      "In most cases, we can deliver within three business days.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74374,
+      "いい球を放るようになったな、恵一君。",
+      "You throw a good ball nowadays, Keiichi.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74375,
+      "どうぞ、皆様も最後の一瞬まで粘り抜いてください。",
+      "Will everyone please stick with it to the last moment.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74377,
+      "これは世界の常識であり、資源管理の大原則だ。",
+      "This is international common sense, the great principle of resource management.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74378,
+      "「どうしたの？」「あのね、植木の枝の剪定をして欲しかったのよ」",
+      "\"What is it?\" \"Well, you see, I wanted the shrubs pruned.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74381,
+      "死亡事例が19件と全体の20％を超えており、過労死の深刻な実態が浮き彫りになった。",
+      "With 19 cases of death forming over 20% of the whole, the grave reality of overwork-deaths has been thrown into relief.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74382,
+      "そもそも指名手配されただけでは「犯人」じゃないです。",
+      "In any case, just being wanted by the police isn't enough to make you \"a criminal.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74383,
+      "劇中の俳優さんが好きな方は買って損はないと思います。",
+      "I think those who like the actors in the play won't lose anything by buying it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74384,
+      "孵化後まもないヒナは、産毛が濡れていますが、２時間もすると乾いてフワフワになります。",
+      "The down of chicks that have just hatched is damp, but after two hours it dries out and becomes fluffy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74385,
+      "一世一代の晴れの舞台という言い回しがあるが、これはまさにそれである。",
+      "There's a saying, \"once in a life-time event,\" and that's just what this is.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74386,
+      "いきなり本人に誰何するのも無粋と考えました。",
+      "I thought it would be boorish to challenge his identity without warning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74387,
+      "体温を適温に保つということは大切なことです。",
+      "It is important to maintain your body temperature at a suitable level.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74388,
+      "いつものことですが、今回も泥縄式の勉強でした。",
+      "This time, the same as always, I crammed at the last minute.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74389,
+      "池のほとりに花ショウブが綺麗に咲いていました。",
+      "Many Japanese irises were flowering prettily on the lake's edge.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74390,
+      "中央銀行に物価の番人だけさせておくのはもったいない。",
+      "It's a waste to just have the central banks watching over commodity prices.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74391,
+      "批判する者の中には、欧州中央銀行に課せられた目標が不適切であると考える者がいます。",
+      "Among the critics are those who think that the objective set for the European Central Bank is not appropriate.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74392,
+      "「そっかぁ、アルクさんはワーウルフなんですね」「俺は混血だから変身したりはしねーよ」",
+      "\"Oh, right, you're a werewolf, aren't you?\" \"I'm mixed blood, so I don't transform or anything.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74393,
+      "只今、僕は旅立ちの日に向けて修業中です。",
+      "Right now I'm training in preparation for the day we set off.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74395,
+      "石油が化学製品の材料として用いられるようになったのはごく最近のことである。",
+      "It is only recently that crude oil has come to be used to make chemical products.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74396,
+      "することを考え、経済的かつ効率的に研究を遂行する必要があります。",
+      "It is important to think over what you will do, to pursue your studies economically, and effectively.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74397,
+      "それだけ北朝鮮は（中国も）狡猾なんです。",
+      "That's just how cunning North Korea is (and China, too).",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74398,
+      "卵から孵化したてのメダカにはどのようなえさをあげればよろしいでしょうか？",
+      "What should you feed killifish that have just hatched from their eggs?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74399,
+      "進化という科学的真理が反対しようもないほど確証されるもので、実質的に論駁できない。",
+      "The scientific truth of evolution is so overwhelmingly established, that it is virtually impossible to refute.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74400,
+      "これに対して霊的なことがらに関する熱心な会話は、霊的な進歩に大いなる助けとなります。",
+      "Nevertheless, devout conversation on spiritual things helps no little with spiritual progress.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74401,
+      "賢明で良心的な人に助言を求めなさい。",
+      "Take counsel with a man who is wise and of a good conscience.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74402,
+      "むろん、この両極端の間に多くのバリエーションがある。",
+      "Obviously there are many variations between these two extremes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74403,
+      "やつらは雄牛を丸焼きにするくらいの火をおこしていた。",
+      "They had lit a fire fit to roast an ox.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74404,
+      "これだけで厄介払いできたら安いもので、みな大喜びした。",
+      "We were all pleased to be so cheaply quit of him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74405,
+      "ぼくの家は目障りだったけれど、小さな目障りだったから、見逃されていた。",
+      "My own house was an eyesore, but it was a small eyesore, and it had been overlooked.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74407,
+      "無鉄砲で子供の時から損ばかりしている。",
+      "Because of my recklessness, I have been playing a losing game since childhood.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74408,
+      "毎夕、放課後に僕たちは彼の家の裏庭で会って、インディアン戦争ごっこをした。",
+      "Every evening after school we met in his back garden and arranged Indian battles.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74409,
+      "二輪車が倒れずに走行するのには前輪が大きな役割を演じています。",
+      "The front wheel plays an important role in two-wheeled vehicles moving without falling over.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74410,
+      "何でもかんでもメモをしますがあとで使い物になりません。",
+      "I note down absolutely everything, but they're no good to me afterwards.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74411,
+      "世界中のモンスターと戦えるのかぁ・・・。腕がなるなぁー。",
+      "Fighting with monsters all over the world ... I just can't wait.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74412,
+      "除草剤耐性品種でなぜ収量が増えるのか？",
+      "Why do yields increase with herbicide-resistant varieties?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74413,
+      "上昇しすぎているとみられるときは、主要国の中央銀行が協力して介入に当たります。",
+      "When it is seen to have risen too far, the central banks of major countries cooperate to intervene.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74414,
+      "さて、斬首刑の時間だ。この世に言い残す事はないか。",
+      "Well, it's time for your decapitation. Don't you have any last words to say?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74415,
+      "この部屋の本は私の物ではありません。",
+      "The books in this room aren't mine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74416,
+      "でもあいにくの雨で試合は中止になった。",
+      "But, unfortunately, the game was called off due to rain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74417,
+      "彼女と友達になれた時は、それはうれしかったですよ。",
+      "I was overjoyed when I was able to make friends with her!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74418,
+      "なんでもっと早くここに来なかったのだ。",
+      "Why didn't you get here sooner?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74419,
+      "私は日本人ですが、日本に住んでいません。",
+      "I'm Japanese, but I don't live in Japan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74420,
+      "私達は時々、ドライブを兼ねて大好きなラーメンを食べに行きます。",
+      "We sometimes combine going for a drive with eating the ramen we love so.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74421,
+      "列車に間に合ったのか？！",
+      "Did you catch the train?!",
+      "CC BY 2.0 FR"
+    ]
+  ]
+}

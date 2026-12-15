@@ -1,0 +1,6017 @@
+{
+  "language": "fr",
+  "source": "Tatoeba",
+  "source_url": "https://tatoeba.org/",
+  "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+  "attribution": "Tatoeba contributors; sentence IDs preserved",
+  "imported_at": "2026-12-15",
+  "count": 1000,
+  "fields": [
+    "sentence_id",
+    "target",
+    "english",
+    "license"
+  ],
+  "entries": [
+    [
+      1115,
+      "Lorsqu'il a demandé qui avait cassé la fenêtre, tous les garçons ont pris un air innocent.",
+      "When he asked who had broken the window, all the boys put on an air of innocence.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      1279,
+      "Je ne supporte pas ce type.",
+      "I can't abide that fellow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      1441,
+      "Pour une fois dans ma vie je fais un bon geste... Et ça ne sert à rien.",
+      "For once in my life I'm doing a good deed... And it is useless.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      1593,
+      "Ne tenez aucun compte de ce qu'il dit.",
+      "Don't take any notice of what he says.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3091,
+      "Essayons quelque chose !",
+      "Let's try something.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3093,
+      "Qu'est-ce que tu fais ?",
+      "What are you doing?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3094,
+      "Qu'est-ce que c'est ?",
+      "What is it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3095,
+      "Aujourd'hui nous sommes le 18 juin et c'est l'anniversaire de Muiriel !",
+      "Today is June 18th and it is Muiriel's birthday!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3096,
+      "Joyeux anniversaire Muiriel !",
+      "Happy birthday, Muiriel!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3097,
+      "Muiriel a 20 ans maintenant.",
+      "Muiriel is 20 now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3098,
+      "Le mot de passe est « Muiriel ».",
+      "The password is \"Muiriel\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3099,
+      "Je serai bientôt de retour.",
+      "I will be back soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3100,
+      "Je ne sais pas.",
+      "I don't know.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3101,
+      "J'en perds mes mots.",
+      "I'm at a loss for words.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3102,
+      "Ça ne va jamais finir.",
+      "This is never going to end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3103,
+      "Je ne sais simplement pas quoi dire...",
+      "I just don't know what to say.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3104,
+      "C’était un méchant lapin.",
+      "That was an evil bunny.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3105,
+      "J'étais dans les montagnes.",
+      "I was in the mountains.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3106,
+      "Est-ce que c'est une photo récente ?",
+      "Is it a recent picture?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3107,
+      "Je ne sais pas si j'ai le temps.",
+      "I don't know if I have the time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3108,
+      "Pour une certaine raison le microphone ne marchait pas tout à l'heure.",
+      "For some reason the microphone didn't work earlier.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3109,
+      "Tout le monde doit apprendre par soi-même en fin de compte.",
+      "Everyone must learn on their own in the end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3110,
+      "L'éducation dans ce monde me déçoit.",
+      "Education in this world disappoints me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3111,
+      "L'apprentissage ne devrait pas être forcé. L'apprentissage devrait être encouragé.",
+      "Learning should not be forced. Learning should be encouraged.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3113,
+      "Ça ne changera rien.",
+      "That won't change anything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3114,
+      "Ça coûtera 30 €.",
+      "This will cost €30.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3115,
+      "Je gagne 100 € par jour.",
+      "I make €100 a day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3116,
+      "Il se peut que j'abandonne bientôt et fasse une sieste à la place.",
+      "I may give up soon and just nap instead.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3117,
+      "C'est parce que tu ne veux pas être seul.",
+      "It's because you don't want to be alone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3118,
+      "Ça n'arrivera pas.",
+      "That won't happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3119,
+      "Parfois il peut être un gars bizarre.",
+      "Sometimes he can be a strange guy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3120,
+      "Je ferai de mon mieux pour ne pas perturber tes révisions.",
+      "I'll do my best not to disturb your studying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3121,
+      "Je ne peux que me demander si c'est la même chose pour tous les autres.",
+      "I can only wonder if this is the same for everyone else.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3122,
+      "Je suppose que c'est différent quand tu y penses à long terme.",
+      "I suppose it's different when you think about it over the long term.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3123,
+      "Ne t'inquiète pas.",
+      "Don't worry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3124,
+      "Tu me manques.",
+      "I miss you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3125,
+      "Je les appellerai demain quand je reviendrai.",
+      "I'll call them tomorrow when I come back.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3126,
+      "J'ai toujours plus apprécié les personnages mystérieux.",
+      "I always liked mysterious characters more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3127,
+      "Tu devrais dormir.",
+      "You should sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3129,
+      "Je leur ai dit de m'envoyer un autre ticket.",
+      "I told them to send me another ticket.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3130,
+      "Tu es tellement impatiente avec moi.",
+      "You're so impatient with me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3131,
+      "Je ne peux pas vivre comme ça.",
+      "I can't live that kind of life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3132,
+      "Il fut un temps où je voulais être astrophysicien.",
+      "I once wanted to be an astrophysicist.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3133,
+      "Je n'ai jamais aimé la biologie.",
+      "I never liked biology.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3134,
+      "La dernière personne à qui j'ai raconté mon idée a pensé que j'étais cinglé.",
+      "The last person I told my idea to thought I was nuts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3136,
+      "C'est malheureusement vrai.",
+      "It is unfortunately true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3137,
+      "Ils sont trop occupés à se battre entre eux pour s'occuper d'idéaux communs.",
+      "They are too busy fighting against each other to care for common ideals.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3138,
+      "La plupart des gens pensent que je suis fou.",
+      "Most people think I'm crazy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3139,
+      "Non je ne le suis pas, c'est toi qui l'es !",
+      "No I'm not; you are!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3140,
+      "C'est ma réplique !",
+      "That's MY line!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3141,
+      "Il me donne des coups de pied !",
+      "He's kicking me!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3142,
+      "Est-ce que tu es sûr ?",
+      "Are you sure?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3143,
+      "Alors il y a un problème...",
+      "Then there is a problem...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3144,
+      "Oh, il y a un papillon !",
+      "Oh, there's a butterfly!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3145,
+      "Dépêche-toi !",
+      "Hurry up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3146,
+      "Ça ne me surprend pas.",
+      "It doesn't surprise me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3147,
+      "Si je pouvais être comme ça...",
+      "If I could be like that...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3148,
+      "Pour une raison que j'ignore, je me sens plus vivant la nuit.",
+      "For some reason I feel more alive at night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3149,
+      "Ça dépend du contexte.",
+      "It depends on the context.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3150,
+      "Est-ce que tu te fous de moi ? !",
+      "Are you freaking kidding me?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3151,
+      "C'est la chose la plus stupide que j'ai jamais dite.",
+      "That's the stupidest thing I've ever said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3152,
+      "Je ne veux pas être lamentable, je veux être cool ! !",
+      "I don't want to be lame; I want to be cool!!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3153,
+      "Quand je serai grand, je veux être roi.",
+      "When I grow up, I want to be a king.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3154,
+      "L'Amérique est un endroit charmant pour vivre, si c'est pour gagner de l'argent.",
+      "America is a lovely place to be, if you are here to earn money.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3155,
+      "Je suis si gros.",
+      "I'm so fat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3156,
+      "Et alors ?",
+      "So what?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3157,
+      "Je vais le descendre.",
+      "I'm gonna shoot him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3158,
+      "Je ne suis pas un vrai poisson, je ne suis qu'une simple peluche.",
+      "I'm not a real fish, I'm just a mere plushy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3159,
+      "Je ne fais que parler !",
+      "I'm just saying!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3160,
+      "C'était probablement ce qui a influencé leur décision.",
+      "That was probably what influenced their decision.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3161,
+      "Je me suis toujours demandé ce que ça ferait d'avoir des frères et sœurs.",
+      "I've always wondered what it'd be like to have siblings.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3162,
+      "C'est ce que j'aurais dit.",
+      "This is what I would have said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3163,
+      "Ça me prendrait l'éternité pour tout expliquer.",
+      "It would take forever for me to explain everything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3164,
+      "C'est parce que tu es une fille.",
+      "That's because you're a girl.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3165,
+      "Parfois je ne peux pas m'empêcher de montrer des émotions.",
+      "Sometimes I can't help showing emotions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3166,
+      "C'est un mot pour lequel j'aimerais trouver un substitut.",
+      "It's a word I'd like to find a substitute for.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3167,
+      "Ce serait quelque chose qu'il faudrait que je programme.",
+      "It would be something I'd have to program.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3168,
+      "Il n'est pas dans mon intention d'être égoïste.",
+      "I don't intend to be selfish.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3169,
+      "Réfléchissons au pire qui pourrait arriver.",
+      "Let's consider the worst that could happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3170,
+      "Combien d'amis proches est-ce que tu as ?",
+      "How many close friends do you have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3172,
+      "C'est toujours tel que ça a été.",
+      "This is always the way it has been.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3173,
+      "Je pense que c'est mieux de ne pas être impoli.",
+      "I think it is best not to be impolite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3174,
+      "On peut toujours trouver du temps.",
+      "One can always find time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3175,
+      "Je serais malheureux, mais je ne me suiciderais pas.",
+      "I'd be unhappy, but I wouldn't kill myself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3176,
+      "À l'époque du lycée je me levais à 6h tous les matins.",
+      "Back in high school, I got up at 6 a.m. every morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3177,
+      "Quand je me suis réveillé j'étais triste.",
+      "When I woke up, I was sad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3179,
+      "Je pensais que tu aimais apprendre de nouvelles choses.",
+      "I thought you liked to learn new things.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3180,
+      "La plupart des gens écrivent à propos de leur vie quotidienne.",
+      "Most people write about their daily life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3181,
+      "Si je pouvais t'envoyer un marshmallow, Trang, je le ferais.",
+      "If I could send you a marshmallow, Trang, I would.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3182,
+      "Pour faire cela, il te faut prendre des risques.",
+      "In order to do that, you have to take risks.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3183,
+      "Chaque personne qui est seule est seule parce qu'elle a peur des autres.",
+      "Every person who is alone is alone because they are afraid of others.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3184,
+      "Pourquoi demandes-tu ?",
+      "Why do you ask?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3186,
+      "Je ne peux pas lui dire maintenant. Ce n’est pas si simple.",
+      "I can't tell her now. It's not that simple.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3187,
+      "Je suis une personne qui a des défauts, mais ces défauts peuvent être facilement corrigés.",
+      "I am a flawed person, but these are flaws that can easily be fixed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3188,
+      "Chaque fois que je trouve quelque chose que j'aime, c'est trop cher.",
+      "Whenever I find something I like, it's too expensive.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3189,
+      "Combien de temps es-tu restée ?",
+      "How long did you stay?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3190,
+      "Peut-être que ce sera la même chose pour lui.",
+      "Maybe it will be exactly the same for him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3191,
+      "L'innocence est une belle chose.",
+      "Innocence is a beautiful thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3192,
+      "Les humains n'ont jamais été faits pour vivre éternellement.",
+      "Humans were never meant to live forever.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3193,
+      "Je ne veux pas perdre mes idées, même si certaines d'entre elles sont un peu extrêmes.",
+      "I don't want to lose my ideas, even though some of them are a bit extreme.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3194,
+      "Je pense que j'ai une théorie à ce sujet.",
+      "I think I have a theory about that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3195,
+      "C'est intrigant.",
+      "That is intriguing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3196,
+      "Tu es en train de dire que tu caches intentionnellement ta beauté ?",
+      "You are saying you intentionally hide your good looks?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3197,
+      "Je n’ai pas de compte sur ces forums.",
+      "I do not have an account in these forums.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3198,
+      "Si quelqu'un devait demander quel est le but de l'histoire, je ne saurais vraiment pas.",
+      "If anyone was to ask what the point of the story is, I really don't know.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3199,
+      "Je ne savais pas d'où ça venait.",
+      "I didn't know where it came from.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3200,
+      "Je pense que le fait que j'ai vécu avec toi a influencé la façon dont tu vis.",
+      "I think my living with you has influenced your way of living.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3201,
+      "Ce n'est pas important.",
+      "This is not important.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3202,
+      "Je n'ai pas aimé.",
+      "I didn't like it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3203,
+      "Elle demande comment c’est possible.",
+      "She's asking how that's possible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3204,
+      "Tu ne fais que fuir les problèmes de la vie.",
+      "You're just running away from life's problems.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3205,
+      "Si tu regardes les paroles, elles ne signifient pas vraiment grand-chose.",
+      "If you look at the lyrics, they don't really mean much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3206,
+      "Il y a un problème que tu ne vois pas.",
+      "There's a problem there that you don't see.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3207,
+      "Tu peux le faire !",
+      "You can do it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3208,
+      "Mon prof de physique s'en fiche si je sèche les cours.",
+      "My physics teacher doesn't care if I skip classes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3209,
+      "J'aimerais bien pouvoir aller au Japon.",
+      "I wish I could go to Japan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3210,
+      "Je déteste ça quand il y a trop de gens.",
+      "I hate it when there are a lot of people.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3211,
+      "Je dois aller au lit.",
+      "I have to go to bed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3212,
+      "Après ça, je pars, mais je me rends compte que j'ai oublié mon sac chez eux.",
+      "After that, I left, but then I realized that I forgot my backpack at their house.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3213,
+      "Je ne t'en demanderai pas plus pour aujourd'hui.",
+      "I won't ask you anything else today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3214,
+      "Il se peut qu'il gèle la semaine prochaine.",
+      "It may freeze next week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3215,
+      "Même s'il s'est excusé, je suis encore en colère.",
+      "Even though he apologized, I'm still furious.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3216,
+      "La police vous fera trouver les balles.",
+      "The police will get you to find the bullets.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3217,
+      "Merci de m'avoir expliqué finalement pourquoi on me prend pour une imbécile.",
+      "Thanks for having explained to me at last why people take me for an idiot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3218,
+      "Ce n'était pas mon intention.",
+      "That wasn't my intention.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3219,
+      "Merci pour ton explication.",
+      "Thanks for your explanation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3220,
+      "Théoriquement, je suis en train de faire des maths.",
+      "Theoretically, I'm doing math.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3221,
+      "Qu'est-ce qui s'est passé ?",
+      "What happened?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3223,
+      "Ça m'a presque fait peur de ne pas te voir connectée pendant toute une journée.",
+      "It almost scared me not to see you online for a whole day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3224,
+      "Je ne sais pas ce que tu veux dire.",
+      "I don't know what you mean.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3225,
+      "Il faut bien que mon ordinateur me serve à quelque chose.",
+      "My computer has got to be useful for something.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3226,
+      "Tu voulais me parler de liberté ?",
+      "You wanted to tell me about freedom?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3227,
+      "Euh, là c'est vraiment bizarre...",
+      "Uh, now it's really weird...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3228,
+      "Si je voulais te faire peur, je te raconterais ce dont j'ai rêvé il y a quelques semaines.",
+      "If I wanted to scare you, I would tell you what I dreamt about a few weeks ago.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3229,
+      "On ne peut pas tout attendre des écoles.",
+      "One can't expect everything from schools.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3230,
+      "Il y a beaucoup de mots que je ne comprends pas.",
+      "There are many words that I don't understand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3232,
+      "T'es vraiment pas bête.",
+      "You're really not stupid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3233,
+      "Je dois te poser une question idiote.",
+      "I need to ask you a silly question.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3234,
+      "Je ne sais pas comment le démontrer vu que c'est trop évident !",
+      "I don't know how to demonstrate it, since it's too obvious!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3235,
+      "J'aurais pas imaginé qu'un jour j'irais chercher « viagra » dans Wikipédia.",
+      "I wouldn't have thought I would someday look up \"Viagra\" in Wikipedia.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3236,
+      "Est-ce qu'on peut formuler ça d'une autre manière ?",
+      "Can it be phrased in another way?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3237,
+      "Personne ne saura.",
+      "No one will know.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3239,
+      "Ça me paraît intéressant !",
+      "It seems interesting to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3240,
+      "Sauf que là, c'est pas si simple.",
+      "Except that here, it's not so simple.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3241,
+      "Moi, j'aime bien la lumière des bougies.",
+      "I like candlelight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3242,
+      "Qu'est-ce que tu as répondu ?",
+      "What did you answer?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3243,
+      "Non, c'est pas mon nouveau petit ami.",
+      "No, he's not my new boyfriend.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3244,
+      "C'est dommage que je n'aie pas besoin de maigrir.",
+      "It's too bad that I don't need to lose weight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3245,
+      "T'as jamais cours ou quoi ? !",
+      "You never have class or what?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3246,
+      "Je vais donc jouer au Sudoku au lieu de continuer de te déranger.",
+      "I will play Sudoku then instead of continuing to bother you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3247,
+      "Où est le problème ?",
+      "Where is the problem?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3248,
+      "Je ne peux qu'attendre.",
+      "I can only wait.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3249,
+      "Ce n'est pas tellement une surprise, non ?",
+      "It's not much of a surprise, is it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3250,
+      "Je t'aime !",
+      "I love you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3251,
+      "Je ne t'aime plus.",
+      "I don't like you anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3252,
+      "Je suis curieux.",
+      "I am curious.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3253,
+      "Félicitations.",
+      "Congratulations!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3254,
+      "Je ne veux pas attendre aussi longtemps.",
+      "I don't want to wait that long.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3255,
+      "Pourquoi ne viens-tu pas nous voir ?",
+      "Why don't you come visit us?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3256,
+      "Mais la possibilité semble improbable.",
+      "But the possibility seems unlikely.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3258,
+      "Je n'aurais pas dû me déconnecter.",
+      "I shouldn't have logged off.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3260,
+      "C'est inévitable que j'aille en France un jour, je ne sais juste pas quand.",
+      "It is inevitable that I go to France someday, I just don't know when.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3261,
+      "Je déteste la chimie.",
+      "I hate chemistry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3262,
+      "Je ne voulais pas que ça arrive.",
+      "I didn't want this to happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3263,
+      "Tu devines probablement ce qui va arriver.",
+      "You can probably guess what happens though.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3264,
+      "Avant même que tu ne le saches, tu seras dans les journaux.",
+      "Next thing you know, you'll be in the papers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3265,
+      "Quelles autres options ai-je ?",
+      "What other options do I have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3266,
+      "Je ne suis pas un grand voyageur.",
+      "I am not much of a traveller.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3267,
+      "Je n'ai rien de mieux à faire.",
+      "I have nothing better to do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3268,
+      "Je ne peux pas l'expliquer non plus.",
+      "I can't explain it either.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3269,
+      "Tout le monde a ses forces et ses faiblesses.",
+      "Everyone has strengths and weaknesses.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3270,
+      "Mais sérieusement, l'épisode 21 m'a presque fait pleurer de rire.",
+      "Seriously though, episode 21 made me almost cry while laughing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3271,
+      "Ça montre seulement que tu n'es pas un robot.",
+      "It only shows you're not a robot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3272,
+      "Comment pourrais-je être un robot ? Les robots ne rêvent pas.",
+      "How could I be a robot? Robots don't dream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3273,
+      "« Je n'y ai jamais pensé », dit le vieil homme. « Que devrions-nous faire ? »",
+      "\"I have never thought about it,\" said the old man. \"What should we do?\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3274,
+      "Ce n'est pas quelque chose que n'importe qui peut faire.",
+      "It's not something anyone can do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3275,
+      "Je ne sais pas si je l'ai encore.",
+      "I don't know if I still have it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3276,
+      "Qu'est-ce que tu crois que j'étais en train de faire ?",
+      "What do you think I've been doing?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3277,
+      "Ne sous-estime pas ma puissance.",
+      "Don't underestimate my power.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3278,
+      "Ma maman ne parle pas très bien anglais.",
+      "My mom doesn't speak English very well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3279,
+      "Je ne parle pas assez bien français !",
+      "I don't speak French well enough!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3280,
+      "Je me demandais si tu allais venir aujourd'hui.",
+      "I was wondering if you were going to show up today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3281,
+      "C'est là que réside le problème.",
+      "Therein lies the problem.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3282,
+      "Comment trouves-tu de la nourriture dans l'espace ?",
+      "How do you find food in outer space?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3283,
+      "Vous n'avez rien à faire sauf vous faire confiance.",
+      "All you can do is trust one another.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3284,
+      "Tout le monde veut te rencontrer, tu es célèbre !",
+      "Everyone wants to meet you. You're famous!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3285,
+      "Pourquoi es-tu désolée pour quelque chose que tu n'as pas fait ?",
+      "Why are you sorry for something you haven't done?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3286,
+      "Je déteste absolument l'écriture formelle !",
+      "I utterly despise formal writing!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3287,
+      "Les étrangers m'intriguent.",
+      "Foreign people intrigue me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3288,
+      "Quoi que je fasse, elle dit que je peux faire mieux.",
+      "Whatever I do, she says I can do better.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3289,
+      "Qu'est-ce qui te retient éveillé si tard ?",
+      "What keeps you up so late?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3290,
+      "Tu serais surprise de ce que tu peux apprendre en une semaine.",
+      "You'd be surprised what you can learn in a week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3291,
+      "Je n'ai personne qui veuille voyager avec moi.",
+      "I don't have anyone who'd travel with me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3292,
+      "La vie est dure, mais je suis encore plus dur.",
+      "Life is hard, but I am harder.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3293,
+      "Supporter peut être insupportable.",
+      "Bearing can be unbearable.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3294,
+      "Arrête ! Tu la mets mal à l'aise !",
+      "Stop it! You're making her feel uncomfortable!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3295,
+      "Rien n'est beau que le vrai.",
+      "Nothing is beautiful but the truth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3296,
+      "Demain, il va alunir.",
+      "Tomorrow, he will land on the moon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3297,
+      "Je ne parle pas japonais.",
+      "I don't speak Japanese.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3298,
+      "C’est un jeu de mots.",
+      "This is a pun.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3299,
+      "Personne ne me comprend.",
+      "Nobody understands me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3300,
+      "J'ai appris à vivre sans elle.",
+      "I learned to live without her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3301,
+      "Ça ne sert plus à rien de continuer à réfléchir.",
+      "It's useless to keep on thinking any more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3302,
+      "J'ai trop de choses dans la tête ces jours-ci.",
+      "I have too many things on my mind these days.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3303,
+      "Je voulais juste vérifier mes emails.",
+      "I just wanted to check my email.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3304,
+      "Est-ce que tu as vraiment besoin de poser la question pour connaître la réponse ?",
+      "Do you really need to ask the question to know the answer?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3305,
+      "Tu peux pas attendre de moi que je pense toujours à tout !",
+      "You can't expect me to always think of everything!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3307,
+      "T'as vraiment pas les bonnes priorités !",
+      "You really don't have the right priorities!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3308,
+      "N'attends pas que les autres pensent pour toi !",
+      "Don't expect others to think for you!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3309,
+      "Tu n'as jamais le temps pour les choses importantes !",
+      "You never have time for important things!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3311,
+      "Ça me prendrait trop de temps pour t'expliquer pourquoi ça ne va pas marcher.",
+      "It would take me too much time to explain to you why it's not going to work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3312,
+      "Je suis trop bête... J'essaie de t'expliquer des choses que je ne comprends pas moi-même.",
+      "I'm so dumb... I'm trying to explain things to you that I don't understand myself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3313,
+      "Arrête de me considérer comme quelqu'un de « normal » !",
+      "Stop seeing me as a \"normal\" person!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3314,
+      "Tu pourrais au moins essayer d'être un peu plus poli, même si ce n'est pas dans ta nature.",
+      "You could at least try to be a bit more polite, even though it's not like you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3316,
+      "C'est pas possible !",
+      "It can't be!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3318,
+      "« Pierre qui roule n'amasse pas mousse » est un proverbe.",
+      "\"A rolling stone gathers no moss\" is a proverb.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3319,
+      "Veux-tu quelque chose à boire ?",
+      "Would you like something to drink?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3320,
+      "« Qui est-ce ? » « C'est ta mère. »",
+      "\"Who is it?\" \"It's your mother.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3321,
+      "« Quand vas-tu revenir ? » « Tout dépend du temps qu'il fera. »",
+      "\"When will you be back?\" \"It all depends on the weather.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3322,
+      "« Qu'est-ce qui ne va pas ? » demanda le petit lapin blanc.",
+      "\"What's the matter?\" asked the little white rabbit.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3323,
+      "« Qu'est-ce qu'il se passe dans la grotte ? Je suis curieux. » « Je n'en ai aucune idée. »",
+      "\"What's going on in the cave? I'm curious.\" \"I have no idea.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3326,
+      "Euh... Comment ça marche ?",
+      "Uh... How's that working?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3327,
+      "« Pour être franc, j'ai le vertige. » « Tu es un trouillard ! »",
+      "\"To tell you the truth, I am scared of heights.\" \"You are a coward!\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3328,
+      "« Fais-moi confiance », dit-il.",
+      "\"Trust me,\" he said.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3329,
+      "« C'est ce que j'étais en train de chercher », s'exclama-t-il.",
+      "\"This is what I was looking for!\" he exclaimed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3330,
+      "« Ça semble très intéressant », dit Hiroshi.",
+      "\"This looks pretty interesting,\" Hiroshi says.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3331,
+      "Il se peut que leur communication soit beaucoup plus complexe que nous le pensions.",
+      "Their communication may be much more complex than we thought.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3332,
+      "« Le téléphone sonne. » « Je vais répondre. »",
+      "\"The phone is ringing.\" \"I'll get it.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3333,
+      "« C'est très gentil de votre part », répondit Willie.",
+      "\"That's very nice of you,\" Willie answered.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3334,
+      "« Merci de m'aider. » « Il n'y a pas de quoi. »",
+      "\"Thank you for helping me.\" \"Don't mention it.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3335,
+      "Un jour je courrai comme le vent.",
+      "Someday I'll run like the wind.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3336,
+      "« Elle aime la musique. » « Moi aussi. »",
+      "\"She likes music.\" \"So do I.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3337,
+      "S'il te plaît, ne pleure pas.",
+      "Please don't cry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3338,
+      "Fais-moi savoir s'il y a quoi que ce soit que je puisse faire.",
+      "Let me know if there is anything I can do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3340,
+      "C'est à toi de décider si nous allons là-bas ou non.",
+      "It is up to you to decide whether we will go there or not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3341,
+      "Ça ne commence pas avant huit heures trente.",
+      "It doesn't start before eight thirty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3342,
+      "Je veux un bateau qui m'emmènera loin d'ici.",
+      "I want a boat that will take me far away from here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3343,
+      "« J'ai envie de jouer aux cartes. » « Moi aussi. »",
+      "\"I feel like playing cards.\" \"So do I.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3344,
+      "« Ne nous sommes-nous pas rencontrés quelque part avant ? » demanda l'étudiant.",
+      "\"Haven't we met somewhere before?\" asked the student.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3345,
+      "Un Japonais ne ferait jamais une telle chose.",
+      "A Japanese would never do such a thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3346,
+      "Allen est un poète.",
+      "Allen is a poet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3347,
+      "L'archer tua le cerf.",
+      "The archer killed the deer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3348,
+      "Le communisme ne sera jamais atteint de mon vivant.",
+      "Communism will never be reached in my lifetime.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3349,
+      "Le seigle était appelé le grain de la pauvreté.",
+      "Rye was called the grain of poverty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3351,
+      "Si tu vois une faute alors corrige-la s'il te plaît.",
+      "If you see a mistake, then please correct it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3352,
+      "Place le jeu de cartes sur la table en bois de chêne.",
+      "Place the deck of cards on the oaken table.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3353,
+      "Les Allemands sont très ingénieux.",
+      "The Germans are very crafty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3354,
+      "Si on ne mange pas, on meurt.",
+      "If you don't eat, you die.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3355,
+      "Comment épelles-tu \"pretty\" ?",
+      "How do you spell \"pretty\"?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3356,
+      "Et si nous retournions à la maison ?",
+      "Why don't we go home?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3357,
+      "Je m'excuse, je ne peux pas rester longtemps.",
+      "I'm sorry, I can't stay long.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3358,
+      "10 ans est une longue période à attendre.",
+      "Ten years is a long time to wait.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3359,
+      "« Pourquoi tu n'y vas pas ? » « Parce que je ne veux pas. »",
+      "\"Why aren't you going?\" \"Because I don't want to.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3360,
+      "Un million de personnes ont perdu la vie pendant la guerre.",
+      "One million people lost their lives in the war.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3361,
+      "Je suis venu à Tokyo il y a trois ans et ai vécu ici depuis.",
+      "I came to Tokyo three years ago and have been living here ever since.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3362,
+      "J'ai vécu plus d'un mois à Nagoya.",
+      "I lived for more than a month in Nagoya.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3363,
+      "Ce n'est pas rare du tout de vivre plus de 90 ans.",
+      "It is not rare at all to live over ninety years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3365,
+      "D'abord, je vais faire un schéma de mon nouveau site internet.",
+      "First, I'm going to do an outline of my new website.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3368,
+      "Quand on commence à ressembler à la photo de son passeport, on devrait partir en vacances.",
+      "When you're beginning to look like the photo in your passport, you should go on a holiday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3369,
+      "C'était pas moi, commissaire !",
+      "It wasn't me, commissioner!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3370,
+      "Oh, mon pantalon blanc ! Il était neuf.",
+      "Oh, my white pants! And they were new.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3371,
+      "Avec autant de personnes autour de lui, il devint naturellement un peu nerveux.",
+      "With so many people around he naturally became a bit nervous.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3372,
+      "En quittant la gare, j'ai vu un homme.",
+      "When I left the train station, I saw a man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3373,
+      "Et personne ne vous a aidé ?",
+      "And no one helped you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3374,
+      "T'es un ange !",
+      "You're an angel!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3375,
+      "Ils sont fous ces Madrilènes.",
+      "People from Madrid are weird.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3376,
+      "Eh bien, la nuit est très longue, n'est-ce pas ?",
+      "Well, the night is quite long, isn't it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3377,
+      "T'as eu de la chance parce qu'il ne t'a pas mordu.",
+      "You're lucky because he didn't bite you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3378,
+      "Je t'ai manqué ?",
+      "Did you miss me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3380,
+      "Sont-ils tous identiques ?",
+      "Are they all the same?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3381,
+      "Merci beaucoup !",
+      "Thank you very much!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3382,
+      "S'il vous plaît, où sont les œufs ?",
+      "Where are the eggs, please?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3383,
+      "Je le prends.",
+      "I'll take him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3384,
+      "C'est une surprise.",
+      "It's a surprise.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3385,
+      "C’est une bonne idée !",
+      "That's a good idea!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3386,
+      "Aller-retour ? Aller simple seulement.",
+      "Round trip? Only one-way.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3387,
+      "C'est dommage quand quelqu'un meurt.",
+      "It's a pity when somebody dies.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3388,
+      "Ils restèrent bouche bée.",
+      "They were left speechless.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3389,
+      "Putain ! C'est pas mal !",
+      "Damn! It's not bad!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3390,
+      "Remettre en forme après lavage.",
+      "Pull into shape after washing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3391,
+      "Laver avant de porter pour la première fois.",
+      "Wash before first wearing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3392,
+      "Ne pas ouvrir avant l'arrêt du train.",
+      "Don't open before the train stops.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3394,
+      "Ceux qui habitent des maisons de verre ne devraient pas lancer de pierres.",
+      "Those who live in glass houses should not throw stones.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3395,
+      "On dit que l'amour est aveugle.",
+      "They say love is blind.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3396,
+      "Oh, je suis désolée.",
+      "Oh, I'm sorry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3397,
+      "Les maths sont comme l'amour - une idée simple, mais ça peut devenir compliqué.",
+      "Math is like love: a simple idea, but it can get complicated.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3398,
+      "Les seules réponses utiles sont celles qui posent de nouvelles questions.",
+      "The only useful answers are those that raise new questions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3399,
+      "Douter de soi est le premier signe d'intelligence.",
+      "To have doubts about oneself is the first sign of intelligence.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3400,
+      "Un pauvre n'est pas celui qui a trop peu, mais celui qui veut trop.",
+      "Poor is not the one who has too little, but the one who wants too much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3401,
+      "Vu que tu n'es pas surpris, je pense que tu étais au courant.",
+      "Seeing that you're not surprised, I think you must have known.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3402,
+      "Combien de temps cela prend-il pour arriver à la station ?",
+      "How long does it take to get to the station?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3403,
+      "Ça sera un bon souvenir de mon voyage à travers les États-Unis.",
+      "This will be a good souvenir of my trip around the United States.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3404,
+      "Excusez-moi, permettez-moi de signaler trois erreurs dans l'article ci-dessus.",
+      "Excuse me; allow me to point out three errors in the above article.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3407,
+      "Est-ce que tu parles italien ?",
+      "Do you speak Italian?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3409,
+      "On dit que \"Hamlet\" est la pièce la plus intéressante qui ait jamais été écrite.",
+      "It is said that \"Hamlet\" is the most interesting play ever written.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3411,
+      "Puis-je poser une question ?",
+      "May I ask a question?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3412,
+      "Comment te sens-tu ? demanda-t-il.",
+      "\"How do you feel?\" he inquired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3413,
+      "C'est assez difficile de maîtriser le français en 2, 3 ans.",
+      "It's quite difficult to master French in 2 or 3 years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3414,
+      "C'est impossible pour moi de te l'expliquer.",
+      "It's impossible for me to explain it to you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3415,
+      "Je ne veux pas passer le reste de ma vie à le regretter.",
+      "I don't want to spend the rest of my life regretting it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3416,
+      "Ça serait marrant de voir comment les choses changent au fil des ans.",
+      "It would be fun to see how things change over the years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3417,
+      "Je ne l'aurais jamais deviné.",
+      "I would never have guessed that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3418,
+      "L'imagination affecte tous les aspects de notre vie.",
+      "Imagination affects every aspect of our lives.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3419,
+      "Tu m'oublieras un jour.",
+      "You'll forget about me someday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3420,
+      "C'est assez inattendu.",
+      "That is rather unexpected.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3421,
+      "Je me demande combien de temps ça va prendre.",
+      "I wonder how long it's going to take.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3422,
+      "Je ne peux pas vivre sans télé.",
+      "I can't live without a TV.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3423,
+      "Je n'aurais pas pu le faire sans toi. Merci.",
+      "I couldn't have done it without you. Thank you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3424,
+      "Rien n'est accompli sans effort.",
+      "Nothing is achieved without effort.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3425,
+      "Beaucoup de gens vagabondent à travers la vie sans but.",
+      "Many people drift through life without a purpose.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3426,
+      "Une vie sans amour n'a absolument aucun sens.",
+      "Life without love is just totally pointless.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3427,
+      "Faites-moi savoir si j'ai besoin de faire des changements.",
+      "Let me know if I need to make any changes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3428,
+      "Je pense que les examens ruinent l'éducation.",
+      "I think exams are ruining education.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3429,
+      "Nous ne pouvons pas dormir à cause du bruit.",
+      "We can't sleep because of the noise.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3430,
+      "Est-ce que tu as un préservatif ?",
+      "Do you have a condom?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3431,
+      "\"Un chat ?\" demanda le vieil homme.",
+      "\"A cat?\" asked the old man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3432,
+      "Fais tout ce qu'il te dit.",
+      "Do whatever he tells you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3433,
+      "Je peux aller à l'école à pied en 10 minutes.",
+      "I can walk to school in 10 minutes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3434,
+      "Cela m'a pris plus de 2 heures pour traduire quelques pages d'anglais.",
+      "It took me more than two hours to translate a few pages of English.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3435,
+      "Il est déjà 11 heures.",
+      "It is already eleven.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3436,
+      "Puis-je parler à Mlle Brown ?",
+      "May I talk to Ms. Brown?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3437,
+      "\"Oui, du jus d'orange s'il vous plait\", dit Mike.",
+      "\"Yes, orange juice please,\" says Mike.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3438,
+      "\"Ah !\" est une interjection.",
+      "\"Ah!\" is an interjection.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3439,
+      "Que veux-tu ?",
+      "What do you want?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3441,
+      "Tu crains mon vieux ! Je dois tout te dire !",
+      "You suck dude! I have to tell you everything!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3442,
+      "On a un compte à régler.",
+      "I have a bone to pick with you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3443,
+      "As-tu besoin que je te donne de l'argent ?",
+      "Do you need me to give you some money?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3444,
+      "Paris est la ville la plus belle du monde.",
+      "Paris is the most beautiful city in the world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3446,
+      "Eh, j'ai peut-être pas d'argent, mais j'ai toujours ma fierté.",
+      "Hey, I may have no money, but I still have my pride.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3447,
+      "J'ai un rêve.",
+      "I have a dream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3448,
+      "C'est mon amie Rachel, nous sommes allées au lycée ensemble.",
+      "This is my friend Rachel. We went to high school together.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3449,
+      "Le coût de la vie a augmenté radicalement.",
+      "The cost of life increased drastically.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3450,
+      "Tout ce qui est inventé est vrai.",
+      "All that which is invented, is true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3451,
+      "Se surprendre, s'étonner, c'est commencer à comprendre.",
+      "To be surprised, to wonder, is to begin to understand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3452,
+      "Pas de doute : l'univers est infini.",
+      "There's no doubt: the universe is infinite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3453,
+      "Il ne lui manquait qu'un seul défaut pour être parfaite.",
+      "To be perfect she lacked just one defect.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3454,
+      "Et pourtant, le contraire aussi est toujours vrai.",
+      "And yet, the contrary is always true as well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3455,
+      "Nous ne voyons pas les choses comme elles sont, mais comme nous sommes.",
+      "We don't see things as they are, but as we are.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3456,
+      "Le monde est une cage à fous.",
+      "The world is a den of crazies.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3457,
+      "Aucun écolier ne se plaint jamais d'avoir \"mal au lobe frontal de l'hémisphère gauche\" !",
+      "No student has ever complained of pains in the front lobe of the left side of the brain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3458,
+      "Tu m'as ouvert les yeux sur ce que c'est, lorsque tout va bien.",
+      "You opened up my eyes to what it's like when everything is right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3459,
+      "Tu m'as trouvée où personne ne cherchait.",
+      "You found me where no one else was looking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3460,
+      "Tu es à mes côtés, maintenant tout va bien.",
+      "You're by my side; everything's fine now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3461,
+      "Comment ça, tu ne sais pas ? !",
+      "What do you mean you don't know?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3462,
+      "T'as l'air stupide.",
+      "You look stupid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3463,
+      "Je pense que j'vais aller dormir.",
+      "I think I'm gonna go to sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3464,
+      "Je m'appelle Jack.",
+      "My name is Jack.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3465,
+      "Ça me plaît beaucoup.",
+      "I like it very much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3466,
+      "On se voit demain ?",
+      "We're meeting up tomorrow?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3467,
+      "Comment est-ce qu'on dit ça en italien ?",
+      "How do you say that in Italian?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3468,
+      "Je dois aller faire les courses, je reviens dans une heure.",
+      "I have to go shopping. I'll be back in an hour.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3469,
+      "Tu n'es pas assez rapide.",
+      "You're not fast enough.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3470,
+      "C'est loin d'ici ?",
+      "Is it far from here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3471,
+      "Ce ne sont pas mes affaires !",
+      "These things aren't mine!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3472,
+      "Merci, c'est tout.",
+      "Thanks, that's all.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3473,
+      "Veux-tu danser avec moi ?",
+      "Do you want to dance with me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3474,
+      "Quelle heure est-il ?",
+      "What time is it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3475,
+      "Tu viens d'où ?",
+      "Where do you come from?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3476,
+      "Comment est-ce que tu t'appelles ?",
+      "What is your name?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3477,
+      "L'Italie est un très beau pays.",
+      "Italy is a very beautiful country.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3478,
+      "Ce n'est pas ma faute !",
+      "It's not my fault!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3479,
+      "J’aimerais rester pour une nuit.",
+      "I'd like to stay for one night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3480,
+      "Pourriez-vous composer le numéro pour moi ? Le téléphone est placé trop haut.",
+      "Could you dial for me? The telephone is too high.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3481,
+      "Est-ce qu'il y a une auberge de jeunesse près d'ici ?",
+      "Is there a youth hostel near here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3482,
+      "Où sont les douches ?",
+      "Where are the showers?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3483,
+      "Ouvrez la bouche !",
+      "Open your mouth!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3484,
+      "C'est grave ?",
+      "Is it bad?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3485,
+      "J'ai perdu mon portefeuille.",
+      "I have lost my wallet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3487,
+      "L'amour n'est jamais un gaspillage.",
+      "Love is never wasted.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3488,
+      "La vie c'est ce qui se passe pendant que tu es occupé à faire d'autres plans.",
+      "Life is what happens to you while you're busy making other plans.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3489,
+      "Ne pas désirer équivaut à posséder.",
+      "Not wanting is the same as having.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3490,
+      "Il est très sexy.",
+      "He's very sexy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3491,
+      "Fiche-moi la paix !",
+      "Leave me alone!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3492,
+      "« Passez-moi le sel s'il vous plaît. » « Tenez. »",
+      "\"Pass me the salt, please.\" \"Here you are.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3493,
+      "Il y a trop de choses à faire !",
+      "There are too many things to do!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3494,
+      "Quel âge as-tu ?",
+      "What is your age?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3495,
+      "Allez, joue avec moi, j'm'ennuie trop !",
+      "Come on, play with me, I'm so bored!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3496,
+      "Ne songe même pas à manger mon chocolat !",
+      "Don't you even think of eating my chocolate!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3497,
+      "Arrête de me demander à boire ! Va te servir toi-même.",
+      "Stop asking me for a drink! Go get it yourself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3498,
+      "Grâce à toi j'ai perdu mon appétit.",
+      "Thanks to you I've lost my appetite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3499,
+      "J'ai vraiment besoin de frapper quelqu'un.",
+      "I really need to hit somebody.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3500,
+      "Qui est-ce qui ne connaît pas ce problème ? !",
+      "Who doesn't know this problem?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3507,
+      "Il fait tellement chaud qu'on pourrait faire cuire des œufs sur le capot des voitures.",
+      "It's so hot that you could cook an egg on the hood of a car.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3508,
+      "Aujourd'hui, il fait très chaud.",
+      "It is very hot today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3509,
+      "Personne n'est venu.",
+      "Nobody came.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3510,
+      "Je n'ai jamais vu de réfrigérateur rouge.",
+      "I never saw a red fridge.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3511,
+      "Il n'a pas tenu sa parole.",
+      "He broke his word.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3512,
+      "Il vaut mieux être détesté pour ce que l'on est, qu'aimé pour ce que l'on n'est pas.",
+      "Better to be hated for who you are than loved for who you're not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3513,
+      "Ne sois pas inquiet, sois heureux !",
+      "Don't worry, be happy!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3514,
+      "L'écurie est bien vide depuis que le cheval est mort.",
+      "It's lonely in the saddle since the horse died.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3516,
+      "Mes yeux sont un océan dans lequel se reflètent mes rêves.",
+      "My eyes are an ocean in which my dreams are reflected.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3518,
+      "Regarde-moi quand je te parle !",
+      "Look at me when I talk to you!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3519,
+      "Que serait le monde sans les femmes ?",
+      "What would the world be without women?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3520,
+      "Et si tu faisais un discours et que personne ne venait ?",
+      "What if you gave a speech and nobody came?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3521,
+      "Je ne sais pas quoi dire pour te consoler.",
+      "I don't know what to say to make you feel better.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3522,
+      "Ce n'est pas mon type.",
+      "This is not my type.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3523,
+      "J'essayais de tuer le temps.",
+      "I was trying to kill time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3524,
+      "Comment en es-tu venu à cette idée folle ?",
+      "How did you come up with this crazy idea?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3525,
+      "Je suis fatigué !",
+      "I'm tired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3526,
+      "Qui veut du chocolat chaud ?",
+      "Who wants some hot chocolate?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3527,
+      "Parlez plus lentement s'il vous plaît !",
+      "Speak more slowly, please!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3528,
+      "Je ne comprends pas.",
+      "I don't get it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3529,
+      "Dans combien de temps arrivons-nous ?",
+      "When do we arrive?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3530,
+      "L'addition s'il vous plaît.",
+      "The check, please.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3531,
+      "Et qu'est-ce que nous allons faire ?",
+      "And what are we going to do?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3533,
+      "Où peut-on téléphoner ?",
+      "Where can one make a phone call?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3534,
+      "Je dois vous avouer que je ronfle...",
+      "I must admit that I snore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3535,
+      "Ce soir nous allons à l'église.",
+      "Tonight we're going to church.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3536,
+      "Comment vas-tu ? As-tu fait un bon voyage ?",
+      "How are you? Did you have a good trip?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3537,
+      "Je ne me sens pas bien.",
+      "I don't feel well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3538,
+      "Appelez la police !",
+      "Call the police!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3539,
+      "C'est trop cher !",
+      "It's too expensive!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3540,
+      "Elle fait semblant de dormir, c'est pour ça qu'elle ne ronfle pas.",
+      "She's faking sleep. That's why she's not snoring.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3541,
+      "Mes chaussures sont trop petites, j'en ai besoin de nouvelles.",
+      "My shoes are too small. I need new ones.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3542,
+      "On s'tire d'ici, les flics arrivent.",
+      "We're getting out of here. The cops are coming.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3543,
+      "Joyeux Noël !",
+      "Merry Christmas!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3544,
+      "Ça serait trop cool si je pouvais parler dix langues !",
+      "It would be so cool if I could speak ten languages!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3546,
+      "Tu aurais dû m'écouter.",
+      "You should have listened to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3547,
+      "C'est une pagaille totale, et ça me tape sur les nerfs.",
+      "It's a complete mess, and it's getting on my nerves.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3549,
+      "Qu'est-ce que cela implique ?",
+      "What does it involve?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3550,
+      "On s'attend à ce que cent cinquante mille couples se marient à Shanghai en 2006.",
+      "One hundred and fifty thousand couples are expected to get married in Shanghai in 2006.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3552,
+      "Un demi-million d'enfants font encore face à la malnutrition au Niger.",
+      "Half a million children still face malnutrition in Niger.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3553,
+      "Cela prendra cinq à dix ans avant que la technologie ne soit prête.",
+      "It will take five to ten years for the technology to be ready.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3554,
+      "Les bicyclettes sont un outil pour la préservation de l'environnement urbain.",
+      "Bicycles are tools for urban sustainability.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3556,
+      "Il serait ravi d'entendre ça.",
+      "He would be glad to hear that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3557,
+      "Que croyez-vous être vrai bien que vous ne puissiez le prouver ?",
+      "What do you believe is true even though you cannot prove it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3558,
+      "Les ordinateurs rendent les gens stupides.",
+      "Computers make people stupid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3559,
+      "Ne demandez pas ce qu'ils pensent. Demandez ce qu'ils font.",
+      "Don't ask what they think. Ask what they do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3560,
+      "Quand vous essayez de prouver quelque chose, ça aide de savoir que c'est vrai.",
+      "When you're trying to prove something, it helps to know it's true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3561,
+      "Ce qui change le monde, c'est la communication, pas l'information.",
+      "What changes the world is communication, not information.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3565,
+      "La question clé n'est pas qu'est-ce que je peux gagner mais qu'est-ce que j'ai à perdre.",
+      "The key question is not what can I gain but what do I have to lose.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3566,
+      "Tout ce qui peut être mal compris le sera.",
+      "Anything that can be misunderstood will be.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3568,
+      "Pourquoi la vie est-elle si remplie de souffrance ?",
+      "Why is life so full of suffering?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3569,
+      "Malgré l'importance du sommeil, son intérêt est un mystère.",
+      "Despite the importance of sleep, its purpose is a mystery.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3570,
+      "Qu'est-ce que cela signifie d'avoir un esprit éduqué au XXIe siècle ?",
+      "What does it mean to have an educated mind in the 21st century?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3571,
+      "La passion crée de la souffrance.",
+      "Passion creates suffering.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3572,
+      "Le train venant de Genève va entrer en gare.",
+      "The train from Geneva will arrive at the station.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3573,
+      "Je voudrais lui offrir un cadeau pour son anniversaire.",
+      "I would like to give him a present for his birthday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3574,
+      "Je meurs de faim !",
+      "I'm starving!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3575,
+      "Est-ce que tu as des copains en Antigua ?",
+      "Do you have friends in Antigua?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3576,
+      "Un mètre cube correspond à 1000 litres.",
+      "A cubic meter corresponds to 1000 liters.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3577,
+      "J'ai tellement de travail que je reste une heure de plus.",
+      "I have so much work that I will stay for one more hour.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3578,
+      "Je suis mariée et j'ai deux enfants.",
+      "I am married and have two children.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3579,
+      "Il joue très bien du piano.",
+      "He plays the piano very well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3580,
+      "Je le vois rarement.",
+      "I see it rarely.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3581,
+      "J'aimerais faire mes études à Paris.",
+      "I'd like to study in Paris.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3582,
+      "Vous ne savez pas qui je suis.",
+      "You don't know who I am.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3583,
+      "Pourquoi est-ce que tu ne manges pas de légumes ?",
+      "Why don't you eat vegetables?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3584,
+      "Pourquoi est-ce que les gens vont au cinéma ?",
+      "Why do people go to the movies?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3585,
+      "Je me déshabille.",
+      "I'm undressing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3586,
+      "La voiture s'écrasa contre le mur.",
+      "The car crashed into the wall.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3587,
+      "Il n'y a pas de visions réelles.",
+      "There are no real visions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3588,
+      "Ça ne sert à rien de me dire « Salut, comment ça va ? » si tu n'as rien d'autre à dire.",
+      "There's no point saying \"Hi, how are you?\" to me if you have nothing else to say.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3590,
+      "Le créationnisme est une pseudo-science.",
+      "Creationism is a pseudo-science.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3591,
+      "Le vent s'est calmé.",
+      "The wind calmed down.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3592,
+      "Jeter le bébé avec l'eau du bain.",
+      "To throw the baby out with the bath-water.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3593,
+      "Je ne veux pas demander ta main !",
+      "I don't want to propose to you!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3594,
+      "Donne-moi du temps pour te donner tout ce que j'ai !",
+      "Give me time to give you everything I have!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3595,
+      "Un démocrate est un citoyen libre qui se plie à la volonté de la majorité.",
+      "A democrat is a free citizen who yields to the will of the majority.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3596,
+      "Vouloir c'est pouvoir.",
+      "Where there's a will, there's a way.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3597,
+      "Qui cherche, trouve.",
+      "Who searches, finds.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3598,
+      "Rome ne s'est pas faite en un jour.",
+      "Rome wasn't built in a day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3599,
+      "Qui ne dit mot consent.",
+      "Silence gives consent.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3600,
+      "« As-tu fini ? » « Au contraire, je n'ai même pas encore commencé. »",
+      "\"Have you finished?\" \"On the contrary, I have not even begun yet.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3601,
+      "« Bonjour », dit Tom avec un sourire.",
+      "\"Good morning\", said Tom with a smile.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3602,
+      "Pourquoi est-ce qu'on dit « Bonjour ! » quand le jour n'est pas bon ?",
+      "Why does one say \"Good day\" when the day is not good?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3603,
+      "Le vin, c'est de la poésie en bouteille.",
+      "Wine is poetry in bottles.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3604,
+      "C'était le plus beau jour de ma vie.",
+      "That was the best day of my life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3605,
+      "Je ne comprends pas l'allemand.",
+      "I don't understand German.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3606,
+      "J'ai pris ma décision.",
+      "I made my decision.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3607,
+      "Je te donne ma parole.",
+      "I give you my word.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3608,
+      "Tu es le grand amour de ma vie.",
+      "You are the great love of my life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3609,
+      "On appelle « être objectif » le fait de ne pas divulguer le côté duquel on est.",
+      "Being objective means not telling everybody whose side you are on.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3610,
+      "Nous avons un Pape.",
+      "We have a Pope.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3612,
+      "Le tout vaut plus que la somme de ses parties.",
+      "The whole is greater than the sum of the parts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3613,
+      "Les mathématiques ne portent pas atteinte au désir.",
+      "Mathematics is not detrimental to the appetite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3614,
+      "Une vérité mathématique n'est ni simple ni compliquée, elle est.",
+      "A mathematical truth is neither simple nor complicated; it is.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3616,
+      "Les mathématiques sont comme la logique de la physique.",
+      "Mathematics is like the logic of physics.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3619,
+      "Faire des maths, c'est la seule façon socialement acceptable de se masturber en public.",
+      "Doing math is the only socially acceptable way to masturbate in public.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3621,
+      "Je ne pense pas, donc je ne suis pas.",
+      "I don't think, therefore I am not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3623,
+      "Je trouve les langues étrangères très intéressantes.",
+      "I find foreign languages very interesting.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3624,
+      "Je n'aime pas apprendre les verbes irréguliers.",
+      "I don't like learning irregular verbs.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3625,
+      "Prends un livre et lis-le !",
+      "Take a book and read it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3626,
+      "Affronte la vie en souriant !",
+      "Face life with a smile!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3628,
+      "Tu me fais rêver.",
+      "You make me dream.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3629,
+      "Je suis fou de joie.",
+      "I'm beside myself with joy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3630,
+      "C'est déjà un homme.",
+      "He's already a man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3631,
+      "Les vacances sont finies maintenant.",
+      "The vacation is over now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3632,
+      "J'ai peur de tomber.",
+      "I'm afraid to fall.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3633,
+      "Une tenue de soirée est souhaitée.",
+      "Evening dress is desired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3634,
+      "C'est la pure vérité.",
+      "That's the absolute truth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3635,
+      "Il fait froid.",
+      "It's cold.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3636,
+      "J'ai soif.",
+      "I'm thirsty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3638,
+      "Quand on ne peut pas faire ce que l’on veut, on fait ce que l’on peut.",
+      "When you can't do what you want, you do what you can.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3639,
+      "Donnez-lui la main, il vous prendra le bras.",
+      "Give him an inch and he'll take a yard.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3640,
+      "Tu as raison.",
+      "You're right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3641,
+      "Tu as fait ça intentionnellement !",
+      "You did this intentionally!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3642,
+      "Tu ne lui as rien dit ?",
+      "You didn't tell him anything?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3643,
+      "Tu m'as fait perdre la tête.",
+      "You made me lose my mind.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3644,
+      "Tu es mon type.",
+      "You're my type.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3645,
+      "T'es irrésistible.",
+      "You're irresistible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3646,
+      "Est-ce que tu pourrais retéléphoner plus tard s'il te plaît ?",
+      "Could you call again later, please?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3647,
+      "Je parle avec qui ?",
+      "Who am I talking with?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3648,
+      "J'accepte, mais à une condition.",
+      "I accept, but only under one condition.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3649,
+      "Souris maintenant, pleure plus tard !",
+      "Smile now, cry later!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3651,
+      "La vie est belle.",
+      "Life is beautiful.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3652,
+      "Ne me gâche pas mon plaisir après tout le mal que je me suis donné.",
+      "Don't ruin my fun after all the pain that I put myself through.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3653,
+      "Il y a des jours où j'ai l'impression que mon cerveau veut m'abandonner.",
+      "There are days where I feel like my brain wants to abandon me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3654,
+      "Je ne peux pas me couper les ongles et faire le repassage en même temps !",
+      "I can't cut my nails and do the ironing at the same time!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3655,
+      "Je n'en peux plus ! Ça fait trois jours que je n'ai pas dormi !",
+      "I can't take it anymore! I haven't slept for three days!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3656,
+      "Il n'a pas envie que tu lui racontes ta vie sexuelle.",
+      "He doesn't want you to tell him about your sex life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3657,
+      "Tu as déjà mangé de la tarte à la banane ?",
+      "Have you ever eaten a banana pie?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3658,
+      "Pourquoi se marier avec une femme quand on aime les hommes ?",
+      "Why would you marry a woman if you like men?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3659,
+      "Si tu ne peux pas avoir d'enfants, tu peux toujours en adopter.",
+      "If you can't have children, you could always adopt.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3660,
+      "Es-tu pour ou contre l'avortement ?",
+      "Are you for or against abortions?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3661,
+      "Qu'est-ce qui t'a fait changer d'avis ?",
+      "What made you change your mind?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3662,
+      "Eh regarde, un singe à trois têtes !",
+      "Hey, look, a three-headed monkey!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3664,
+      "J'adore les lasagnes.",
+      "I love lasagna.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3669,
+      "Le cerveau n'est qu'une machine compliquée.",
+      "The brain is just a complicated machine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3671,
+      "Ne désespère pas, tout n'est pas encore perdu.",
+      "Do not despair, all is not yet lost.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3672,
+      "Je suis à l'hôpital. J'ai été frappé par la foudre.",
+      "I'm at the hospital. I got struck by lightning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3673,
+      "J'ai besoin que tu m'aides.",
+      "I need your help.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3674,
+      "Ce bébé pingouin est trop mignon !",
+      "This baby penguin is too cute!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3675,
+      "Soyons réalistes, c'est impossible. On va jamais y arriver.",
+      "Let's face it, it's impossible. We're never gonna make it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3676,
+      "Quelle est votre plus grande source d'inspiration ?",
+      "What is your greatest source of inspiration?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3679,
+      "Ne restez pas au lit, à moins que vous ne puissiez gagner de l'argent au lit.",
+      "Don't stay in bed, unless you can make money in bed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3681,
+      "Tout ce qui est trop stupide pour être dit est chanté.",
+      "Anything that is too stupid to be spoken is sung.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3683,
+      "Je relisais les lettres que tu m'as envoyées.",
+      "I was rereading the letters you sent to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3684,
+      "Je ne veux pas aller à l'école.",
+      "I don't want to go to school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3685,
+      "C'est fini entre nous, rends-moi ma bague !",
+      "It's over between us. Give me back my ring!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3686,
+      "Il pleut.",
+      "It is raining.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3687,
+      "J'avais prévu d'aller à la plage aujourd'hui, mais il a commencé à pleuvoir.",
+      "I was planning on going to the beach today, but then it started to rain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3688,
+      "Elle est vraiment intelligente, n'est-ce pas ?",
+      "She's really smart, isn't she?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3689,
+      "Une opinion n'est choquante que lorsque c'est une conviction.",
+      "An opinion is shocking only if it is a conviction.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3690,
+      "Les gens qui aiment ne doutent de rien, ou doutent de tout.",
+      "People who love doubt nothing, or doubt everything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3691,
+      "La justice coûte cher.",
+      "Justice is expensive.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3692,
+      "La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui.",
+      "Liberty consists of being able to make everything as harmless as possible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3693,
+      "Le plus lent à promettre est toujours le plus fidèle à tenir.",
+      "The slowest one to make a promise is the most faithful one in keeping it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3694,
+      "Toute opinion est un mélange de vérité et d'erreur.",
+      "Every opinion is a mixture of truth and mistakes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3695,
+      "La vie est une maladie mortelle sexuellement transmissible.",
+      "Life is a fatal sexually transmitted disease.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3696,
+      "Si deux hommes ont toujours la même opinion, l'un d'eux est inutile.",
+      "If two men always have the same opinion, one of them is unnecessary.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3697,
+      "Notre opinion est une idée que nous avons ; notre conviction, une idée qui nous a.",
+      "Our opinion is an idea which we have; our conviction an idea which has us.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3698,
+      "Demain, je vais étudier à la bibliothèque.",
+      "Tomorrow, I'm going to study at the library.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3699,
+      "Trop tard.",
+      "Too late.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3700,
+      "Je suis allée au zoo hier.",
+      "I went to the zoo yesterday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3701,
+      "Nous avons gagné la bataille.",
+      "We won the battle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3702,
+      "Allô ? T'es toujours là ?",
+      "Hello? Are you still here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3703,
+      "Je prépare le déjeuner tous les jours.",
+      "I make lunch every day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3704,
+      "J'ai regardé la télé ce matin.",
+      "I watched TV this morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3705,
+      "J'ai lu un livre en mangeant.",
+      "I read a book while eating.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3706,
+      "J'ai un peu dormi pendant la pause déjeuner parce que j'étais trop fatigué.",
+      "I slept a little during lunch break because I was so tired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3707,
+      "J'ai commencé à apprendre le chinois la semaine dernière.",
+      "I started learning Chinese last week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3708,
+      "C'est plus facile de draguer les gens sur internet que dans la rue.",
+      "It is easier to hit on people on the Internet than in the street.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3709,
+      "J'habite près de la mer donc j'ai souvent l'occasion d'aller à la plage.",
+      "I live near the sea, so I often get to go to the beach.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3710,
+      "Un jour j'achèterai une machine à barbe-à-papa.",
+      "Someday I will buy a cotton candy machine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3711,
+      "C'est pratique d'avoir un ordinateur portable.",
+      "It's practical to have a laptop.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3712,
+      "Tes lunettes sont tombées par terre.",
+      "Your glasses fell on the floor.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3713,
+      "Combien de fois par jour te regardes-tu dans le miroir ?",
+      "How many times a day do you look at yourself in the mirror?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3714,
+      "Nous sommes allés à Londres l'année dernière.",
+      "We went to London last year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3715,
+      "Elle ne veut pas en parler.",
+      "She doesn't want to talk about it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3716,
+      "J'ai perdu mon inspiration.",
+      "I lost my inspiration.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3717,
+      "J'ai besoin de plus de temps.",
+      "I need more time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3718,
+      "Si tu n'as rien à faire, regarde le plafond de ta chambre.",
+      "If you don't have anything to do, look at the ceiling of your room.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3719,
+      "Ça veut rien dire !",
+      "It doesn't mean anything!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3720,
+      "Sois patient s'il te plaît, ça prend du temps.",
+      "Be patient please. It takes time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3721,
+      "Ferme la porte en sortant.",
+      "Close the door when you leave.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3722,
+      "C’est une histoire tellement triste.",
+      "This is such a sad story.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3723,
+      "S'il n'y a pas de solution, alors il n'y a pas de problème.",
+      "If there's no solution, then there's no problem.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3724,
+      "Mon petit frère regarde la télé.",
+      "My little brother is watching TV.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3733,
+      "Tu l'as rencontré à l'université ?",
+      "You met him at the university?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3734,
+      "Aaah ! ! Mon ordinateur est cassé !",
+      "Aaah!! My computer is broken!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3735,
+      "Les facultés et universités privées des États-Unis sont autonomes.",
+      "The private colleges and universities of the United States are autonomous.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3737,
+      "Depuis que je sais que l'université existe, je veux y aller.",
+      "From the moment that I knew that the university existed, I've wanted to go there.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3738,
+      "Mon apathie pour le vote vient de mon aversion pour la politique.",
+      "My apathy for voting comes from my distaste for politics.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3739,
+      "L’ascendant des monarques est ce qui empêche une rébellion de leurs sujets.",
+      "The ascendancy of monarchs is what keeps their subjects from rebellion.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3741,
+      "L'orchestre produit des notes dissonantes lorsqu'il s'accorde.",
+      "The orchestra makes discordant noises when tuning up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3742,
+      "Oui, ça arrive de temps en temps.",
+      "Yes, it happens from time to time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3743,
+      "J'ai une grande peur d'être méprisé par ceux que j'aime et à qui je tiens.",
+      "I have a great fear of being disdained by those I love and care about.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3745,
+      "La plupart des gens ne veulent qu'entendre leur propre vérité.",
+      "Most people only want to hear their own truth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3746,
+      "Le public a acclamé les acteurs pour leur représentation.",
+      "The audience acclaimed the actors for their performance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3747,
+      "C'est bien d'avoir des idéaux... tu ne penses pas ?",
+      "It is good to have ideals... don't you think?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3748,
+      "L'étudiant décida d'abréger son rapport en enlevant les détails inutiles.",
+      "The student decided to abridge his paper by taking out unnecessary details.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3749,
+      "Les gens dans le monde se battent toujours pour plus de liberté et d'égalité.",
+      "People in the world are always advocating for more freedom and equality.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3750,
+      "Les politiciens sont toujours sanctionnés pour leur comportement scandaleux ou déplacé.",
+      "Politicians are always censured for outrageous or inappropriate behavior.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3751,
+      "Mme Eichler avait la fameuse réputation d’être austère avec ses élèves.",
+      "Ms. Eichler had a notorious reputation for being austere to her students.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3752,
+      "Si vous ne nous écoutez pas, il nous faudra avoir recours à la coercition.",
+      "If you don't listen to us, we will have to resort to coercion.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3753,
+      "Lorsque j'ai la migraine, l'aspirine ne soulage pas la douleur pour moi.",
+      "When I have migraines, aspirin doesn't alleviate the pain for me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3755,
+      "Ma mère préfère la sélection arbitraire des machines de loterie à mes chiffres fétiches.",
+      "My mother prefers the arbitrary selection of the lottery machines over my lucky numbers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3756,
+      "Pour lui, la faim était un concept abstrait ; il avait toujours suffisamment à manger.",
+      "To him, hunger was an abstract concept; he always had enough to eat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3766,
+      "Le roi en avait assez de ses courtisans le flattant toujours alors il les a renvoyés.",
+      "The king was tired of his sycophants always praising him, so he sent them away.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3768,
+      "Il y avait toujours trop de passages superficiels dans ses rédactions.",
+      "There was always too much superfluous writing in his essays.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3770,
+      "Cela dépend de ce que tu veux dire par « croire » en Dieu.",
+      "It depends what you mean by \"believe\" in God.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3772,
+      "Si je n’avais donné aucune réponse, je n'aurais pas parlé.",
+      "If I gave no answer, I would not have spoken.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3780,
+      "Un avare amasse de l'argent non pas parce qu'il est prudent mais parce qu'il est avide.",
+      "A miser hoards money not because he is prudent but because he is greedy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3783,
+      "Johnson est un reclus ; il préfère s'isoler du reste des élèves de notre classe.",
+      "Johnson is a recluse; he prefers to isolate himself from the rest of the students in our class.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3786,
+      "Les témoins ont pu réfuter le faux témoignage du suspect.",
+      "The witnesses were able to refute the false testimony of the suspect.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3789,
+      "James avait une grande peur de faire des erreurs en classe et d’être réprimandé.",
+      "James had a great fear of making mistakes in class and being reprimanded.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3791,
+      "Mes parents renieraient mon frère s'ils venaient à découvrir qu'il était gay.",
+      "My parents would repudiate my brother if they ever found out he was gay.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3792,
+      "Je voudrais revenir sur ma déclaration précédente.",
+      "I would like to retract my previous statement.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3795,
+      "Tim est un énorme fan de comédie satirique.",
+      "Tim is a huge fan of satirical comedy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3796,
+      "La mère de Spenser le scrute souvent pour toutes les petites erreurs qu'il commet.",
+      "Spenser's mother often scrutinizes him for every small mistake he makes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3800,
+      "Il a parfois des difficultés à exprimer clairement ses opinions.",
+      "Sometimes he has difficulty being articulate about his views.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3803,
+      "Les artistes de pop prospèrent sur l'adulation de leurs fans fidèles.",
+      "Pop artists thrive on the adulation of their loyal fans.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3804,
+      "Nous devons apprendre à affronter l'adversité avec grâce.",
+      "We must learn to meet adversity gracefully.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3810,
+      "Quel critère avez-vous utilisé pour élire cet essai en tant que gagnant ?",
+      "What criterion did you use when you elected this essay as the winner?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3811,
+      "Je ne sais pas danser un pas de salsa.",
+      "I cannot dance one single step of Salsa.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3813,
+      "J'aime beaucoup mon travail.",
+      "I like my job very much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3815,
+      "Le meurtrier fut déclaré coupable et condamné à un emprisonnement à vie.",
+      "The murderer was convicted and sentenced to life in prison.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3818,
+      "Le consensus indique que nous sommes opposés à l'idée proposée.",
+      "The consensus indicates that we are opposed to the proposed idea.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3819,
+      "Un petit feu de forêt peut facilement se répandre et rapidement devenir un grand incendie.",
+      "A small forest fire can easily spread and quickly become a great conflagration.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3820,
+      "Je trouve que les mots ayant des définitions précises sont les plus simples à retenir.",
+      "I find words with concise definitions to be the easiest to remember.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3821,
+      "Il était encore furieux à propos de l'accident malgré les mots conciliants de sa femme.",
+      "He was still mad about the accident despite his wife's conciliatory words.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3822,
+      "Un examen sommaire de ses dents indiqua qu'il avait la gingivite.",
+      "A cursory examination of his teeth indicated that he had gingivitis.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3827,
+      "J'ai rêvé de toi.",
+      "I dreamt about you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3828,
+      "Il me faut un nouvel ordinateur.",
+      "I have to get a new computer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3829,
+      "Je ne perdrai pas !",
+      "I won't lose!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3830,
+      "J'étais en retard à l'école.",
+      "I was late to school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3831,
+      "Les cours reprennent bientôt.",
+      "Classes are starting again soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3832,
+      "Je crois que je vais éternuer... Passe-moi un mouchoir.",
+      "I think I'm gonna sneeze. Give me a tissue.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3833,
+      "Pendant un moment, j'ai cru qu'il était devenu fou.",
+      "For a moment there, I thought he had gone mad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3834,
+      "Cette journée n’a été qu’un gâchis de temps et d’argent.",
+      "This day was just a waste of time and money.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3835,
+      "Ça m'a surpris, je ne savais pas quoi faire.",
+      "It caught me off guard; I didn't know what to do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3836,
+      "Mais tu ne m'as jamais dit ça !",
+      "But you've never told me about this!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3837,
+      "J'ai changé la disposition de mon site.",
+      "I've changed my website's layout.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3838,
+      "Quand on est petit, tout nous paraît si grand...",
+      "When we are small, everything seems so big.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3839,
+      "Il ne me battra pas.",
+      "He won't beat me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3840,
+      "Je dois faire le linge tant qu'il y a encore du soleil.",
+      "I have to do laundry while it's still sunny.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3841,
+      "Je me suis promenée, histoire de prendre l'air.",
+      "I went for a walk to get some air.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3842,
+      "Désolée, je ne pense pas que je vais pouvoir.",
+      "Sorry, I don't think I'm gonna be able to.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3843,
+      "T'avais plein de temps.",
+      "You had plenty of time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3844,
+      "Arrête de me critiquer !",
+      "Stop criticizing me!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3845,
+      "Allez ! Parle-moi Trang.",
+      "Come on! Talk to me, Trang.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3846,
+      "J'ai presque fini.",
+      "I'm almost done.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3847,
+      "Prends l'autre chaise !",
+      "Take the other chair!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3848,
+      "Combien de sandwichs restent-ils ?",
+      "How many sandwiches are there left?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3849,
+      "Je ne suis plus inspirée.",
+      "I'm not inspired anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3850,
+      "Je ne m'abaisserai pas à son niveau.",
+      "I won't lower myself to his level.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3851,
+      "On pouvait voir le coucher du soleil depuis la fenêtre.",
+      "We could see the sunset from the window.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3852,
+      "Ça me rend fou.",
+      "It's driving me crazy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3853,
+      "As-tu dit que je ne pourrais jamais gagner ?",
+      "Did you say that I could never win?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3854,
+      "Il fait tout noir dehors.",
+      "It's all dark outside.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3855,
+      "Qu'est-ce qu'il s'est passé ? Il y a de l'eau partout dans l'appartement.",
+      "What happened? There's water all over the apartment.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3856,
+      "Pendant les vacances d’été, je prenais mon dîner à minuit.",
+      "During summer breaks, I ate dinner at midnight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3857,
+      "Tu peux finir ta rédaction maintenant.",
+      "You can finish your essay now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3859,
+      "Je suis vivant, bien que je ne donne pas signe de vie.",
+      "I am alive even though I am not giving any sign of life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3860,
+      "N'essaie jamais de mourir.",
+      "Never try to die.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3861,
+      "Je suis trop vieux pour ce monde.",
+      "I am too old for this world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3862,
+      "La vie commence quand on se rend compte qui on est réellement.",
+      "Life begins when we realize who we really are.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3863,
+      "La vie commence quand on décide ce qu’on attend d’elle.",
+      "Life starts when you decide what you are expecting from it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3864,
+      "La vie commence quand on paie des impôts.",
+      "Life begins when you pay taxes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3865,
+      "Ce que tu n’as pas est mieux que ce que tu as.",
+      "What you don't have is better than what you do have.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3866,
+      "La vie commence lorsque tu es prêt à la vivre.",
+      "Life begins when you're ready to live it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3867,
+      "Il n'est jamais trop tard pour apprendre.",
+      "It is never too late to learn.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3869,
+      "Il n'est que 5h du matin, et pourtant il fait jour.",
+      "It's just five in the morning, but nevertheless it is light out.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3870,
+      "Il m'a raconté l'histoire de sa vie.",
+      "He told me the story of his life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3871,
+      "Je n'ai jamais dit que j'étais fragile.",
+      "I never said I was fragile.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3872,
+      "Je me demande si je suis faite pour ce monde.",
+      "I wonder if I am made for this world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3873,
+      "De quoi parles-tu ?",
+      "What are you talking about?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3874,
+      "Je veux un bonbon.",
+      "I want a piece of candy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3875,
+      "Je savais qu'aujourd'hui serait amusant.",
+      "I knew that today would be fun.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3876,
+      "Un enfant n’est pas un vase à remplir, mais un feu à allumer.",
+      "A child is not a vessel for filling, but a fire to light.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3878,
+      "Cela pourrait sembler tiré par les cheveux, mais c’est un réel problème.",
+      "It might sound far-fetched, but this is a real problem.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3880,
+      "Quand est-ce qu'on mange ? J'ai faim !",
+      "When are we eating? I'm hungry!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3881,
+      "Je n'aime pas l'école.",
+      "I don't like school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3882,
+      "J'ai cours demain.",
+      "I have class tomorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3883,
+      "Je n'arrive pas à le croire !",
+      "I can't believe it!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3884,
+      "« Merci. » « De rien. »",
+      "\"Thank you.\" \"You're welcome.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3885,
+      "Comment tu prononces « pronounce » ?",
+      "How do you pronounce \"pronounce\"?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3886,
+      "L’hiver est ma saison préférée.",
+      "Winter is my favorite season.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3887,
+      "C’est difficile d'avoir des idées géniales.",
+      "It's difficult to have great ideas.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3890,
+      "J’ai tendance à regarder les images avant de lire le texte.",
+      "I tend to look at the pictures before reading the text.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3891,
+      "J'ai beaucoup appris de toi.",
+      "I learned a lot from you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3892,
+      "Nous avons beaucoup marché.",
+      "We walked a lot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3893,
+      "J’ai passé douze heures dans le train.",
+      "I spent twelve hours on the train.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3894,
+      "Elle est tombée malade ce week-end.",
+      "She got sick this weekend.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3895,
+      "Attends, quelqu’un frappe à ma porte.",
+      "Hold on, someone is knocking at my door.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3896,
+      "Il est riche, il n’a pas besoin d'argent !",
+      "He's rich. He doesn't need money!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3898,
+      "Ils font trop de bruit, je n'arrive pas à me concentrer.",
+      "They're making too much noise. I can't concentrate.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3899,
+      "J’ai envie d’un massage. J'ai besoin de me détendre.",
+      "I want a massage. I need to relax.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3900,
+      "Tu es malade, tu dois te reposer.",
+      "You're sick. You have to rest.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3901,
+      "Il y a un passage secret à gauche.",
+      "There's a secret path on the left.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3902,
+      "Je n'ai pas que ça à faire.",
+      "I have not only that to do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3904,
+      "Elle demande l'impossible.",
+      "She's asking for the impossible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3905,
+      "Il a disparu sans laisser de trace.",
+      "He disappeared without a trace.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3906,
+      "Je peux placer la paume des mains sur le sol sans plier les genoux.",
+      "I can place the palms of my hands on the floor without bending my knees.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3907,
+      "Il ne peut pas y avoir de progrès sans communication.",
+      "There cannot be progress without communication.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3908,
+      "Tout le monde aimerait croire que les rêves peuvent devenir réalité.",
+      "Everyone would like to believe that dreams can come true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3909,
+      "La meilleure façon de réaliser ses rêves est de se réveiller.",
+      "The best way to make your dreams come true is to wake up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3910,
+      "Le monde ne tourne pas autour de toi.",
+      "The world doesn't revolve around you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3911,
+      "Le monde est plein d’imbéciles.",
+      "The world is full of fools.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3912,
+      "Es-tu en train de dire que ma vie est en danger ?",
+      "Are you saying my life is in danger?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3913,
+      "As-tu une idée de ce à quoi ma vie ressemble ?",
+      "Do you have any idea what my life is like?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3914,
+      "L'atmosphère de cet endroit est mystérieuse.",
+      "This place has a mysterious atmosphere to it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3915,
+      "J’attends avec impatience d’entendre votre opinion sur ce sujet.",
+      "I look forward to hearing your thoughts on this matter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3916,
+      "Mais qu’est-ce que ça peut faire si je suis gay ? Est-ce que c’est un crime ?",
+      "So what if I am gay? Is it a crime?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3917,
+      "Ma vie est vide sans lui.",
+      "My life is hollow without him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3918,
+      "Je ne veux pas louper mes examens.",
+      "I don't want to fail my exams.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3919,
+      "Ma mère a acheté deux bouteilles de jus d’orange.",
+      "My mother bought two bottles of orange juice.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3920,
+      "Elle portait un chapeau noir.",
+      "She was wearing a black hat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3921,
+      "Nous avons fait des crêpes pour le petit-déjeuner.",
+      "We made pancakes for breakfast.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3922,
+      "Qu’as-tu mangé au déjeuner aujourd'hui ?",
+      "What did you eat for lunch today?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3923,
+      "J’ai passé tout l’après-midi à bavarder avec des amis.",
+      "I spent the whole afternoon chatting with friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3924,
+      "Je veux être plus indépendant.",
+      "I want to be more independent.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3925,
+      "Est-ce que tu vas juste rester là debout toute la journée ?",
+      "Are you just going to stand there all day?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3926,
+      "Un lapin a de longues oreilles et une petite queue.",
+      "A rabbit has long ears and a short tail.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3927,
+      "Mon cœur était rempli de joie.",
+      "My heart was filled with happiness.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3928,
+      "Il souhaite effacer de mauvais souvenirs.",
+      "He wishes to erase bad memories.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3929,
+      "Monsieur, vous n’avez pas le droit de garer votre voiture ici.",
+      "Sir, you are not allowed to park your car here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3930,
+      "Nous devons l'emmener d'urgence à l'hôpital, il est gravement blessé !",
+      "We have to take him to the hospital immediately; he is seriously injured!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3931,
+      "Ton secret sera bien gardé.",
+      "Your secret will be safe with me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3932,
+      "Je ne veux plus t'entendre te plaindre.",
+      "I don't want to hear any more of your complaining.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3933,
+      "Dis-leur de m'appeler avant qu'ils ne partent.",
+      "Tell them to call me before they leave.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3934,
+      "Tu aurais dû refuser une proposition aussi injuste.",
+      "You should have refused such an unfair proposal.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3935,
+      "Je n'ai pas la force de continuer à essayer.",
+      "I don't have the strength to keep trying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3936,
+      "Les mathématiques ne sont pas juste de la mémorisation de formules.",
+      "Mathematics is not just the memorization of formulas.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3937,
+      "Je n’avais pas l’intention de te donner cette impression.",
+      "I didn't mean to give you that impression.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3938,
+      "Ouais ! J’ai gagné deux fois de suite !",
+      "Yes! I won twice in a row!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3939,
+      "J'en ai marre de manger du fast-food.",
+      "I'm tired of eating fast food.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3940,
+      "J'en ai marre d'en avoir marre.",
+      "I'm sick and tired of being sick and tired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3941,
+      "J'ai hâte de partir en vacances.",
+      "I can't wait to go on a vacation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3943,
+      "L’essence des mathématiques, c’est la liberté.",
+      "The essence of mathematics is liberty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3944,
+      "Est-ce que tu peux imaginer ce que notre vie serait sans électricité ?",
+      "Can you imagine what our lives would be like without electricity?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3945,
+      "Un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix.",
+      "One, two, three, four, five, six, seven, eight, nine, ten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3946,
+      "Où sont les toilettes ?",
+      "Where is the bathroom?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3947,
+      "L’essence de la liberté sont les mathématiques.",
+      "The essence of liberty is mathematics.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3949,
+      "De combien d'heures de sommeil as-tu besoin ?",
+      "How many hours of sleep do you need?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3950,
+      "Chaque personne est un monde.",
+      "Each person is a world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3951,
+      "La température du corps humain tourne en moyenne autour de 37°C.",
+      "The temperature of the human body hovers around 37°C.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3953,
+      "J’ai la nationalité française mais je suis d’origine vietnamienne.",
+      "I have French nationality but Vietnamese origins.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3956,
+      "Tu penses qu'un jour les hommes coloniseront la lune ?",
+      "Do you think mankind will someday colonize the Moon?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3957,
+      "Quelles chansons célèbres auriez-vous aimé avoir composées, et pourquoi ?",
+      "What famous songs do you wish you had composed, and why?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3958,
+      "Je vais m’acheter un nouvel appareil photo, numérique, cette fois.",
+      "I'm going to buy myself a new camera, digital this time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3959,
+      "Je suis fou de toi.",
+      "I'm crazy about you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3960,
+      "Je ne sais pas ce qui est pire.",
+      "I don't know what is worse.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3961,
+      "La vie en prison est pire que la vie d'un animal.",
+      "Life in prison is worse than the life of an animal.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3962,
+      "Je suis fier de faire partie de ce projet.",
+      "I am proud to be a part of this project.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3964,
+      "La beauté réside dans les yeux de celui qui regarde.",
+      "Beauty lies in the eyes of the one who sees.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3965,
+      "Qui achète ce genre d'œuvre d'art ?",
+      "Who buys this type of art?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3967,
+      "Les vraies femmes ont des rondeurs.",
+      "Real women have curves.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3968,
+      "Pourquoi ne pouvons-nous pas nous chatouiller nous-mêmes ?",
+      "Why can't we tickle ourselves?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3969,
+      "La réponse nous mène à un cercle vicieux.",
+      "The answer leads us to a vicious circle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3970,
+      "J'ai la flemme de faire mes devoirs.",
+      "I'm too lazy to do my homework.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3971,
+      "Quoi... ? Tu ne sais toujours pas conduire ?",
+      "What... you still don't know how to drive?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3972,
+      "Demain c'est la rentrée ! Pour une fois, je suis pressé de retourner à l'école.",
+      "Tomorrow is back-to-school day! For once, I'm anxious to go back.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3973,
+      "Et avec moi nous sommes déjà un de plus.",
+      "And with me, we are yet one more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3974,
+      "Tu as déjà de la barbe ?",
+      "Have you got a beard already?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3975,
+      "Je sens que je suis libre.",
+      "I feel that I am free.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3976,
+      "Je ressens des brûlures d'estomac.",
+      "I'm experiencing some heartburn.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3977,
+      "La liberté n'est pas gratuite.",
+      "Freedom is not free.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3978,
+      "Comment provoquer le désir d'une femme ?",
+      "How to arouse a woman's desire?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3980,
+      "Pendant que nous mangions le dessert, le désir de voyager vers ce pays grandissait.",
+      "As we ate dessert, the desire grew to travel in this country.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3981,
+      "J’ai créé un raccourci sur le bureau.",
+      "I created a shortcut on the desktop.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3982,
+      "Je veux un lecteur MP3 !",
+      "I want an MP3 player!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3983,
+      "Mon frère est très important. Du moins il pense qu'il l'est.",
+      "My brother is very important. At least he thinks he is.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3984,
+      "En mangeant une pizza, il agaçait sa sœur.",
+      "While eating a pizza he was annoying his sister.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3985,
+      "À ce rythme, on ne risque pas de finir avant la fin de la semaine.",
+      "At this rate, we're not likely to be done before the end of the week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3987,
+      "Quoi ? ! T'as mangé mon ours en chocolat ? !",
+      "What?! You ate my chocolate bear?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3988,
+      "Non, je ne peux pas vous laisser entrer, il y a une personne de trop.",
+      "No, I cannot let you in, there's one person too many.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3989,
+      "Où es-tu ?",
+      "Where are you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3990,
+      "Il vous fera mordre la poussière.",
+      "He will make you eat dirt.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3991,
+      "Où vas-tu ?",
+      "Where are you going?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3993,
+      "Il fait une tête d'enterrement.",
+      "He's got a face like a month of wet Sundays.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3994,
+      "Putain, quel est le connard qui ose m’appeler au milieu de la nuit ! ?",
+      "Holy crap, who's the asshole who dares call me in the middle of the night?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3995,
+      "Il vient de publier une série intéressante d’articles.",
+      "He has just published an interesting series of articles.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3996,
+      "Tu me fais chier !",
+      "You piss me off!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3997,
+      "Impossible !",
+      "No way!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3998,
+      "C'est un cul-de-sac.",
+      "It's a dead end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3999,
+      "Je ne fais pas forcément confiance aux traductions.",
+      "I don't necessarily trust translations.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4000,
+      "Partager sa passion, c’est la vivre pleinement.",
+      "To share one's passion is to live it fully.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4002,
+      "Avant-hier tu as impressionné tout le monde, mais moi, je te connaissais déjà.",
+      "The day before yesterday you impressed everyone, but I already knew you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4003,
+      "Si je te montrais ma maison, mon quartier d'alors, comprendrais-tu d'où je viens ?",
+      "If I showed you my house, my neighborhood back then, would you understand where I am from?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4005,
+      "La vie n'est pas longue, elle est large !",
+      "Life is not long, it is wide!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4006,
+      "Quand j’avais ton âge, Pluton était une planète.",
+      "When I was your age, Pluto was a planet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4007,
+      "Elle est au bord de la crise de nerfs.",
+      "She is on the verge of a nervous breakdown.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4008,
+      "Les éléphants sont les plus gros animaux terrestres vivant actuellement.",
+      "Elephants are the largest land animals alive today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4011,
+      "Je te montrerai que l’on peut renaître de ses cendres.",
+      "I will show that it's possible to be reborn from one's ashes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4012,
+      "Si tu m’apprends à danser, je te montrerai mes cicatrices cachées.",
+      "If you teach me how to dance, I will show you my hidden scars.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4013,
+      "Les ascenseurs d’un gratte-ciel sont des systèmes vitaux.",
+      "The elevators in a skyscraper are vital systems.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4016,
+      "Les fruits et les légumes sont essentiels à une alimentation équilibrée.",
+      "Fruits and vegetables are essential to a balanced diet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4019,
+      "Je prends habituellement ma douche le soir.",
+      "I usually take a shower in the evening.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4020,
+      "Il a passé la soirée à lire un bouquin.",
+      "He spent the evening reading a book.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4021,
+      "Tu as réfléchi sur ce problème toute la matinée. Prends une pause, va déjeuner.",
+      "You have been thinking about this problem the whole morning. Take a break; go eat lunch.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4022,
+      "Si je ne le fais pas maintenant, je ne le ferai jamais.",
+      "If I don't do it now, I never will.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4023,
+      "Bonne nuit. Fais de beaux rêves.",
+      "Good night. Sweet dreams.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4024,
+      "Cette chanson est si émouvante que j’en ai les larmes aux yeux.",
+      "This song is so moving that it brings tears to my eyes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4025,
+      "Il y a beaucoup de choses que tu ne sais pas sur ma personnalité.",
+      "There are a lot of things you don't know about my personality.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4026,
+      "Peut-être que tu as raison, j'ai été égoïste.",
+      "Perhaps you are right, I have been selfish.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4027,
+      "Tout le monde mérite une seconde chance.",
+      "Everyone deserves a second chance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4029,
+      "Quand on demande de l'argent, il faut accepter certaines conditions.",
+      "When we borrow money, we must agree on the conditions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4030,
+      "Quel est l’avantage de cette technologie ?",
+      "What is the advantage of this technology?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4031,
+      "Si vous ne disposez pas de ce programme vous pouvez le télécharger maintenant.",
+      "If you do not have this program, you can download it now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4032,
+      "L'homme propose, Dieu dispose.",
+      "Man proposes, God disposes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4033,
+      "Le gros titre attira mon attention ce matin.",
+      "The headline caught my eye this morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4034,
+      "Quand tu parles aux autres, tu le fais avec les bras croisés.",
+      "When you talk to others, you're doing it with your arms crossed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4035,
+      "Remplis le formulaire suivant pour savoir qui tu as pu être dans ta vie antérieure.",
+      "Complete the following form to know who you could have been in a previous life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4036,
+      "Gonzales offre un vélo à tous ses employés en Europe.",
+      "Gonzales offers a bike to all his employees in Europe.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4037,
+      "Il y a 1000 films qu’il faut voir avant de mourir.",
+      "There are 1000 movies that one must watch before dying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4038,
+      "La créativité est une chose importante pour le développement de l’être humain.",
+      "Creativity is an important aspect of human development.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4040,
+      "Il ne faut pas préparer un plat différent pour chaque personne.",
+      "You don't have to make a different dish for every person.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4041,
+      "On m'a dit que je suis pragmatique, et je le suis.",
+      "I have been told that I am pragmatic, and I am.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4042,
+      "Je préfère chercher une solution aux problèmes, pas seulement les dénoncer.",
+      "I prefer to look for a solution to problems, not only to report them.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4043,
+      "Je suis à court d'idées.",
+      "I'm running out of ideas.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4045,
+      "Tu continues encore à te demander quel est le sens de la vie ?",
+      "You are still asking yourself what the meaning of life is?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4046,
+      "Quand peut-on dire qu'une personne a des problèmes d'alcool ?",
+      "When can one say that a person has alcohol issues?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4047,
+      "Souviens-toi que nous sommes tous dans le même bateau.",
+      "Remember that we are all in the same boat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4048,
+      "Tout ce que j'ai besoin de savoir sur la vie, je l'ai appris d'un bonhomme de neige.",
+      "All I need to know about life, I learned from a snowman.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4049,
+      "Vérifie que ton nom d'utilisateur et ton mot de passe sont écrits correctement.",
+      "Check that your username and password are written correctly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4050,
+      "En tous cas il faut voter oui au référendum du 18 février.",
+      "In any case, you need to vote \"yes\" in the February 18th referendum.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4051,
+      "Les adieux sont toujours tristes.",
+      "Goodbyes are always sad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4052,
+      "Ne nous oublie pas !",
+      "Don't forget about us!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4053,
+      "Le temps est passé très rapidement.",
+      "Time has passed very fast.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4054,
+      "Laquelle est votre valise ?",
+      "Which is your luggage?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4055,
+      "J'ai de la toux et un peu de fièvre.",
+      "I have a cough and a little fever.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4056,
+      "Ouvre l'armoire de gauche, les bouteilles sont là.",
+      "Open the cupboard to the left, the bottles are in there.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4057,
+      "Il y a aussi des boîtes de nuit où l'on danse le flamenco.",
+      "There are also nightclubs where you dance flamenco.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4058,
+      "L'entrée comprend une boisson.",
+      "The entrée includes a beverage.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4059,
+      "Je propose que l'on sorte le vendredi.",
+      "I suggest that we go out on Friday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4060,
+      "Comme ça, je fais d'une pierre deux coups.",
+      "That way I kill two birds with one stone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4062,
+      "Avez-vous une expérience professionnelle ?",
+      "Do you have professional experience?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4063,
+      "Je n'ai eu le temps ni d'aller faire les courses ni de dire au revoir à ma mère.",
+      "I had neither the time to go shopping, nor to say goodbye to my mother.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4064,
+      "J'aimerais essayer la jupe bleue rayée.",
+      "I would like to try the blue striped skirt.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4065,
+      "Combien donne-t-on en pourboire en Espagne ?",
+      "How much do you leave for a tip in Spain?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4066,
+      "Qui a peint ce tableau ?",
+      "Who painted this painting?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4067,
+      "À cette heure il y a un trafic incroyable.",
+      "At this hour, there is incredible traffic.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4068,
+      "Nous, les hommes, sommes habitués à attendre les femmes.",
+      "We men are used to waiting for the women.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4069,
+      "Tu n'as pas honte de parler ainsi ?",
+      "Aren't you ashamed to talk like that?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4071,
+      "Maintenant je dois y aller, ils appellent pour mon vol.",
+      "Now I have to leave, they're calling for my flight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4072,
+      "Il est argentin et il donne des cours de tennis.",
+      "He's Argentinean and he gives tennis lessons.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4073,
+      "S'il vous plaît, indiquez-le-moi sur la carte.",
+      "Please, can you indicate this to me on the map?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4074,
+      "Le robinet coule.",
+      "The tap is running.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4075,
+      "S'il vous plaît, dites-nous où il y a une épicerie.",
+      "Please tell us where there is a grocery store.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4076,
+      "Je veux récupérer mes objets de valeur.",
+      "I want to recover my valuables.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4077,
+      "Je suis enceinte de quatre mois.",
+      "I am four months pregnant.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4078,
+      "J'ai un stimulateur cardiaque.",
+      "I've got a pacemaker.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4079,
+      "Je voudrais des piles pour cet appareil.",
+      "I would like batteries for this device.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4080,
+      "Est-ce que je peux payer avec une carte de crédit ?",
+      "Can I pay by credit card?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4081,
+      "Couper, laver et sécher, s'il vous plaît.",
+      "Cut, wash and dry, please.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4082,
+      "Nous avons besoin d'une ambulance.",
+      "We need an ambulance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4083,
+      "Nous supposons qu'il s'agit d'un empoisonnement par morsure de serpent.",
+      "We suspect it's about a poisoning by snake bite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4084,
+      "Tous les matins et tous les soirs je donne à manger à mon chat.",
+      "I feed my cat every morning and every evening.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4085,
+      "Pourriez-vous répéter ça s’il vous plaît ?",
+      "Could you please repeat that?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4086,
+      "En général, qui rend visite le plus à ses parents, les fils ou les filles ?",
+      "Generally, who visits their parents more, sons or daughters?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4087,
+      "Ça te coûterait bien sûr moins cher si tu dormais chez nous.",
+      "It would of course be cheaper for you to sleep at our place.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4088,
+      "Vous trouverez ça dans une droguerie.",
+      "You will find this in a hardware store.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4089,
+      "Tout effort mérite récompense.",
+      "Every effort deserves a reward.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4090,
+      "Ça coûte les yeux de la tête.",
+      "It costs an arm and a leg.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4093,
+      "Plus de 90 pourcents des visites d'une page Web proviennent de moteurs de recherche.",
+      "More than 90 percent of visits to a web page are from search engines.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4094,
+      "J’ai besoin de ton conseil.",
+      "I need your advice.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4095,
+      "Pourtant, la chanteuse ne renie pas ses origines.",
+      "However, the singer does not deny her ancestry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4096,
+      "Est-ce que tu sais par hasard où j'ai mis mes clés ?",
+      "Any chance you know where I put my keys?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4097,
+      "Je me prépare au pire...",
+      "I'm getting ready for the worst.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4099,
+      "Ça semble intéressant. Qu'est-ce que tu lui as dit ?",
+      "That sounds interesting. What did you tell her?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4100,
+      "Il est où ton billet de vingt ? J'te l'échange contre un de cinq.",
+      "Where is your twenty? I'll give you five bucks for it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4101,
+      "Je savais que c'était du plastique mais ça avait le goût du bois.",
+      "I knew it was plastic but it tasted like wood.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4104,
+      "Les fonctions sinus et cosinus prennent des valeurs entre -1 et 1 (-1 et 1 inclus).",
+      "The functions sine and cosine take values between -1 and 1 (-1 and 1 included).",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4109,
+      "Est-ce que je peux rester chez toi ? Je n'ai nulle part où aller.",
+      "Can I stay at your place? I have nowhere to go.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4111,
+      "Si seulement on arrêtait d'essayer d'être heureux on pourrait passer un très bon moment.",
+      "If only we'd stop trying to be happy we could have a pretty good time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4112,
+      "Prends bien soin de toi.",
+      "Take good care of yourself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4113,
+      "Petit à petit, vous remarquerez des améliorations dans vos écrits.",
+      "Little by little, you will notice improvement in your writings.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4118,
+      "La seule manière sur Terre de multiplier le bonheur est de le diviser.",
+      "The only way on Earth to multiply happiness is to divide it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4119,
+      "Une erreur connue est meilleure qu'une vérité inconnue.",
+      "A known mistake is better than an unknown truth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4120,
+      "La vie n'est pas une science exacte, c'est un art.",
+      "Life is not an exact science, it is an art.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4121,
+      "Tout est théoriquement impossible jusqu'à ce que ce soit fait.",
+      "Everything is theoretically impossible until it's done.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4123,
+      "Il se peut que tu sois déçu si tu échoues, mais tu es condamné si tu n'essaies pas.",
+      "You may be disappointed if you fail, but you are doomed if you don't try.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4124,
+      "L'ennui est le sentiment que tout est une perte de temps ; la sérénité, que rien ne l'est.",
+      "Boredom is the feeling that everything is a waste of time; serenity, that nothing is.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4126,
+      "Il n'y a pas de distance sur cette terre aussi éloignée qu'hier.",
+      "There is no distance on this earth as far away as yesterday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4127,
+      "Seuls ceux qui se risqueront à aller trop loin sauront jusqu'où on peut aller.",
+      "Only those who risk going too far will know how far one can go.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4128,
+      "Tout homme prend les limites de son propre champ de vision pour les limites du monde.",
+      "Every man takes the limits of his own field of vision for the limits of the world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4130,
+      "Le réel problème n'est pas de savoir si les machines pensent mais si les hommes le font.",
+      "The real problem is not whether machines think but whether men do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4131,
+      "Mon intérêt se porte sur le futur parce que je vais passer le reste de ma vie là-bas.",
+      "My interest is in the future because I'm going to spend the rest of my life there.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4132,
+      "Le monde est un livre, et ceux qui ne voyagent pas ne lisent qu'une seule page.",
+      "The world is a book, and those who do not travel read only a page.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4134,
+      "Je comprends ce que tu es en train de dire.",
+      "I understand what you're saying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4135,
+      "La meilleure façon de prédire l'avenir est de l'inventer.",
+      "The best way to predict the future is to invent it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4137,
+      "Si l'on savait ce que l'on faisait, ça ne s'appellerait pas de la recherche, non ?",
+      "If we knew what we were doing, it wouldn't be called research, would it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4139,
+      "Rien n'est impossible pour celui qui n'a pas à le faire lui-même.",
+      "Nothing is impossible for the man who doesn't have to do it himself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4144,
+      "L'espoir n'est pas une stratégie.",
+      "Hope is not a strategy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4145,
+      "Le Japon est rempli de belle villes. Kyoto et Nara par exemple.",
+      "Japan is full of beautiful cities. Kyoto and Nara, for instance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4146,
+      "Adressez-vous à mon collègue.",
+      "Go and speak to my colleague.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4147,
+      "Le dossier a été adressé au ministère.",
+      "The record was sent to the ministry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4148,
+      "Ils ne sont courageux qu'en paroles.",
+      "They are only bold in what they say.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4149,
+      "Ils t'attendent devant la porte.",
+      "They are waiting for you in front of the door.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4150,
+      "Tu as un crayon sur toi ?",
+      "Do you have a pencil on you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4151,
+      "À qui est-ce ?",
+      "Whose is this?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4152,
+      "Depuis que Mario m'a menti, je ne lui adresse plus la parole.",
+      "Since Mario lied to me, I don't speak to him anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4153,
+      "C'est une bonne affaire.",
+      "It's a good deal.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4154,
+      "Ce n'est pas son affaire.",
+      "That is no business of his.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4155,
+      "Ramasse tes affaires et va-t'en.",
+      "Pick up your things and go away.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4156,
+      "C'est une sale affaire.",
+      "It's a messy situation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4160,
+      "Baissez les mains !",
+      "Put your hands down!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4161,
+      "Rira bien qui rira le dernier.",
+      "He laughs best who laughs last.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4162,
+      "Le plus tôt sera le mieux.",
+      "The sooner, the better.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4163,
+      "Ce n'est pas tout à fait exact.",
+      "It isn't totally exact.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4164,
+      "Il ne fait pas son âge.",
+      "He doesn't look his age.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4165,
+      "Tu aimes le rap ?",
+      "Do you like rap?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4166,
+      "J'aime les voyages.",
+      "I love trips.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4168,
+      "Je ne m'attendais vraiment pas à ça de ta part.",
+      "I really wasn't expecting that from you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4169,
+      "J'attends depuis des heures.",
+      "I've been waiting for hours.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4170,
+      "Il mourut très âgé.",
+      "He died at a very old age.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4171,
+      "Voilà le hic.",
+      "That's the snag.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4173,
+      "Je ne le connais pas.",
+      "I don't know him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4174,
+      "Ce film m'a plu.",
+      "I liked this film.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4175,
+      "Elle est toute cousue d'or.",
+      "She's rolling in money.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4177,
+      "Ça m'est égal.",
+      "I don't care.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4178,
+      "J'allais sortir quand le téléphone a sonné.",
+      "I was about to go out when the phone rang.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4179,
+      "Regarde bien. Je vais te montrer comment on fait.",
+      "Look carefully. I'm going to show you how it's done.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4180,
+      "Je vais faire les courses tous les matins.",
+      "I do the shopping every morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4181,
+      "Les gens doivent comprendre que le monde évolue.",
+      "People should understand that the world is changing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4182,
+      "La parole est d'argent mais le silence est d'or.",
+      "Speech is silver, but silence is golden.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4183,
+      "Cinquante-deux pour cent des femmes britanniques préfèrent le chocolat au sexe.",
+      "Fifty-two per cent of British women prefer chocolate to sex.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4185,
+      "Le fleuve a inondé toute la région.",
+      "The river flooded the entire region.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4186,
+      "Le problème s'est résolu tout seul.",
+      "The problem resolved itself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4187,
+      "Ces propos me déplaisent.",
+      "I don't like these remarks.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4188,
+      "Vous n'êtes pas du tout concerné.",
+      "This does not concern you at all.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4189,
+      "Ce sont des opinions tout à fait opposées.",
+      "These are completely different opinions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4191,
+      "Je ne suis pas du tout convaincu.",
+      "I'm not convinced at all.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4192,
+      "Pourquoi voulez-vous partir aujourd'hui ?",
+      "Why do you want to leave today?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4193,
+      "Je vais prendre ma voiture.",
+      "I'm going to take my car.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4194,
+      "C'est trop beau pour être vrai.",
+      "It's too good to be true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4196,
+      "On ne peut pas accomplir l'impossible sans tenter l'absurde.",
+      "You cannot achieve the impossible without attempting the absurd.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4198,
+      "Il ne faut compter que sur soi-même. Et encore, pas beaucoup.",
+      "You should only count on yourself--but even then, not too much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4199,
+      "Se taire en classe, c'est respecter le sommeil des autres.",
+      "To be quiet in class is to respect other people's sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4204,
+      "Nous apprenons par expérience que les hommes n'apprennent jamais rien par expérience.",
+      "We learn from experience that men never learn anything from experience.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4205,
+      "Mieux vaut tard que jamais.",
+      "Better late than never.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4207,
+      "Tel père, tel fils.",
+      "Like father, like son.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4208,
+      "Péché avoué est à moitié pardonné.",
+      "A sin confessed is half forgiven.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4209,
+      "Tant qu'il y a de la vie, il y a de l'espoir.",
+      "While there is life, there is hope.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4210,
+      "Je ne l'ai pas fait exprès.",
+      "I didn't mean it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4211,
+      "Tous les chemins mènent à Rome.",
+      "All roads lead to Rome.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4212,
+      "L'avenir appartient à ceux qui se lèvent tôt.",
+      "The early bird catches the worm.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4213,
+      "Dans la vie il y a des hauts et des bas.",
+      "In life there are ups and downs.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4214,
+      "Tous les goûts sont dans la nature.",
+      "It takes all sorts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4215,
+      "On ne peut pas être au four et au moulin.",
+      "You can't be in two places at once.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4216,
+      "On n'a rien sans rien.",
+      "No pain, no gain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4217,
+      "Un homme averti en vaut deux.",
+      "Forewarned is forearmed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4219,
+      "La nuit tous les chats sont gris.",
+      "All cats are grey in the dark.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4220,
+      "Tout finit par se payer.",
+      "What goes around, comes around.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4222,
+      "Apprends-moi comment on fait.",
+      "Teach me how you do it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4223,
+      "Qui va à la chasse perd sa place.",
+      "You snooze, you lose.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4224,
+      "La vérité sort de la bouche des enfants.",
+      "Out of the mouths of babes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4225,
+      "Pas de nouvelles, bonnes nouvelles.",
+      "No news is good news.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4229,
+      "Si vous pensez que l'éducation coûte cher, attendez de voir ce que l'ignorance vous coûte.",
+      "If you think education is expensive, wait till you see what ignorance costs you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4231,
+      "Je m'y attendais !",
+      "I was expecting it!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4232,
+      "Je n'attends rien de ta part.",
+      "I don't expect anything from you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4233,
+      "Attendez dans la salle d'attente.",
+      "Wait in the waiting room.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4236,
+      "Attention, Monsieur, ça glisse !",
+      "Careful, sir – it's slippery.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4237,
+      "Les gens qui mentiront pour vous, vous mentiront.",
+      "People who will lie for you, will lie to you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4238,
+      "Il n'y a aucun doute.",
+      "There's no doubt.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4239,
+      "Il n'y a aucune solution.",
+      "There isn't any solution.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4240,
+      "Je ne savais pas qu'il buvait autant.",
+      "I didn't know he drank so much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4241,
+      "Toute activité que vous voulez accomplir prendra plus de temps que vous n'en avez.",
+      "Any activity you need to accomplish will take more time than you have.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4242,
+      "C'est bien fait.",
+      "It's well done.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4243,
+      "Tu veux un jus de fruit ?",
+      "Do you want fruit juice?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4244,
+      "C'est quelqu'un de bien.",
+      "He's a good person.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4245,
+      "Fais comme bon te semble.",
+      "Do as you want.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4246,
+      "Bon appétit !",
+      "Enjoy your meal!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4248,
+      "Il n'y a point d'amours sans jalousie.",
+      "There's no love without jealousy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4249,
+      "Il n'y avait pas âme qui vive.",
+      "There was not a bloody soul.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4250,
+      "Nous sommes de même farine.",
+      "We are cut from the same cloth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4251,
+      "Loin des yeux, loin du cœur.",
+      "Out of sight, out of mind.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4252,
+      "Les murs ont des oreilles.",
+      "The walls have ears.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4253,
+      "J'ai un chat dans la gorge.",
+      "I've got a frog in my throat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4254,
+      "Ça m'énerve de ne pas trouver où est mon erreur de calcul.",
+      "It's annoying not being able to find the error in my calculation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4255,
+      "Ce n'est pas encore tout à fait ça mais je crois qu'on se rapproche de la solution.",
+      "This isn't quite it yet but I think that we're getting closer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4256,
+      "Faites comme chez vous.",
+      "Make yourself at home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4258,
+      "Le Mali est l'un des pays les plus pauvres de l'Afrique subsaharienne.",
+      "Mali is one of the poorest countries in Subsaharan Africa.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4260,
+      "Pourquoi est-ce que tu ne viens pas avec nous ?",
+      "Why aren't you coming with us?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4261,
+      "Je ne peux pas dire le contraire.",
+      "I can't say the opposite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4263,
+      "Ne l'écoute pas, il raconte n'importe quoi.",
+      "Don't listen to him, he's talking nonsense.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4264,
+      "Tu ne peux pas te perdre dans les grandes villes, il y a des plans partout !",
+      "You can't get lost in big cities; there are maps everywhere!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4265,
+      "Nous sommes désolés, la personne que vous essayez de contacter n'est pas disponible.",
+      "We are sorry, the person you are trying to contact is not available.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4266,
+      "Je n'en veux plus.",
+      "I don't want it anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4267,
+      "Il est venu plusieurs fois.",
+      "He came several times.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4268,
+      "On se demande pourquoi.",
+      "We wonder why.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4269,
+      "On doit penser aux amis.",
+      "We must think about friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4270,
+      "Je vais me baigner.",
+      "I'm going to take a bath.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4272,
+      "Nous sommes partis en train.",
+      "We left by train.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4273,
+      "Si on mange trop on grossit.",
+      "If you eat too much, you'll become fat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4274,
+      "Je ne sais pas s'il l'aurait fait pour moi.",
+      "I don't know if he would have done it for me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4275,
+      "Aimerais-tu venir ?",
+      "Would you like to come?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4276,
+      "Je savais qu'il accepterait.",
+      "I knew he would accept.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4277,
+      "Elle serait venue volontiers mais elle était en vacances.",
+      "She would willingly come but she was on vacation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4278,
+      "Je croyais que c'était vrai.",
+      "I thought it was true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4279,
+      "Voici la ville dont je te parlais.",
+      "This is the town I told you about.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4280,
+      "Voici le garçon à qui je pense.",
+      "This is the boy I think about.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4281,
+      "On l'a averti à plusieurs reprises.",
+      "He has been warned on several occasions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4282,
+      "Je dois rendre le livre avant samedi.",
+      "I have to give back the book before Saturday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4284,
+      "Salut, je voulais juste te faire savoir que le problème est réglé.",
+      "Hi, I just wanted to let you know that the problem is fixed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4285,
+      "Comment tu peux avoir un ordinateur portable et pas de téléphone portable ?",
+      "How can you have a laptop and not a cell phone?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4286,
+      "Je suis allé boire une bière avec des amis.",
+      "I went to drink a beer with friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4287,
+      "Il a sauté par la fenêtre.",
+      "He jumped out the window.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4288,
+      "Hier, nous nous sommes bien amusés.",
+      "Yesterday we had fun.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4289,
+      "Elles se sont disputées.",
+      "They quarreled.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4290,
+      "J'ai mangé du caviar.",
+      "I ate caviar.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4291,
+      "Il a beaucoup changé depuis la dernière fois.",
+      "He changed a lot since the last time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4292,
+      "Ce couteau m'a beaucoup servi.",
+      "This knife was very useful to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4293,
+      "Vous vous êtes trompé de clé.",
+      "You took the wrong key.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4294,
+      "J'ai réussi à entrer.",
+      "I managed to get in.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4295,
+      "Ça coûte combien ?",
+      "How much is it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4296,
+      "Vous acceptez les cartes de crédit ?",
+      "Do you accept credit cards?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4297,
+      "Je vous apporte l’addition tout de suite.",
+      "I'll bring you the bill immediately.",
+      "CC BY 2.0 FR"
+    ]
+  ]
+}

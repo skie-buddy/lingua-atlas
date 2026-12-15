@@ -1,0 +1,6017 @@
+{
+  "language": "zh",
+  "source": "Tatoeba",
+  "source_url": "https://tatoeba.org/",
+  "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+  "attribution": "Tatoeba contributors; sentence IDs preserved",
+  "imported_at": "2026-12-15",
+  "count": 1000,
+  "fields": [
+    "sentence_id",
+    "target",
+    "english",
+    "license"
+  ],
+  "entries": [
+    [
+      1,
+      "我們試試看！",
+      "Let's try it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      2,
+      "我该去睡觉了。",
+      "I have to go to sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      3,
+      "你在干什麼啊？",
+      "What are you doing?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      4,
+      "這是什麼啊？",
+      "What is this?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      5,
+      "今天是６月１８号，也是Muiriel的生日！",
+      "Today is June 18th and it is Muiriel's birthday!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      6,
+      "生日快乐，Muiriel！",
+      "Happy birthday, Muiriel!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      7,
+      "Muiriel现在20岁了。",
+      "Muiriel is 20 now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      8,
+      "密码是\"Muiriel\"。",
+      "The password is \"Muiriel\".",
+      "CC BY 2.0 FR"
+    ],
+    [
+      9,
+      "我很快就會回來。",
+      "I will be back soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      10,
+      "我不知道。",
+      "I have no idea.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      11,
+      "我不知道應該說什麼才好。",
+      "I'm at a loss for words.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      12,
+      "這個永遠完不了了。",
+      "This is never going to end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      13,
+      "我只是不知道應該說什麼而已……",
+      "I just don't know what to say.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      14,
+      "那是一隻有惡意的兔子。",
+      "That was an evil bunny.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      15,
+      "我以前在山里。",
+      "I was in the mountains.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      16,
+      "那是一张近照吗？",
+      "Is it a recent picture?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      17,
+      "我不知道我有沒有時間。",
+      "I don't know if I have the time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      18,
+      "剛才我的麥克風沒起作用，不知道為什麼。",
+      "For some reason the microphone didn't work earlier.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      19,
+      "到了最後，大家一定要靠自己學習。",
+      "Everyone must learn on their own in the end.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      20,
+      "世界上的教育都讓我失望。",
+      "Education in this world disappoints me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      21,
+      "选择什么是“对”或“错”是一项艰难的任务，我们却必须要完成它。",
+      "It is a difficult task, choosing what is \"right\" or \"wrong\", but you have to do it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      22,
+      "這樣做的話什麼都不會改變的。",
+      "That won't change anything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      23,
+      "這個要三十歐元。",
+      "This will cost €30.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      24,
+      "我一天賺一百歐元。",
+      "I make €100 a day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      25,
+      "也许我会马上放弃然后去打盹。",
+      "I may give up soon and just nap instead.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      26,
+      "那是不會發生的。",
+      "That won't happen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      27,
+      "我会尽量不打扰你复习。",
+      "I'll do my best not to disturb your studying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      28,
+      "不要擔心。",
+      "Don't worry about it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      29,
+      "我很想你。",
+      "I miss you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      30,
+      "我明天回來的時候會跟他們聯絡。",
+      "I'll call them tomorrow when I come back.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      31,
+      "我一直都比較喜歡神秘一點的人物。",
+      "I always liked mysterious characters more.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      32,
+      "你應該去睡覺了吧。",
+      "You should sleep.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      33,
+      "我要走了。",
+      "I'm going to go.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      34,
+      "我請他們再寄給我一張票。",
+      "I told them to send me another ticket.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      35,
+      "我不能这样活着。",
+      "I can't live that kind of life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      36,
+      "我曾經想過當個太空物理學家。",
+      "I once wanted to be an astrophysicist.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      37,
+      "我從來沒喜歡過生物學。",
+      "I never liked biology.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      38,
+      "可惜这是真的。",
+      "It is unfortunately true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      39,
+      "大部份的人覺得我瘋了。",
+      "Most people think I'm crazy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      40,
+      "不，我不是！你才是！",
+      "No I'm not; you are!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      41,
+      "那是我該說的話!",
+      "That's MY line!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      42,
+      "他在踢我！",
+      "He's kicking me!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      43,
+      "你肯定吗？",
+      "Are you sure?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      44,
+      "那就表示有問題...",
+      "Then there is a problem...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      45,
+      "哦！有一隻蝴蝶！",
+      "Oh, there's a butterfly!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      46,
+      "趕快!",
+      "Hurry up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      47,
+      "如果我可以像那樣的話...",
+      "If I could be like that...",
+      "CC BY 2.0 FR"
+    ],
+    [
+      48,
+      "你是在跟我開玩笑吧？！",
+      "Are you freaking kidding me?!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      49,
+      "我長大後想當國王。",
+      "When I grow up, I want to be a king.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      50,
+      "我好胖哦。",
+      "I'm so fat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      51,
+      "那又怎樣?",
+      "So what?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      53,
+      "那是因為妳是女生。",
+      "That's because you're a girl.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      54,
+      "我会不高兴，但我不会自杀。",
+      "I'd be unhappy, but I wouldn't kill myself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      55,
+      "以前讀高中的時候﹐我每天早上六點起床。",
+      "Back in high school, I got up at 6 a.m. every morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      56,
+      "你問這個幹什麼?",
+      "Why do you ask?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      57,
+      "你待了多久?",
+      "How long did you stay?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      58,
+      "我不知道它是从哪里来的。",
+      "I didn't know where it came from.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      59,
+      "這個不重要。",
+      "This is not important.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      60,
+      "哪裡有問題?",
+      "Where is the problem?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      61,
+      "不要再把我当成“正常”人！",
+      "Stop seeing me as a \"normal\" person!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      62,
+      "所有被发明的都是真的。",
+      "All that which is invented, is true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      63,
+      "感到惊讶、感到惊奇就是明白的开始。",
+      "To be surprised, to wonder, is to begin to understand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      64,
+      "宇宙毫无疑问是无限的。",
+      "There's no doubt that the universe is infinite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      65,
+      "要变得完美，她就是少了一个缺点。",
+      "To be perfect she lacked just one defect.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      66,
+      "然而，相反的理论往往也是真的。",
+      "And yet, the contrary is always true as well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      67,
+      "我们看东西不是看其实质，而是以我们的主观意识看它们的。",
+      "We don't see things as they are, but as we are.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      68,
+      "世界就是一个疯子的囚笼。",
+      "The world is a den of crazies.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      69,
+      "我叫Jack。",
+      "My name is Jack.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      70,
+      "从来就没有徒劳的爱情。",
+      "Love is never wasted.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      71,
+      "生活就是當你忙著進行你的計劃時總有其他的事情發生。",
+      "Life is what happens to you while you're busy making other plans.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      72,
+      "没有欲望就等于拥有。",
+      "Not wanting is the same as having.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      73,
+      "聖誕節快樂！",
+      "Merry Christmas!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      74,
+      "罗马不是一天建成的。",
+      "Rome wasn't built in a day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      75,
+      "你是从哪个国家来的？",
+      "Which country are you from?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      7166,
+      "我已经看过这部电影了。",
+      "I have seen the film before.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      119950,
+      "墨西哥有很多贫民窟。",
+      "There are many slums in Mexico.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      119952,
+      "这间房间朝向很好。",
+      "This room's orientation is great.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136201,
+      "你知不知道他们是谁?",
+      "Do you know who they are?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136206,
+      "你骗人！",
+      "You must be kidding!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136235,
+      "他也会说法语。",
+      "He can also speak French.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136236,
+      "我会说法语。",
+      "I can speak French.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136238,
+      "我收到了请帖。",
+      "I received an invitation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136401,
+      "你住在哪里？",
+      "Where do you live?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136402,
+      "你记不记得我们认识的那一天？",
+      "Do you remember the day when we first met?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136598,
+      "他住在这里吗？",
+      "Does he live here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136604,
+      "火车站离这里不远。",
+      "The station is not far from here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136613,
+      "火车站在哪里?",
+      "Where is the railroad station?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      136646,
+      "正在下雹。",
+      "It's hailing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      139673,
+      "我爱你。",
+      "I love you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180700,
+      "我喜欢旅行。",
+      "I love trips.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180705,
+      "我很期待去旅游.",
+      "I am looking forward to the trip.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180706,
+      "我在旅行社工作.",
+      "I work in a travel agency.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      180712,
+      "我跟父母住在一起.",
+      "I live with my parents.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      181028,
+      "他没有孩子。",
+      "He has no children.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330581,
+      "这是我的妈妈。",
+      "This is my mother.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330582,
+      "以后再讲。",
+      "Talk to you later.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330583,
+      "我真的不知道。",
+      "Damned if I know.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330584,
+      "人人都愿意相信美梦可以成真。",
+      "Everyone would like to believe that dreams can come true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330585,
+      "十分感谢。",
+      "Thank you very much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330586,
+      "我跟父母联络了一下。",
+      "I contacted my parents.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330587,
+      "我跟父母讲了留学的事情。",
+      "I talked with my parents about my studying abroad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330588,
+      "我把旅费耗光了。",
+      "I have run out of my traveling expenses.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330589,
+      "我在旅行中用了地图。",
+      "I made use of the maps during my journey.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330590,
+      "我不够钱去旅行。",
+      "I am short of money for my trip.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      330591,
+      "他喜欢旅行。我也是。",
+      "He likes traveling and so do I.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332135,
+      "今天是几月几号？",
+      "What is the date today?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332421,
+      "她半年后就要出国了。",
+      "In half a year she'll be going abroad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332422,
+      "很少人这么认为。",
+      "Few people think so.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332423,
+      "这周我一直在工作。",
+      "I worked all this week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332425,
+      "明天下午之前我会把它完成。",
+      "I will finish it by tomorrow afternoon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332426,
+      "自己动手真好。",
+      "It's good to do it yourself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332427,
+      "那个发现纯属偶然。",
+      "That discovery was quite accidental.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332428,
+      "在英国的时候，我经常看参考书。",
+      "While in England I often consulted the guidebook.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332429,
+      "我弟弟会经常彻夜不睡。",
+      "My brother will often sit up all night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332430,
+      "你不得不制造一些借口。",
+      "You'll have to manufacture some kind of excuse.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332431,
+      "她可能出什么事了。",
+      "Something might have happened to her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332432,
+      "你参加社团活动吗？",
+      "Do you take part in any community activities?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332433,
+      "我找到那把我一直在找的钥匙了。",
+      "I found the key for which I had been looking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332434,
+      "我丢了我的伞。",
+      "I have lost my umbrella.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332435,
+      "她是他的一切。",
+      "She is everything to him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332436,
+      "接电话。",
+      "Answer the phone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332437,
+      "我在报纸上看到了它。",
+      "I saw it in the newspaper.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332438,
+      "请把它充入我的账户。",
+      "Please add it to my account.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332439,
+      "雨不停，我们不会出去。",
+      "We won't go out if it doesn't stop raining.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332441,
+      "他们是热爱和平的人。",
+      "They are a peace-loving people.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332442,
+      "我觉得你说的是真的。",
+      "I think what you say is true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332443,
+      "可以原谅我吗？",
+      "Can you forgive me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332444,
+      "我们没机会赢那些一流选手。",
+      "We have no chance against those top players.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332445,
+      "他发誓要戒烟。",
+      "He vowed to give up smoking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332447,
+      "在明天前完成报告几乎是不可能的。",
+      "Finishing the report by tomorrow is next to impossible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332448,
+      "他昨天看了一部最有趣的小说。",
+      "He read a most interesting novel yesterday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332449,
+      "如果可能的话，我想环游世界。",
+      "If possible, I'd like to travel around the world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332450,
+      "我是网球俱乐部的会员。",
+      "I belong to a tennis club.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332451,
+      "医生，请给这孩子急救。",
+      "Doctor, please give this child first aid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332452,
+      "据说山上的天气变化很快。",
+      "It is said that the weather on the mountain changes easily.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332453,
+      "他后悔在校时没用功读书。",
+      "He regrets not having worked harder at school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332454,
+      "我可以用支票付吗？",
+      "May I pay by check?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332456,
+      "如果他年轻一点，他将很适合这个职位。",
+      "If he were a little younger, he would be eligible for the post.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332459,
+      "他给我的工作作出了明确指示。",
+      "He gave me precise instructions to do the job.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332460,
+      "他向权力屈服。",
+      "He succumbed to authority.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332461,
+      "是在昨天Jake打破了这扇窗。",
+      "It was yesterday that Jake broke this window.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332462,
+      "今天糟糕透了，所以我准备去喝一杯就直接上床。",
+      "I had an awful experience today, so I'm going to have a beer and go straight to bed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332466,
+      "我觉得这个网站的概念非常好。",
+      "I really like the concept of this website.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332467,
+      "啊，我认识这个男人！",
+      "Oh, I know this man!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332468,
+      "待在那儿别动。",
+      "Remain there and don't move.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332470,
+      "沿着这条路直走，到第三个红绿灯的地方右转。",
+      "Go straight down this street and turn right at the third light.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332471,
+      "他正坐在会议室里。",
+      "He's sitting in the meeting room.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332472,
+      "等她回来的时候问问她。",
+      "Ask her when she comes back.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332473,
+      "他说得很大声。",
+      "He spoke very loudly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332474,
+      "差不多两周John的病才好了。",
+      "It took John about two weeks to get over his illness.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332477,
+      "我们必须设法打破这个僵局。",
+      "We must try to break the deadlock.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332478,
+      "十年后，我们的城市将改变许多。",
+      "In ten years our town will change a lot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332479,
+      "你咖啡喝得太多了。",
+      "You drink too much coffee.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332480,
+      "我有好几打呢。",
+      "I have several dozens of them.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332481,
+      "我无法想象另一个星球上的生物。",
+      "I can't imagine what creatures living on another planet are like.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332485,
+      "温度计往往低于零度。",
+      "Thermometers often go below zero.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332486,
+      "要完成实验，三个月太短了。",
+      "Three months is too short a time to finish the experiment.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332487,
+      "“这些车是你的吗？”“是的，是我的。”",
+      "\"Are these your cars?\" \"Yes, they are.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332488,
+      "我叔叔住在学校附近。",
+      "My uncle lives near the school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332489,
+      "去踢足球吧。",
+      "Let's play soccer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332490,
+      "合同已经到手了，那就出去庆祝一下吧。",
+      "The contract is in the bag, so let's go out and celebrate.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332491,
+      "我难以用言语表达我的感情。",
+      "I find it hard to express my feelings in words.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332496,
+      "猫抓住了老鼠。",
+      "The cat caught the rats.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332498,
+      "直到那时，他才意识到他已经上当受骗。",
+      "Only then did he realize he had been deceived.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332499,
+      "他的医生建议他戒烟。",
+      "His doctor advised him to quit smoking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332500,
+      "我爸爸很忙。",
+      "My father is busy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332501,
+      "他用了一些手段来和Nancy私下交谈。",
+      "He contrived a means of speaking to Nancy privately.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332502,
+      "把这些座位留给老人。",
+      "Keep these seats for the elderly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332503,
+      "我无法取代她做英语老师。",
+      "I can't take the place of her as an English teacher.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332505,
+      "他们粗心大意，还没意识到危险。",
+      "They were carelessly unaware of the danger.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332506,
+      "她挥着她的手，直到火车消失在视线之外。",
+      "She waved her hand until the train was out of sight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332507,
+      "当她发现他们还没有学校，她就办了一个。",
+      "When she saw that they had no schools, she started one.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332508,
+      "谢谢你的答复。",
+      "Thanks for your reply.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332509,
+      "Jack买不起新自行车。",
+      "Jack can't afford to buy a new bicycle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332513,
+      "他寻找一切可能的逃生途径。",
+      "He looked for every possible means of escape.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332518,
+      "对严格限制经济的批评蜂拥而来。",
+      "Critics are coming down hard on tightened economic restrictions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332520,
+      "这药创造了奇迹。",
+      "The medicine worked marvels.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332523,
+      "我看见一个长头发的女生。",
+      "I saw a girl with long hair.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332524,
+      "外交谈判帮助结束了冲突。",
+      "Diplomatic dialogue helped put an end to the conflict.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332525,
+      "我发现了我爸爸收藏了30年的报纸。",
+      "I discovered my father collected 30 years of newspapers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332526,
+      "如何克服日元升高是个大问题。",
+      "How to overcome the high value of the yen is a big problem.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332528,
+      "你想走的时候就走吧。",
+      "Go when you want.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332529,
+      "他们在画展上授予了她一等奖。",
+      "They awarded her first prize at the art exhibition.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332532,
+      "你可以骑上我的摩托车去遛一圈。",
+      "You can have a ride on my motorcycle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332533,
+      "他给我们讲了一个有趣的故事，我们都笑了起来。",
+      "He told us such a funny story that we all laughed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332535,
+      "如何料理黑鲷：做刺身是最好吃的。",
+      "How to prepare black porgy: It's tastiest as sashimi.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332536,
+      "让我们来澄清一下这个问题。",
+      "Let's clear up this problem.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332537,
+      "别忘了在你的信上贴张邮票。",
+      "Don't forget to put a stamp on your letter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332538,
+      "我的生意终于走上了正轨。",
+      "My business has at last gotten on the right track.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332539,
+      "如果你需要笔的话，我借你一支。",
+      "If you need a pen, I'll lend you one.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332540,
+      "我要回房间了，在那儿我可以学习。",
+      "I am going to my room, where I can study.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332541,
+      "照这样的情况，很抱歉，我不能接受你的盛情邀请。",
+      "As such is the case, I am sorry I can't accept your kind invitation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332542,
+      "在一天之内完成它几乎是不可能的。",
+      "It's next to impossible to finish it in a day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332543,
+      "接下来该采取什么行动就交给你了。",
+      "I leave it in your hands what course of action to take.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332544,
+      "老师给我们布置了家庭作业。",
+      "The teacher gave us homework.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332545,
+      "我们看着这孩子玩耍。",
+      "We were watching the child at play.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332546,
+      "你开始学习英语了吗？",
+      "Have you begun studying English?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332547,
+      "它们是瓜。",
+      "They are melons.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332548,
+      "你走了，我们都会想你的。",
+      "We shall all miss you when you go away.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332549,
+      "电视的优点在于它给体育爱好者提供了更大的方便。",
+      "Television has the advantage of providing sports fans with greater convenience.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332550,
+      "我没有拜访他，因为我感冒了。",
+      "I didn't call on him because I had a cold.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332551,
+      "乘公交车费时。",
+      "The bus will take time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332552,
+      "由于火车延误，我迟到了。",
+      "I was late as a result of the train delay.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332553,
+      "他还没来。他肯定错过公交车了。",
+      "He hasn't come yet. He must have missed the bus.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332554,
+      "这种款式的帽子现在很流行。",
+      "This style of hat is now in fashion.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332555,
+      "其他的一切都好。",
+      "Everything else is fine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332556,
+      "你可以想象在月球上行走吗？",
+      "Can you imagine walking on the moon?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332557,
+      "你会溜冰吗？",
+      "Can you skate?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332558,
+      "他有可能赢得比赛。",
+      "He is likely to win the game.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332559,
+      "这件事至关重要。",
+      "This is a matter of the utmost importance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332560,
+      "不要拉我的腿！",
+      "Don't pull my leg!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332561,
+      "我无法相信自己的眼睛。",
+      "I can't believe my eyes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332563,
+      "你考虑周到，没有打扰我们。",
+      "You were considerate not to disturb us.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332564,
+      "这件事他铭记于心。",
+      "The incident was etched in his memory.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332565,
+      "这本书对你来说读起来太难了。",
+      "This book is too difficult for you to read.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332566,
+      "我什么都不想喝。",
+      "I don't want anything to drink.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332567,
+      "一块岩石从上面落下。",
+      "A rock fell from above.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332568,
+      "我头痛。",
+      "I have a headache.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332569,
+      "布什继里根之后当上了总统。",
+      "Bush followed Reagan as president.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332570,
+      "他的努力没有成果。",
+      "Nothing has resulted from his efforts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332571,
+      "今天刮冷风。",
+      "The wind is cold today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332572,
+      "你在撒谎。",
+      "You are lying.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332573,
+      "自助者天助。",
+      "God helps those who help themselves.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332575,
+      "和你的车比起来，我的车很小。",
+      "Compared with yours, my car is small.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332576,
+      "他很年轻，更重要的是，他很帅。",
+      "He is young and, what is more, handsome.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332577,
+      "和她争辩是没用的。",
+      "It is no use arguing with her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332578,
+      "太可惜了！",
+      "What a pity!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332579,
+      "听到她成功的消息，他很高兴。",
+      "He was happy at the news of her success.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332580,
+      "男孩们窃窃私语，我知道他们准备做些什么。",
+      "The boys were whispering; I knew they were up to something.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332581,
+      "我要预订一间6月3日的单人房。",
+      "I'd like to reserve a single room on June 3.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332582,
+      "请帮我找一下我的钱包。",
+      "Please find me my wallet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332583,
+      "她给我讲了一个有趣的故事。",
+      "She told me an interesting story.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332584,
+      "他登上了前往洛杉矶的飞机。",
+      "He boarded a plane bound for Los Angeles.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332585,
+      "什么时候开始？",
+      "What time does it start?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332586,
+      "他儿子小时候就死于癌症了。",
+      "His son died from cancer at a young age.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332587,
+      "这本书有精美的插图。",
+      "This book is beautifully illustrated.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332588,
+      "她和她妹妹一样亲切。",
+      "She is no less kind than her sister is.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332589,
+      "随着时间的推移，比赛增加了规则以使之更安全。",
+      "As time went on, rules were added to the game to make it safer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332590,
+      "他看上去是一个十足的绅士。",
+      "He looks every inch a gentleman.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332591,
+      "金子比水重得多。",
+      "Gold is far heavier than water.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332592,
+      "我们的任务到目前为止很轻松，但从现在开始将会变得很难。",
+      "Our task has been easy so far, but it will be difficult from now on.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332593,
+      "你自己拿蛋糕吃吧。",
+      "Please help yourself to the cake.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332594,
+      "他给我讲述了他的一生。",
+      "He told me the story of his life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332595,
+      "事故耽误了我们半小时。",
+      "An accident delayed us for half an hour.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332596,
+      "这种秘密总有一天会被揭露的。",
+      "Such secrets are always eventually revealed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332597,
+      "我没什么可依靠的了。",
+      "I have nothing to fall back on.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332598,
+      "我做完我的功课后，就读这本书。",
+      "I read the book after I had finished my homework.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332599,
+      "能不能麻烦你告诉我去邻村怎么走？",
+      "Sorry, but can you show me the way to the next village?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332600,
+      "她住在罗素广场56号。",
+      "She lived at 56 Russell Square.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332601,
+      "我们有很多听众。",
+      "We had a large audience.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332602,
+      "请写信告诉我你们学校的情况。",
+      "Please write to me about conditions at your school.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332603,
+      "看见新鲜龙虾，我有了食欲。",
+      "The sight of fresh lobster gave me an appetite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332604,
+      "最后三周，Jim一直试图带我出去吃饭。",
+      "Jim has been trying to take me out to dinner for the last three weeks.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332605,
+      "这狗跑得多快啊！",
+      "How fast that dog runs!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332606,
+      "你上班迟到了。",
+      "You were late for work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332607,
+      "护士会告诉你怎么做。",
+      "The nurse will tell you how to do it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332608,
+      "不要相信一个你一点都不了解他过去的人。",
+      "Don't trust a man whose past you know nothing about.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332609,
+      "下周我去温哥华看我妹妹。",
+      "I'm going off to Vancouver next week to see my sister.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332610,
+      "罗杰斯先生和史密斯小姐昨天宣布订婚。",
+      "The engagement of Mr Rogers and Miss Smith was announced yesterday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332611,
+      "你多久后需要它？",
+      "How soon do you need it?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332612,
+      "诚信是一种重要的美德。",
+      "Honesty is a capital virtue.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332613,
+      "鲍勃第一个到达终点线。",
+      "Bob reached the finish line first.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332614,
+      "这是我见过最美的景色了。",
+      "This is the most beautiful sight that I have ever seen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332615,
+      "科学和数学我都喜欢。",
+      "I like both science and math.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332616,
+      "我们的计划从一开始就出错了。",
+      "Our plan went wrong from the beginning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332617,
+      "她不喜欢我说话的方式。",
+      "She doesn't like the way I speak.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332618,
+      "他请求她给予优待。",
+      "He asked her to give him preferential treatment.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332619,
+      "能不能请你把盐递给我？",
+      "Could you pass me the salt, please?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332622,
+      "在这种天气下，我最好是待在家里而不要出去。",
+      "In this kind of weather it's best if I stay at home and don't go outside.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332629,
+      "你不这么认为吗？",
+      "Don't you think so?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332630,
+      "Tom否认偷了钱。",
+      "Tom denied having stolen the money.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332631,
+      "我想减肥。",
+      "I want to lose weight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332632,
+      "我听到这个消息很吃惊。",
+      "I was surprised at the news.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332633,
+      "她一直和她的兄弟争吵。",
+      "She was always quarreling with her brothers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332634,
+      "只有为数不多的几个电视节目值得关注。",
+      "Only a few TV programs are worth watching.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332635,
+      "我不明白为什么你这么批评他。",
+      "I can't understand why you are so critical of him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332636,
+      "你想再来杯酒吗？",
+      "Would you like another glass of wine?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332637,
+      "他努力工作。",
+      "He works hard.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332638,
+      "自由是有代价的。",
+      "Freedom is not free.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332639,
+      "几分钟后，电话响了。",
+      "A few minutes later the telephone rang.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332640,
+      "月球是地球唯一的卫星。",
+      "The moon is the earth's only satellite.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332641,
+      "他和他的姐妹们目前都住在东京。",
+      "His sisters as well as he are now living in Tokyo.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332642,
+      "孩子们洗了他们的脚。",
+      "The children washed their feet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332643,
+      "我的计划是参观苏格兰的古堡。",
+      "My plan is visiting old castles in Scotland.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332645,
+      "他是哈佛大学的生物学教授。",
+      "He's a professor of biology at Harvard.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332647,
+      "我期待听到你在这件事上的想法 。",
+      "I look forward to hearing your thoughts on this matter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332649,
+      "他长大了会成为一名医生。",
+      "He is going to be a doctor when he grows up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332651,
+      "银行对风险客户收取较高的贷款利息。",
+      "Banks charge higher interest on loans to risky customers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332652,
+      "你为什么说要去公园散步？",
+      "Why are you saying you want to walk in the park?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332653,
+      "观众人数庞大。",
+      "The audience was very large.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332654,
+      "写下你名字的大写字母。",
+      "Write your name in capitals.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332655,
+      "我不太明白他说什么。",
+      "I don't quite understand what he says.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332656,
+      "我对外籍员工没有偏见。",
+      "I don't have a prejudice against foreign workers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332657,
+      "我明早八点来接你。",
+      "I'll call for you at eight tomorrow morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332658,
+      "我相信他会信守诺言。",
+      "I believed that he would keep his promise.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332660,
+      "我们看见池里有很多活鱼。",
+      "We saw a lot of live fish in the pond.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332662,
+      "您学习吗？",
+      "Are you studying?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332663,
+      "他有很多历史书籍。",
+      "He has a lot of books on history.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332666,
+      "所有迹象表明她好起来了。",
+      "All the signs are that she is getting better.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332667,
+      "即使他们有很好的酒单，我也不想在这里用餐。",
+      "Even if they have a good wine menu, I will not want to dine here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332668,
+      "建筑物在地震中摇晃。",
+      "The buildings shook in the earthquake.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332670,
+      "由医生来决定某人何时该死是对的吗？",
+      "Is it right for a doctor to decide when someone should die?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332673,
+      "谁来为风险投资提供资金？",
+      "Who will provide capital for the venture?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332675,
+      "他很快便与小区里新来的男孩交上了朋友。",
+      "He quickly made friends with the new boy on the block.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332676,
+      "他的政权必定会崩溃。",
+      "His regime is bound to collapse.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332677,
+      "小偷迅速地窜入了人群。",
+      "The thief whipped out into the crowd.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332678,
+      "我上周不忙。",
+      "I wasn't busy last week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332679,
+      "游泳使腿部强健。",
+      "Swimming makes your legs strong.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332680,
+      "现在的人教育程度比以前高得多。",
+      "People are more educated now than they used to be.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332681,
+      "我不能让自己做这样的事。",
+      "I cannot bring myself to do such a thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332683,
+      "接受对方的准则就是给予他权力。",
+      "Accepting the other's norms is submitting to the other's power.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332684,
+      "我将确保你们在第一年后有一个增长。",
+      "I'll see to it that you have a raise after the first year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332685,
+      "他对日本的历史非常感兴趣。我们很惊讶他在这方面的丰富知识。",
+      "He is very much interested in Japanese history. We are surprised at his vast knowledge of the subject.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332686,
+      "把你的自行车放好。",
+      "Put away your bicycle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332687,
+      "昨天是Alice去了演唱会。",
+      "It was Alice who went to the concert yesterday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332688,
+      "我们去了林中散步。",
+      "We went for a walk in the forest.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332689,
+      "汽笛声响起，船开始慢慢地驶离港口。",
+      "A whistle blew, and the boat slowly began to pull out of port.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332690,
+      "孩子们应该每天喝牛奶。",
+      "Children should drink milk every day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332691,
+      "这张照片让我想起童年的快乐时光。",
+      "This photograph reminds me of enjoyable times when I was a child.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332692,
+      "简而言之，我不同意。",
+      "To put it briefly, I do not agree.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332693,
+      "但是他不常微笑。",
+      "But he did not often smile.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332694,
+      "要去博物馆，你就得乘那辆车。",
+      "You have to get on that bus to go to the museum.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332695,
+      "除非雨停了，我们才会出去。",
+      "We won't go out unless it stops raining.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332696,
+      "我爸爸对我的爱和照顾不比我妈妈少。",
+      "My father was no less affectionate and tender to me than my mother was.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332698,
+      "他试图游过河，但是失败了。",
+      "He failed in his attempt to swim across the river.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332699,
+      "告诉我你对湘南做了什么。",
+      "Tell me what you did to Shounan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332700,
+      "我已经受够了这个计划。",
+      "I've had enough of this program.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332701,
+      "他不再是以前那个他。",
+      "He isn't himself anymore.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332703,
+      "毕加索是个有名的艺术家。",
+      "Picasso is a famous artist.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332705,
+      "这是一个例外。",
+      "This is an exception to the rule.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332706,
+      "他说他饿了。",
+      "He said that he was hungry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332708,
+      "生活很困难，但我更坚强。",
+      "Life is hard, but I am harder.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332709,
+      "这个班有多少男生？",
+      "How many boys are there in this class?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332710,
+      "这一消息证实了我的怀疑。",
+      "The news confirmed my suspicions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332711,
+      "看那座被雪覆盖的山。",
+      "Look at that mountain which is covered with snow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332712,
+      "她没有任何亲戚朋友照顾她。",
+      "She doesn't have any friends or relatives to take care of her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332715,
+      "你的妈妈会开车吗？",
+      "Can your mother drive a car?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332716,
+      "现在的孩子认为解决任何生活问题都像重新开始一个电脑游戏那么简单。",
+      "Kids these days think that any issue in life can be resolved as easily as restarting a computer game.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332717,
+      "我们也去了庙里。",
+      "We also went to the temple.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332718,
+      "我想要去伦敦。",
+      "I'd like to go to London.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332719,
+      "你其实没必要带伞。",
+      "You needn't have taken an umbrella with you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332721,
+      "这箱子是空的，里面什么也没有。",
+      "This box is empty. It has nothing in it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332722,
+      "他大半生都住在国外。",
+      "He lived abroad for much of his life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332723,
+      "情况一天比一天差。",
+      "The situation is getting worse and worse day by day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332724,
+      "这架飞机一次可以携带40名乘客。",
+      "This airplane is capable of carrying 40 passengers at a time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332725,
+      "你们对外语感兴趣吗？",
+      "Are you interested in foreign languages?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332726,
+      "没有人跑在他前面。",
+      "No one ran ahead of him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332727,
+      "如果我现在有100万日元，我会买辆车。",
+      "If I had one million yen now, I would buy a car.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332728,
+      "你相信上帝吗？",
+      "Do you believe in God?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332729,
+      "在某种程度上你是对的，但我还是有疑问。",
+      "In a way you are right, but I still have doubts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332730,
+      "我们终于登上了富士山山顶。",
+      "We gained the top of Mt. Fuji at last.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332731,
+      "他们午饭吃了三明治。",
+      "They ate sandwiches for lunch.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332732,
+      "我也想要和你身上那件同样的外套。",
+      "I want the same jacket as you are wearing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332733,
+      "你觉得她最想要什么纪念品？",
+      "What souvenir do you think she would like most?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332734,
+      "做你想做的。",
+      "Do whatever you want.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332735,
+      "这些食物看起来很好吃。",
+      "The food looks very delicious.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332736,
+      "她的故事带我回到了童年。",
+      "Her story took me back to my childhood.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332737,
+      "我不知道他什么时候从法国回来。",
+      "I don't know when he returned from France.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332738,
+      "我有一个大家庭。",
+      "I have a large family.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332739,
+      "明早九点给我打电话。",
+      "Call me at nine tomorrow morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332741,
+      "这不是我的包。",
+      "This isn't my bag.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332742,
+      "我错拿了你的雨伞。",
+      "I took your umbrella by mistake.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332743,
+      "你怎么拼“pretty”？",
+      "How do you spell \"pretty\"?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332744,
+      "开车真的非常简单。",
+      "Driving a car is really very simple.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332745,
+      "如果你没有其它可说的，那对我说“嗨，你怎么样？”就毫无意义。",
+      "There's no point saying \"Hi, how are you?\" to me if you have nothing else to say.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332746,
+      "会议室正在使用中。",
+      "The meeting room is in use now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332747,
+      "检查一下！",
+      "Check that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332748,
+      "他尝了芝士蛋糕。",
+      "He tasted the cheesecake.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332749,
+      "她无法直视我的脸。",
+      "She couldn't look me straight in the face.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332750,
+      "睡眠是最大的小偷，它偷了我们一半的生命。",
+      "Sleep is the greatest thief, for it steals half one's life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332751,
+      "我对摄影感兴趣。",
+      "I have an interest in photography.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332752,
+      "我买了一盏古老的灯。",
+      "I bought an ancient lamp.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332753,
+      "你可以坐船去那。",
+      "You can go there in a boat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332754,
+      "说和做是两码事。",
+      "Saying is quite different from doing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332755,
+      "他说得好像知道这个秘密一样。",
+      "He talks as if he knew the secret.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332757,
+      "他不蠢。",
+      "He is not stupid.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332758,
+      "爱，就是一个人把另一个人的心揉碎的过程。",
+      "Love is the process of breaking and mending the heart of another.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332759,
+      "他们生活得很幸福。",
+      "They lived a happy life.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332760,
+      "她有很多事要做。",
+      "She has a lot of work to do.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332762,
+      "我直视他的眼睛。",
+      "I looked him in the eyes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332763,
+      "全体销售人员通宵达旦地工作了一周。",
+      "The entire sales staff has worked around the clock for a week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332764,
+      "这个诗人兼学者死了。",
+      "The poet and scholar is dead.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332765,
+      "他简单地阐述了他的理由。",
+      "He gave his reasons in brief.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332766,
+      "你还需要茶吗？",
+      "Do you still need tea?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332767,
+      "有效期到1997年3月31日为止。",
+      "It's valid until March thirty-first, nineteen-ninety-seven.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332768,
+      "我们去滑雪怎么样？",
+      "What do you say we go skiing?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332769,
+      "我们采取了强有力的预防措施。",
+      "We took strong measures to prevent it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332770,
+      "他在森林中迷了路。",
+      "He lost his way in the woods.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332771,
+      "不要把我们的计划告诉任何人。",
+      "Don't tell anyone our plan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332772,
+      "Tom躲在桌子底下。",
+      "Tom hid under the table.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332773,
+      "他告诉了我们许多经验教训。",
+      "He told us many lessons.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332774,
+      "这房子里似乎在办派对。",
+      "There appears to be a party in that house.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332775,
+      "我会教你怎么开车。",
+      "I'll teach you how to drive a car.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332776,
+      "威尼斯的圣马可广场在夏季总是挤满了游客。",
+      "St Mark's Square in Venice is always swarming with tourists in the summer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332777,
+      "我们必须保持家庭传统。",
+      "We must keep up the family traditions.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332778,
+      "他能游得很快。",
+      "He is able to swim very fast.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332779,
+      "一个神圣的仪式在庄严的庙宇中举行。",
+      "A sacred ritual took place in the magnificent temple.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332780,
+      "我厌倦了我的工作。",
+      "I am tired of my work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332781,
+      "你们周日送货吗？",
+      "Do you deliver on Sundays?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332782,
+      "我想再来一杯啤酒。",
+      "I feel like another beer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332783,
+      "他可能迷路了。",
+      "He may have lost his way.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332784,
+      "他出卖了我。",
+      "He sold me down the river.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332785,
+      "天冷得足以让湖结冰。",
+      "The weather was so cold that the lake froze over.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332786,
+      "我不知道，也不想知道。",
+      "I don't know, nor do I care.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332787,
+      "去年她离开了日本。",
+      "She was out of Japan last year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332788,
+      "这意味着其他人只能从听你说的话来了解你和喜欢你。",
+      "This means that others can only come to know you and like you by listening to what you say.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332789,
+      "今晚我将在朋友家过夜。",
+      "I will put up at my friend's tonight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332790,
+      "我需要购买新的镜架。",
+      "I need to buy new spectacle frames.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332791,
+      "我弟弟手里拿着一个摄像机。",
+      "My brother is holding a camera in his hand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332792,
+      "我们在这里下车吧。",
+      "Let's get off here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332793,
+      "Kate, 坐吧。",
+      "Sit down, Kate.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332794,
+      "我妹妹21岁，是个大学生。",
+      "My sister is twenty-one years old and a college student.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332795,
+      "你会发现难以满足她。",
+      "You'll find it difficult to meet her requirements.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332796,
+      "除非我死了！",
+      "Over my dead body.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332797,
+      "我尊敬长辈。",
+      "I respect elderly people.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332798,
+      "有什么比失明更不幸的呢？",
+      "What greater misfortune is there than to go blind?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332799,
+      "他们的合同在这个月底到期。",
+      "Their contract is to run out at the end of this month.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332800,
+      "帮我一下。",
+      "Help me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332801,
+      "爱都是嫉妒的。",
+      "There's no love without jealousy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332802,
+      "仅三分之一的成员出席了会议。",
+      "Only one third of the members turned up at the meeting.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332803,
+      "让我看看那些照片。",
+      "Let me have a look at those photos.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332804,
+      "厕所冲水不正常。",
+      "The toilet doesn't flush properly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332805,
+      "我们的孩子喜欢狗，但我更喜欢猫。",
+      "Our children like dogs, but I prefer cats.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332806,
+      "我欠她10美元。",
+      "I owe ten dollars to her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332807,
+      "我们必须考虑到他很年轻。",
+      "We must take into account the fact that he is young.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332808,
+      "她一到，我们就开始。",
+      "As soon as she comes, we will begin.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332809,
+      "我挑不出他的毛病。",
+      "I cannot find fault with him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332810,
+      "你能为我腾出几分钟时间吗?",
+      "Could you spare me a few minutes?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332811,
+      "2月我们有个短期休假。",
+      "We had a short vacation in February.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332812,
+      "你有义务还债。",
+      "You are liable for the debt.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332813,
+      "她没有辜负我们的期望。",
+      "She lived up to our expectations.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332814,
+      "停车场是免费的。",
+      "The parking lot is free of charge.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332815,
+      "他父母对他期望过高。",
+      "His parents expect too much of him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332816,
+      "问题是我们如何应付目前的困难。",
+      "The problem is how we cope with the present difficulties.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332817,
+      "她戴上了她的帽子。",
+      "She put on her hat.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332819,
+      "我想看看。",
+      "I want to have a little look.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332820,
+      "你在听我说吗？",
+      "Do you hear what I'm saying?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332821,
+      "孩子在这条河里游泳太危险了。",
+      "This river is dangerous for children to swim in.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332822,
+      "报纸、杂志和新闻广播讲述着世界上正在发生的事。",
+      "Newspapers, magazines, and newscasts tell what is going on in the world.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332823,
+      "每年有成千上万的外国人访问日本。",
+      "Thousands of foreigners visit Japan every year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332824,
+      "这被认为是一件大事。",
+      "This is considered to be a matter of great importance.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332825,
+      "如果你快一点，还能赶上他。",
+      "If you hurry, you will catch up with him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332826,
+      "老人试图游5公里。",
+      "The old man attempted to swim five kilometers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332827,
+      "除了雨天，我都是骑车去上班的。",
+      "I go to the office by bicycle except on rainy days.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332828,
+      "她原谅了男孩的粗鲁。",
+      "She forgave the boy for his rudeness.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332829,
+      "病人随时会死。",
+      "That patient may die at any time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332831,
+      "一个人要为他的行为负责。",
+      "A man is responsible for his deeds.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332832,
+      "你会代替我去派对吗？",
+      "Will you go to the party instead of me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332833,
+      "她放下手中的针线活，并站了起来。",
+      "She put aside the sewing and stood up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332834,
+      "这是找零。",
+      "Here's the change.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332835,
+      "他是日本最伟大的艺术家之一。",
+      "He is one of the greatest artists in Japan.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332836,
+      "父亲常常在空闲时间读侦探小说。",
+      "Father would often read detective stories in his spare time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332837,
+      "我通常在晚上洗澡。",
+      "I usually take a shower in the evening.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332838,
+      "这对他没有影响。",
+      "It has had no effect on him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332839,
+      "他每天去学校学习。",
+      "He goes to school to study every day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332840,
+      "妈妈为我准备了午饭。",
+      "Mother prepared lunch for me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332841,
+      "你能再给我点茶吗？",
+      "Would you please give me some more tea?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332842,
+      "一些人通过阅读来放松。",
+      "Some people relax by reading.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332843,
+      "整个夏天，我们在那里过得很愉快。",
+      "We spent happy days there all the summer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332844,
+      "有了坚定的目标，你会做得很好。",
+      "With a firm goal in mind, you will do well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332845,
+      "我厌倦了他的老笑话。",
+      "I was bored with his old jokes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332846,
+      "她的眼里涌出了泪水。",
+      "Her eyes gushed with tears.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332847,
+      "公园里有很多人。",
+      "There were a lot of people in the park.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332848,
+      "第一排的座位5美元。",
+      "The charge for a front row seat is 5 dollars.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332849,
+      "你更喜欢哪个，这个还是那个？",
+      "Which do you like better, this or that?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332850,
+      "我小时候常常独自玩耍。",
+      "I used to play alone when I was a child.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332851,
+      "这是去牛津大学的车吗？",
+      "Is this the bus to Oxford?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332852,
+      "我们将于下周日结婚。",
+      "We are to be married next Sunday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332853,
+      "你觉得这件毛衣怎么样？",
+      "What do you think of this sweater?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332854,
+      "小丑做了个鬼脸。",
+      "The clown made a funny face.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332855,
+      "她下周日回家，也就是10号。",
+      "She will return home next Sunday, that is, the tenth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332857,
+      "我们有你的尺寸，但是没有那个颜色。",
+      "We have your size, but not in that color.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332858,
+      "我赚钱养家。",
+      "I sustain my family.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332859,
+      "在这儿等到他回来为止。",
+      "Wait here till he comes back.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332860,
+      "你不应该在学校大楼里奔跑。",
+      "You must not run in the school buildings.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332861,
+      "我们国家不缺石油。",
+      "We are not short of oil in this country.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332862,
+      "他被选为市长。",
+      "He was elected mayor of the city.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332863,
+      "这男人和他妻子互相帮助。",
+      "The man and his wife helped each other.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332864,
+      "爸爸今天很不耐烦。",
+      "Dad's in an impatient mood today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332865,
+      "那个学生跑得很快，不是吗？",
+      "That student runs fast, doesn't he?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332866,
+      "你是我的阳光。",
+      "You are my sunshine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332867,
+      "这音乐值得听许多次。",
+      "That music is worth listening to many times.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332868,
+      "听到这个让我感觉热血沸腾。",
+      "It made my blood boil to hear that.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332869,
+      "许多人在工业城市工作。",
+      "Many people work in industrial towns.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332870,
+      "严重吗？",
+      "Is it serious?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332871,
+      "物价上涨了。",
+      "Prices are going up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332872,
+      "那栋灰色的大楼吗？",
+      "That gray building?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332873,
+      "这首歌让我想家了。",
+      "The song reminds me of my home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332874,
+      "你该戒烟戒酒了。",
+      "You should give up smoking and drinking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332875,
+      "爸爸乘早上7点的地铁去上班。",
+      "Father takes the 7:00 subway to work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332876,
+      "我认识史密斯先生有好多年了。",
+      "I've known Mr Smith for many years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332877,
+      "我不会说法语，也不会说德语。",
+      "I can't speak French or German.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332878,
+      "我们按例处罚了他。",
+      "We punished him according to the rules.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332879,
+      "老实说，我不喜欢他。",
+      "To tell the truth, I don't like him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332880,
+      "要掌握法语一点都不容易。",
+      "It's not easy to master French at all.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332881,
+      "我的房间号是多少？",
+      "What is my room number?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332884,
+      "过河拆桥。",
+      "Danger past, God forgotten.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332885,
+      "油墨快没了。",
+      "Printing ink is in short supply.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332886,
+      "老人坐了下来。",
+      "The old man sat down.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332887,
+      "他出国留学了。",
+      "He studied abroad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332889,
+      "我用两千日元买了这本书。",
+      "I paid two thousand yen for the book.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332890,
+      "这部电影为她赢得了人气。",
+      "The movie gained her great popularity.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332891,
+      "她给客人看了她的宝宝。",
+      "She showed the visitor her baby.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332892,
+      "他很快就会回来的。",
+      "He will be back soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332893,
+      "这只是偶发事件。",
+      "That only happens occasionally.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332894,
+      "他进来的同时，铃响了。",
+      "He came in, and at the same time the bell rang.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332895,
+      "据说他爸爸在外国去世了。",
+      "It is said that his father died in a foreign country.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332896,
+      "消防车到达之前，房子就全烧了。",
+      "Before the fire engine arrived, the whole house had burnt down.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332897,
+      "我没见过也没听过这样的事。",
+      "I have neither seen nor heard of such a thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332898,
+      "你支持还是反对堕胎？",
+      "Are you for or against abortions?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332899,
+      "Ken七月底要去美国了。",
+      "Ken is going to the United States at the end of July.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332900,
+      "你的学校在这个城市吗？",
+      "Is your school in this town?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332901,
+      "最后她没有来。",
+      "After all she did not come.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332902,
+      "你叔叔让你开他的车了吗？",
+      "Did your uncle let you drive his car?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332903,
+      "昨晚我邻居家着火了。",
+      "A fire broke out in my neighborhood last night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332904,
+      "你的提议值得考虑。",
+      "Your proposal is worthy of being considered.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332905,
+      "她现在正待在她叔叔家。",
+      "She is now staying at her uncle's house.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332906,
+      "你对女人有一套。",
+      "You have a way with women.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332907,
+      "我身负一个重要的任务。",
+      "I am charged with an important mission.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332908,
+      "着火了！快跑啊！",
+      "Fire! Run!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332909,
+      "好习惯是从小养成的。",
+      "Good habits should be cultivated in childhood.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332910,
+      "我们偶然碰到了她。",
+      "We met her by accident.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332911,
+      "祝你旅途愉快。",
+      "I wish you a pleasant voyage.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332912,
+      "我开门的时候弄坏了锁。",
+      "In opening the door, I broke the lock.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332913,
+      "我有两个儿子，一个在东京，另一个在名古屋。",
+      "I have two sons; one is in Tokyo, and the other in Nagoya.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332914,
+      "她是什么时候出生的？",
+      "When was she born?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332916,
+      "我胃痛。",
+      "My stomach hurts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332917,
+      "一些同学看见我给了他巧克力。",
+      "Some classmates saw me give him chocolate.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332918,
+      "许多词是根据拼写来发音的，不过有些不是。",
+      "Many words are pronounced according to the spelling, but some are not.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332919,
+      "国际货币基金组织不考虑再借款给该国。",
+      "The IMF ruled out any new loans to that country.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332920,
+      "因为我想成为翻译。",
+      "Because I want to be a translator.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332921,
+      "乡间有很多树。",
+      "The countryside has many trees.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332922,
+      "道路结冰导致了很多起事故。",
+      "Many accidents resulted from the icy conditions of the road.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332923,
+      "迟做总比不做好。",
+      "Better late than never.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332924,
+      "你乘飞机还是乘火车去？",
+      "Are you going by air or by train?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332926,
+      "这里允许拍照吗？",
+      "Are we allowed to take pictures here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332927,
+      "他是非不分。",
+      "He has no sense of right and wrong.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332928,
+      "数据表明年轻人抽烟的现象没有减少。",
+      "As is evident from the data, smoking is not decreasing among the young.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332929,
+      "奈良是个非常古老的城市。",
+      "Nara is a very old city.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332930,
+      "她迷路了，紧接着天开始下雨了。",
+      "She lost her way and on top of that it began to rain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332931,
+      "她认为计划很好，但不可行。",
+      "She thought the plan was fine but impractical.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332932,
+      "我们为表演者鼓掌。",
+      "We gave the performer a round of applause.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332933,
+      "我在找关于古罗马历史的书。",
+      "I'm looking for books on Roman history.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332934,
+      "我没朋友帮我。",
+      "I have no friends to help me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332935,
+      "我不想等那么久。",
+      "I don't want to wait that long.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332936,
+      "他的忠告总是很明智。",
+      "His advice is always very sensible.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332937,
+      "我们都期待看到你和你的家人。",
+      "We are all looking forward to seeing you and your family.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332938,
+      "这是这个诗人出生的村子。",
+      "This is the village where the poet was born.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332939,
+      "让窗子关着。",
+      "Keep the window closed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332940,
+      "他的故事一部分是真的。",
+      "Part of his story is true.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332941,
+      "他是美国人。",
+      "He is an American.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332942,
+      "史密斯夫妇现在分居了。",
+      "Mr. and Mrs. Smith live apart from each other now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332943,
+      "我们吃面包夹黄油。",
+      "We eat butter on bread.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332944,
+      "她不会乘飞机因为害怕坠机。",
+      "She won't take an airplane for fear of a crash.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332945,
+      "你成功与否取决于你自身的努力。",
+      "Whether you succeed or not depends on your own efforts.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332946,
+      "他受邀做俱乐部的主席。",
+      "He was invited to be the chairman of the club.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332947,
+      "知足常乐。",
+      "Happy is the man who is contented.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332948,
+      "今晚你可以在他家联络到他。",
+      "You can get in touch with him at his home tonight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332949,
+      "你工作太努力了。",
+      "You work too hard.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332950,
+      "得不到的东西就最想得到。",
+      "It is the things that we do not possess which seem to us most desirable.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332951,
+      "学校8点半开始上课。",
+      "School begins at eight-thirty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332952,
+      "这个月底前，我们必须交报告。",
+      "We have to turn in our reports by the end of this month.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332953,
+      "他这个时候该到了。",
+      "This is the time he normally arrives.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332955,
+      "很难说明天的天气将会怎样。",
+      "It's hard to predict what the weather will be like tomorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332957,
+      "他丢了块肉给一条狗。",
+      "He threw a piece of meat to a dog.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332958,
+      "我会给你开个药方。",
+      "I'll give you a prescription.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332959,
+      "不要探听别人的事。",
+      "Don't pry into the affairs of others.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332960,
+      "纽约市的人口有多少？",
+      "How large is the population of New York City?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332961,
+      "天知道他去哪儿了。",
+      "Who knows where he has gone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332962,
+      "她在一棵树下坐着。",
+      "She was sitting under a tree.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332963,
+      "我的一个叔叔给我了一些有用的建议。",
+      "An uncle of mine gave me some useful advice.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332966,
+      "她很想要一条新的连衣裙。",
+      "She wants a new dress badly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332967,
+      "日本人放弃了战争。",
+      "The Japanese people have renounced war.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332968,
+      "控制一个班级需要你做老师的所有技能。",
+      "To control a class calls for all your skills as a teacher.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332969,
+      "我想知道这个冬天在我们的城市会不会下雪。",
+      "I wonder if it will snow in our town this winter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332970,
+      "他弟弟是个有名的足球选手。",
+      "His brother is a famous soccer player.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332971,
+      "铃响了。",
+      "The bell rang.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332972,
+      "响了。",
+      "It rang.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332973,
+      "她的悲伤无法言喻。",
+      "No words can express her deep sorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332978,
+      "我肯定你会喜欢我们今晚的菜肴。",
+      "I'm sure you'll love what we have on the menu tonight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332979,
+      "我能问一些问题吗？",
+      "May I ask a few questions?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332980,
+      "我期待很快就能收到你的信。",
+      "I am looking forward to hearing from you soon.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332981,
+      "他在澳大利亚长大。",
+      "He was brought up in Australia.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332982,
+      "我弟弟没我两年前高。",
+      "My brother is not as tall as I was two years ago.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332983,
+      "他一直很担心他的女儿。",
+      "He's always worrying about his daughter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332984,
+      "难怪她表示不想再见到他了。因为他们分手了。",
+      "No wonder she doesn't want to see him again. Because they broke up.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332985,
+      "他的化学很差。",
+      "He is poor at chemistry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332986,
+      "教堂位于山脚。",
+      "The church is at the foot of a mountain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332987,
+      "在公车上，一个陌生人和我说了话。",
+      "A stranger spoke to me on the bus.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332988,
+      "我很钦佩他的才干。",
+      "I feel admiration for his talent.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332989,
+      "我猜想你可能是对的。",
+      "You could be right, I suppose.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332990,
+      "老师不可能说过这样的事。",
+      "The teacher cannot have said such a thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332991,
+      "失之毫厘，谬之千里。",
+      "Slight inattention can cause a great disaster.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332993,
+      "今天我头痛欲裂。",
+      "I have a bad headache today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332994,
+      "退休后他的收入少了一半。",
+      "His income was diminished by half after retirement.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332995,
+      "她答应几时见他？",
+      "When did she promise to meet him?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332996,
+      "我对你的厚颜无耻感到惊讶。",
+      "I am amazed at your audacity.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332997,
+      "她太放任她的孩子们了。",
+      "She lets her children have their own way too much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      332999,
+      "年轻人应该尊敬老人。",
+      "The young should respect the old.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333000,
+      "他不打算买一个摄像机。",
+      "He isn't going to buy a camera.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333001,
+      "他在城市里一直受到噪音或者其他的干扰。",
+      "He was always annoyed in the city by noises of one sort or another.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333002,
+      "他们的旅行因为火车延期了。",
+      "Their journey was delayed because of the train.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333003,
+      "Steve看上去很高兴。",
+      "Steve looks quite happy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333004,
+      "她去过巴黎。",
+      "She has been to Paris.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333005,
+      "我看见书桌上有朵花。",
+      "I see a flower on the desk.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333007,
+      "我头撞到了门，肿了一块。",
+      "I bumped my head against the door and got a lump.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333008,
+      "你必须马上开始。",
+      "You must start at once.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333010,
+      "我们在下个加油站停一下。",
+      "Let's stop at the next gas station.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333012,
+      "你做了什么？",
+      "What did you make?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333013,
+      "舞台上有著名音乐家吗？",
+      "Are there any famous musicians on the stage?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333014,
+      "请你把冷气调高点。",
+      "Please turn up the AC a little bit.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333015,
+      "这不是我喜欢的类型。",
+      "This is not my type.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333016,
+      "我觉得你的工作可以。",
+      "I think your work is all right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333028,
+      "这孩子能数到20。",
+      "That child can count to twenty.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333029,
+      "这场秀棒极了，但是门票太贵了。",
+      "The show was wonderful, but the tickets were too expensive.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333030,
+      "火车因大雪被耽搁了。",
+      "The train was delayed because of heavy snowfall.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333031,
+      "这只梨闻上去很香。",
+      "This pear smells nice.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333033,
+      "“你想再来点咖啡吗？”“不，谢谢。我够了。”",
+      "\"Will you have some more coffee?\" \"No, thanks. I've had enough.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333036,
+      "上个月，我们20岁的女儿生了个女孩。",
+      "Last month our twenty-year-old daughter gave birth to a baby girl.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333037,
+      "他们坚持让他走。",
+      "They insist that he should go.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333038,
+      "我一直忙于写一部短篇小说。",
+      "I have been busy writing a short story.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333039,
+      "我的工作是洗碗。",
+      "My job is to wash dishes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333040,
+      "我想坐在无烟区。",
+      "I would like to sit in the non-smoking section.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333042,
+      "这辆车保养起来很贵。",
+      "It is expensive running this car.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333049,
+      "如果我是你，我会在这种困难的情况下做同样的事。",
+      "If I were you, I would have done the same thing in such a difficult situation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333051,
+      "让我试试。",
+      "Let me try it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333067,
+      "巨大的柱子遮住了视线，让人看不到湖。",
+      "A large pillar obstructs the view of the lake.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333068,
+      "欢迎回家。",
+      "Welcome home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333070,
+      "你只要在这里写下你的姓名和地址就行了。",
+      "All you have to do is to write your name and address here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333071,
+      "这是湖的最深处。",
+      "The lake is deepest at this point.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333073,
+      "我们整个夏天都和他们待在一起。",
+      "We stayed with them all through the summer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333076,
+      "我们给Robert取了个绰号叫“Bob”。",
+      "We gave Robert the nickname 'Bob'.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333078,
+      "那个穿棕色大衣的女人是谁？",
+      "Who is the woman in the brown coat?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333083,
+      "你可能是对的，但我和你意见相反。",
+      "You may be right, but I am against your opinion.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333084,
+      "我们同意了第二天一早开始。",
+      "We agreed to start early the next morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333088,
+      "这家店从9点开到18点。",
+      "This shop is open from 9am to 6pm.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333091,
+      "你知道从火车站到市政府有多远？",
+      "Do you know how far it is from the station to city hall?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333093,
+      "你知道音乐家什么时候来这儿吗？",
+      "Do you know when the musician will come here?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333095,
+      "他在气头上，说了所有他想说的话就回家了。",
+      "In a fit of anger he said everything he wanted to say and went home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333096,
+      "我总是在离手不远的地方放一本字典。",
+      "I always keep a dictionary close at hand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333097,
+      "树上有些苹果，不是吗？",
+      "There are a few apples on the tree, aren't there?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333098,
+      "你想要什么？",
+      "What do you want?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333099,
+      "Ann在黑板上写了些什么。",
+      "Ann wrote something on the blackboard.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333100,
+      "Jane正要离开家。",
+      "Jane was about to leave the house.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333101,
+      "他是营销部的负责人。",
+      "He is the manager of the marketing department.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333102,
+      "没有水，我们无法生存。",
+      "Without water, we cannot exist.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333103,
+      "我希望如此。",
+      "I hope so.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333104,
+      "我还了从图书馆借的书，又借了些新的。",
+      "I returned the books I borrowed from the library, and I borrowed some new ones.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333105,
+      "我每天早上6点叫醒他。",
+      "I wake him at six every morning.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333106,
+      "天日渐回暖。",
+      "It is getting warmer day by day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333107,
+      "现在他应该已经到了。",
+      "He should have arrived by now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333108,
+      "我们很高兴今晚能见到大家。",
+      "We take great pleasure in meeting all of you this evening.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333110,
+      "这是我们的荣幸。",
+      "It's our pleasure.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333111,
+      "我登上去伦敦的火车。",
+      "I got on the train for London.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333112,
+      "请不要做任何有损松野家族名声的事！",
+      "Please don't do anything that would besmirch the Matsuno family name!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333113,
+      "我妹妹每周上两次钢琴课。",
+      "My sister takes piano lessons twice a week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333114,
+      "所有苹果树都被砍倒了。",
+      "All the apple trees were cut down.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333115,
+      "他把头发剪短了。",
+      "He had his hair cut short.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333116,
+      "面对巨大的困难，他成功了。",
+      "He succeeded in the face of great difficulties.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333117,
+      "你已经见过史密斯先生了吗？",
+      "Have you already met Mr Smith?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333118,
+      "Ann是啦啦队队长。",
+      "Ann is the cheerleading captain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333119,
+      "他和班上其他男生一样聪明。",
+      "He is as smart as any other boy in the class.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333120,
+      "你读给我听的时候，我就可以做缝纫了。",
+      "While you are reading to me, I can do my sewing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333121,
+      "我们尽情在湖里游泳。",
+      "We enjoyed swimming in the lake.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333122,
+      "我不同意你的看法。",
+      "I don't agree with you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333123,
+      "种瓜得瓜，种豆得豆。",
+      "As a man sows, so he shall reap.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333124,
+      "自行车从右侧超过汽车是不合法的。",
+      "It is illegal for bicycles to pass on the right of cars.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333125,
+      "大好的前途摆在他面前。",
+      "A brilliant future lay before him.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333126,
+      "这个房间里有个电视机。",
+      "There is a television in this room.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333127,
+      "今天天气很好。",
+      "It's fine today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333128,
+      "有些人喜欢运动，有些人不喜欢。",
+      "Some people like sports, and others don't.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333140,
+      "没人知道那机器长什么样子。",
+      "Nobody knew what the machine was like.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333141,
+      "8月份没课。",
+      "There is no school during August.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333142,
+      "你能猜到我有什么吗？",
+      "Can you guess what I have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333143,
+      "你的笔比我的好。",
+      "Your pen is better than mine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333146,
+      "花园被木栅栏围了起来。",
+      "The garden was surrounded by a wooden fence.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333147,
+      "这将是你最后一次被欺骗了。",
+      "This will be the last time you're deceived.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333148,
+      "我们觉得他的威胁只是一个玩笑。",
+      "We thought his threat was only a joke.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333149,
+      "过去我们每个周末都去溜冰。",
+      "We used to go skating every weekend.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333150,
+      "我家附近有个漂亮的公园。",
+      "There is a beautiful park near my home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333151,
+      "如果不是因为有你的帮助，我不可能完成了这个工作。",
+      "If it had not been for your help, I couldn't have completed the work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333152,
+      "字典上写的不总是对的。",
+      "What a dictionary says is not always right.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333153,
+      "Donna是含着金钥匙出生的。",
+      "Donna was born with a silver spoon in her mouth.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333154,
+      "我以前从没见过她。",
+      "Never have I seen her before.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333155,
+      "澳洲比南美洲小。",
+      "Australia is smaller than South America.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333157,
+      "如果我是你，我也会这么做。",
+      "Were I in your place I would do the same thing.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333158,
+      "晚上好。",
+      "Good evening.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333160,
+      "这条连衣裙很便宜。",
+      "This dress is a good bargain.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333161,
+      "她教我如何游泳。",
+      "She taught me how to swim.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333168,
+      "为什么你昨晚睡不着？",
+      "Why couldn't you sleep last night?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333169,
+      "他善用他的天赋。",
+      "He makes good use of his talents.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333171,
+      "许多工人死于饥饿。",
+      "Many of the workers died of hunger.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333172,
+      "她非常周到和耐心。",
+      "She is very thoughtful and patient.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333179,
+      "你是我的一切。",
+      "You are everything to me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333180,
+      "目前，我妹妹在一家超市当收银员。",
+      "Currently, my sister works as a cashier at a supermarket.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333181,
+      "她邀请我们去她的生日派对。",
+      "She invited us to her birthday party.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333182,
+      "她忙着编织。",
+      "She was busy with her knitting.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333184,
+      "他很难写他的名字。",
+      "He can scarcely write his name.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333185,
+      "我会在5点左右打电话给你。",
+      "I'll call you around five o'clock.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333186,
+      "我妹妹嫁给了一个医生。",
+      "My sister married a doctor.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333189,
+      "不要往我房间里看。",
+      "Don't look into my room.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333190,
+      "他们说她是在德国出生的。",
+      "They say that she was born in Germany.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333191,
+      "你累了，不是吗？",
+      "You are tired, aren't you?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333192,
+      "我爸爸坚持要我去那地方看看。",
+      "My father insisted that I should go to see the place.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333193,
+      "她一整晚都在哭。",
+      "She cried throughout the night.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333194,
+      "他半夜打了个电话给我。",
+      "He gave me a ring at midnight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333195,
+      "他的性情古怪。",
+      "He's a strange character.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333197,
+      "飞行愉快！",
+      "Have a nice flight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333198,
+      "学校因大雪停课一天。",
+      "School was closed for the day due to the snow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333199,
+      "他们有他们自己的文化。",
+      "They had a culture of their own.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333200,
+      "凡人皆有得意时。",
+      "Every dog has his day.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333201,
+      "我每时每刻都在为你而活。",
+      "I live every moment for you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333202,
+      "他各科全优。",
+      "He won the prize for excellence in all subjects.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333203,
+      "风刮得太猛，他们没法在公园里玩了。",
+      "The wind blew too hard for them to play in the park.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333204,
+      "不要插手我的事。",
+      "Don't interfere in my affairs.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333205,
+      "我怕你没法跟她结婚。",
+      "I'm afraid you can't marry her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333206,
+      "大学在20年前由他的父亲建立。",
+      "The university was founded by his father twenty years ago.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333207,
+      "“等他回来，我要让他给你打电话吗？”“是的，谢谢。”",
+      "\"Shall I have him call you when he gets back?\" \"Yes, please.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333208,
+      "他的兴趣爱好是收集旧邮票。",
+      "His hobby is collecting old stamps.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333209,
+      "他刚离开家。",
+      "He has just left home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333210,
+      "再试也无济于事了。",
+      "There's no point in trying again.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333211,
+      "派对延期了一周。",
+      "The party was put off for a week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333212,
+      "水沸腾后变为蒸汽。",
+      "Water turns into steam when it is boiled.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333213,
+      "他说他没有进房间，那是骗人的。",
+      "He said he did not enter the room, which was a lie.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333214,
+      "我听到这个消息很惊讶。",
+      "I was very surprised to hear the news.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333215,
+      "这位是安田先生。",
+      "This is Mr Yasuda.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333216,
+      "我五点到你家来接你。",
+      "I'll pick you up at your home at five.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333217,
+      "这些天我的视力正在变差。",
+      "My vision is getting worse these days.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333218,
+      "我对他的态度变了。",
+      "My attitude towards him changed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333219,
+      "我去公园散了步。",
+      "I went for a walk in the park.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333220,
+      "他这么说很奇怪。",
+      "It is strange that he should say so.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333221,
+      "这周放什么电影？",
+      "What movies are playing this week?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333222,
+      "健康与运动及节制密不可分。",
+      "Good health is inseparable from exercise and moderation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333223,
+      "我现在在上班，所以晚点打给你。",
+      "I'm at work now, so I'll call you later.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333224,
+      "我同意。",
+      "I agree.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333225,
+      "他迟早会回来的。",
+      "He will come back sooner or later.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333226,
+      "想吃多少饼干就吃多少。",
+      "Take as many cookies as you want.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333227,
+      "狗的嗅觉灵敏。",
+      "Dogs have a keen sense of smell.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333228,
+      "似乎很便宜。",
+      "It seemed to be cheap.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333229,
+      "死刑在美国的很多州都被废除了。",
+      "The death penalty had been done away with in many states in the USA.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333230,
+      "我学英语学了4年了。",
+      "I have been studying English for four years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333232,
+      "这封信寄错地方了。",
+      "This letter is wrongly addressed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333233,
+      "你必须在天黑前回来。",
+      "You must come back before it gets dark.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333234,
+      "一个丑男人敲了我的门。",
+      "An ugly man knocked on my door.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333235,
+      "清心的人有福了。",
+      "Blessed are the pure in heart.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333236,
+      "日本的首都是东京。",
+      "The capital of Japan is Tokyo.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333237,
+      "服务生，我要点菜。",
+      "Waiter, I'd like to order.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333238,
+      "我们正要进房间。",
+      "We were just about to enter the room.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333239,
+      "万一你生病了，吃这个药。",
+      "Take this medicine in case you get sick.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333240,
+      "现在是行动的时候了。",
+      "Now is the time for action.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333241,
+      "没有空气，人无法存在。",
+      "Men can not exist without air.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333242,
+      "昨天是我17岁生日。",
+      "Yesterday was my seventeenth birthday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333243,
+      "世界末日是什么时候？",
+      "When will the world come to an end?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333257,
+      "我肯定他会成功的。",
+      "I'm sure of his success.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333258,
+      "我想去西雅图。",
+      "I want to go to Seattle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333261,
+      "遭受心脏病困扰的人数增加了。",
+      "The number of people suffering from heart disease has increased.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333266,
+      "这个消息预示着什么？",
+      "What does this news augur?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333268,
+      "你能用这台相机帮我们拍张照吗？",
+      "Would you take a picture of us with this camera?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333270,
+      "一个从俄勒冈州来的朋友，布朗先生明天会来拜访我们。",
+      "Mr. Brown, a friend from Oregon, will visit us tomorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333273,
+      "成千上万的人对这个广告很失望。",
+      "Thousands of people were very disappointed with this advertisement.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333275,
+      "酸会和金属物质起化学反应。",
+      "Acids react chemically with metals.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333278,
+      "他们一直爬到悬崖顶上。",
+      "They climbed to the top of a cliff.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333279,
+      "我的电视机出故障了，所以我不得不拿去修。",
+      "My television was broken down, so I had to get it repaired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333281,
+      "他从英国来。",
+      "He comes from England.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333282,
+      "大家都知道她的英语说得很好。",
+      "Everybody knew she could speak English well.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333284,
+      "他们都是好老师。",
+      "All of them are good teachers.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333285,
+      "我该取消通话吗?",
+      "Should I cancel the call?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333287,
+      "我爸爸去世有10年了。",
+      "My father has been dead for ten years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333292,
+      "援救人员为了找到孩子，仔细搜索了那个区域。",
+      "The rescue worker searched the area, looking for the child.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333295,
+      "做运动有利于健康。",
+      "Exercise is good for your health.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333296,
+      "我能用一下你的字典吗？",
+      "Can I use your dictionary for a minute?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333299,
+      "他无法辨别真伪。",
+      "He can't tell the true from the false.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333301,
+      "他们在加利福尼亚种橙子。",
+      "They grow oranges in California.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333303,
+      "我尽量留着胃吃甜点。",
+      "I'm trying to save room for dessert.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333304,
+      "我们估计能在两周内到那个地方。",
+      "We calculated that we could reach the place within two weeks.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333306,
+      "由于产量过剩，卷心菜的价格下降了。",
+      "The price of cabbage fell because of overproduction.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333307,
+      "他总喝他的黑咖啡。",
+      "He always drinks black coffee.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333308,
+      "Davis先生看上去很累。",
+      "Mr Davis looks very tired.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333309,
+      "这张书桌是木制的。",
+      "This desk is made of wood.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333310,
+      "我今天有空。",
+      "I'm free today.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333311,
+      "我们走开的时候，房子被盗窃了。",
+      "Our house was robbed while we were away.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333312,
+      "音乐是人类共通的语言。",
+      "Music is a common speech for humanity.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333313,
+      "他们就快从香港抵达了。",
+      "They are arriving here soon from Hong Kong.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333331,
+      "他怎么敢拆我的信！",
+      "How dare he open my letters!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333332,
+      "他向那位女士问好。",
+      "He saluted the lady.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333334,
+      "如果他当时再努力一点，他就成功了。",
+      "With a little more effort, he would have succeeded.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333335,
+      "尽量试着用好你的时间。",
+      "Try to make the most of your time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333336,
+      "比起歌舞伎，我更喜欢能乐表演，因为我觉得后者比前者优雅。",
+      "I prefer Noh to Kabuki because I find the former to be more elegant than the latter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333337,
+      "我看不出有其他方法能让他接受我们的提议。",
+      "I can't think of any other way of getting him to accept our proposal.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333341,
+      "他去美国学医了。",
+      "He went to America to study medicine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333342,
+      "这显然是今年出版的最好的小说。",
+      "This is by far the best novel that has been published this year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333343,
+      "人们相信鲸有他们自己的语言。",
+      "It is believed that whales have their own language.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333344,
+      "她班上大约有40个学生。",
+      "There are about forty students in her class.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333345,
+      "请别在这里拍照。",
+      "Please do not take photos here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333346,
+      "每月发工资的那天，我给我妈5000日元。",
+      "Every month when I receive my salary, I give 5000 Japanese Yen to my mother.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333347,
+      "我们应该告诉孩子怎么保护自己。",
+      "We should tell children how to protect themselves.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333348,
+      "我认识她两年了。",
+      "I have known her for two years.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333349,
+      "你得在涉谷换乘火车。",
+      "You have to change trains at Shibuya.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333350,
+      "让我进去。",
+      "Let me in.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333351,
+      "你很快就会习惯吃日本料理了。",
+      "You will soon get used to eating Japanese food.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333352,
+      "我有很多朋友帮我。",
+      "I have a lot of friends to help me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333354,
+      "我们班有四十个学生。",
+      "There are forty students in our class.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333362,
+      "东京是一个很大的城市。",
+      "Tokyo is a big city.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333363,
+      "旅行最快的方式是乘飞机。",
+      "The quickest means of travel is by plane.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333367,
+      "在城市里行驶的车辆数量增加了。",
+      "The number of cars driven in the city has increased.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333369,
+      "她老是吹嘘自己是个游泳健将。",
+      "She always boasts of being a good swimmer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333370,
+      "你准备待多久？",
+      "How long are you going to stay?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333374,
+      "番茄容易遭受很多病害。",
+      "The tomato is subject to a number of diseases.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333378,
+      "我在想哪个跑步运动员会跑第一。",
+      "I wonder which of the runners will come first.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333380,
+      "我爸爸不喜欢足球。",
+      "My dad doesn't like soccer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333382,
+      "你昨天早上在打网球吗？",
+      "Were you playing tennis yesterday morning?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333383,
+      "我能用一下你的铅笔吗？",
+      "Can I borrow your pencil for a bit?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333384,
+      "你明早7点来接我吗？",
+      "Will you pick me up at seven tomorrow morning?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333388,
+      "秋天树叶会掉落。",
+      "The leaves fall off the trees in the fall.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333390,
+      "我听了，但什么也没听到。",
+      "I listened, but I didn't hear anything.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333392,
+      "警察大概从一个月前就开始找被偷物品了。",
+      "The police have been searching for the stolen goods for almost a month.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333394,
+      "他睡着的时候，打呼声很响。",
+      "He was snoring loudly while he slept.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333396,
+      "去那个村庄的唯一途径是过河。",
+      "The only access to the village is from the river.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333397,
+      "书桌上有几本书。",
+      "There are some books on the desk.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333400,
+      "他以牺牲自己的健康为代价完成了这项工作。",
+      "He did it at the expense of his health.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333402,
+      "这本书我能借多久？",
+      "How long can I borrow this book?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333403,
+      "我爸爸是哈佛大学毕业的。",
+      "My father graduated from Harvard University.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333406,
+      "她拿了其中一个玻璃花瓶。",
+      "She picked up one of the glass vases.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333411,
+      "我起来的时候天还是黑的呢。",
+      "I got up while it was still dark.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333415,
+      "你听得见吗？",
+      "Can you hear me?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333418,
+      "3的三次方等于27。",
+      "3 cubed is 27.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333419,
+      "我认识那个坐得最靠近门的男孩。",
+      "I know the boy who is sitting closest to the door.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333421,
+      "她酷爱打网球。",
+      "She is fond of playing tennis.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333425,
+      "如果明天下雨，我就待在家。",
+      "If it rains tomorrow, I'll just stay at home.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333427,
+      "她上飞机前，给我招了招手。",
+      "She waved at me before she got on board the plane.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333429,
+      "我尽快需要。",
+      "I need it ASAP.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333431,
+      "天气又冷又湿。",
+      "The weather was not only cold, but also wet.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333432,
+      "学生不该忽略自己的身份。",
+      "A student should not lose sight of his own identity.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333433,
+      "要做蛋糕，你要用到鸡蛋，黄油和糖。",
+      "To make a cake, you need egg, butter and sugar.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333434,
+      "我们过去常在公园玩。",
+      "We used to play in the park.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333435,
+      "比起出门，我更喜欢待在家。",
+      "I would rather stay at home than go out.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333436,
+      "这本书谁想要就给谁吧。",
+      "Give the book to whomever wants it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333437,
+      "我对纽约了如指掌。",
+      "I know every inch of New York.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333438,
+      "许多年轻女孩喜欢这个歌手。",
+      "Many a young girl likes the singer.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333456,
+      "你昨天看到的那个男人是我叔叔。",
+      "The man you saw yesterday is my uncle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333457,
+      "我们需要的是帮助。",
+      "What we need is help.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333458,
+      "那个男人，就是他的孩子很友好的那个.",
+      "That's the man whose kids are so nice.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333459,
+      "记者租了间很贵的房。",
+      "The reporter rented an expensive room.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333460,
+      "那就是那台他用来写文章的电脑。",
+      "That's the computer he used to write the article.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333461,
+      "他有个很有意思但很费功夫的工作。",
+      "He has an interesting job, for which he has to work a lot.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333462,
+      "他为一份印刷量很大的报纸工作。",
+      "He works for a newspaper with a large circulation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333464,
+      "我怀孕了。",
+      "I'm pregnant.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333465,
+      "不管我跟她说了多少次，她还是继续犯同样的错误。",
+      "No matter how often I tell her, she keeps making the same mistake.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333466,
+      "他们过着和平的生活。",
+      "They live in peace.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333467,
+      "他希望已经成功了。",
+      "He hopes he has already succeeded.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333468,
+      "他英勇的行为带给了他光荣。",
+      "His acts of courage brought him glory.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333469,
+      "她不但漂亮，而且聪明。",
+      "She is as clever as she is beautiful.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333470,
+      "我有两本英语书。",
+      "I have two English books.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333472,
+      "你有几本书?",
+      "How many books do you have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333474,
+      "一年有十二个月。",
+      "A year has twelve months.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333477,
+      "现在我爸爸不在家。",
+      "My dad is not at home for the moment.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333480,
+      "这不是你的书,这是我的书。",
+      "This is not your book, it's mine.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333482,
+      "过去,我是中学生,现在我是大学生.",
+      "In the past, I was a middle school student. Now I am a college student.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333483,
+      "我不工作.",
+      "I do not work.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333488,
+      "我有一个哥哥，也有一个姐姐。",
+      "I have an older brother and an older sister.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333489,
+      "小明还不知道他明年去哪儿。",
+      "Little Ming still doesn't know where he's going to go next year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333491,
+      "我的朋友十七岁了。",
+      "My friend is seventeen years old.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333493,
+      "今天下午我有两个小时的英语课和两个小时的汉语课。",
+      "This afternoon I have English class for two hours and then two hours of Chinese.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333494,
+      "汉语字是很美丽的。",
+      "Chinese characters are very beautiful.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333496,
+      "我也过得很愉快。",
+      "I also had a very good time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333497,
+      "我听说他打麻将很厉害。",
+      "I hear he is good at mahjong.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333498,
+      "日本靠阿拉伯国家提供石油。",
+      "Japan relies on Arab countries for oil.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333499,
+      "我们学校在市中心。",
+      "Our school is in the center of the town.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333501,
+      "你赞成还是反对这个计划？",
+      "Are you for or against the plan?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333502,
+      "这是你的信。",
+      "Here is a letter for you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333503,
+      "她坚持认为那是我的错。",
+      "She insisted that it was my fault.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333504,
+      "习惯是第二天性。",
+      "Habit is second nature.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333505,
+      "慎也娶了个漂亮姑娘。",
+      "Shinya married a pretty girl.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333506,
+      "米价下跌了。",
+      "The price of rice has come down.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333507,
+      "你必须从失败中吸取教训。",
+      "You must learn from mistakes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333508,
+      "京都有很多所大学。",
+      "Kyoto has many universities.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333509,
+      "睡过头不是迟到的理由。",
+      "Over-sleeping is no excuse for being late.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333510,
+      "我也听过一个类似的故事。",
+      "I also heard a similar story.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333511,
+      "参见上文。",
+      "See above.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333525,
+      "麦克和他妹妹会说法语，但不会说日语。",
+      "Mike and his sister can speak French, but they can't speak Japanese.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333526,
+      "这问题正在被讨论。",
+      "The problem is being discussed now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333527,
+      "Kent生来就是个领导人。",
+      "Kent is a born leader.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333528,
+      "跳上一列正在开的火车是很危险的。",
+      "It is dangerous to jump onto a moving train.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333529,
+      "让我们别来，我们就更想来了。",
+      "When we are told not to come, we become all the more eager to go.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333530,
+      "他的医生命令他休息。",
+      "His doctor ordered him to rest.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333531,
+      "我们7点吃了早饭。",
+      "We ate breakfast at seven.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333532,
+      "他年轻的时候穷困潦倒。",
+      "He was terribly poor when he was young.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333534,
+      "我希望住在你家附近。",
+      "I wish I could live near your house.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333535,
+      "他把他的自行车刷成红色。",
+      "He painted his bicycle red.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333537,
+      "总统拒绝回答那个问题。",
+      "The President refused to answer the question.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333538,
+      "他告诉我什么时候该说是。",
+      "He told me when to say yes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333539,
+      "她帮她爸爸干了花园里的活。",
+      "She helped her father with the work in the garden.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333542,
+      "我希望将来成为一名牙医。",
+      "I wish to become a dentist in the future.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333543,
+      "他出席了会议。",
+      "He was present at the meeting.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333548,
+      "尤其是要注意你吃的和喝的东西。",
+      "You have to pay special attention to what you eat and drink.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333554,
+      "我下周日不在家。",
+      "I'll not be at home next Sunday.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333559,
+      "如果你想活得久一点就戒烟。",
+      "Quit smoking if you don't want to die early.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333561,
+      "你今天忙吗？",
+      "Are you busy today?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333562,
+      "你有100万美元的话，你会做什么？",
+      "What would you do if you had a million dollars?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333563,
+      "一个有名的建筑师造了这个房子。",
+      "A famous architect built this house.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333565,
+      "他听到消息后失去了理智。",
+      "He went mad when he heard the story.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333567,
+      "我们面前的这幢高楼是什么？",
+      "What is that big building in front of us?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333569,
+      "好的，但我们先吃晚饭吧。",
+      "Sure, but let's eat dinner first.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333572,
+      "我爸爸现在非常专注于股市。",
+      "My father is very much involved in the stock market now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333573,
+      "这是我所见过的最大型的构造了。",
+      "This is the most massive structure I have ever seen.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333577,
+      "她休假期间花了一大笔钱。",
+      "She spent a good deal of money on her vacation.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333579,
+      "许多燕子不久就要从南方飞来了。",
+      "Many swallows will come soon from the south.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333581,
+      "一个真正的绅士不会出卖他的朋友。",
+      "A true gentleman would not betray his friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333583,
+      "我们认为这份报告是假的。",
+      "We considered the report as false.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333584,
+      "在这个城市，白人和黑人间的争端愈演愈烈。",
+      "The conflict between blacks and whites in the city became worse.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333585,
+      "现在休息一下。",
+      "Let's take a break now.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333586,
+      "你最好去一下医务室。",
+      "You had better go to the infirmary.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333587,
+      "这个国家的政府压迫人民。",
+      "The government of this country oppresses its people.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333588,
+      "我们去年遇到了赤字。",
+      "We went into the red last year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333589,
+      "我喉咙很干。",
+      "My throat feels dry.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333590,
+      "观察鸟类是个很好的业余爱好。",
+      "Bird watching is a nice hobby.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333591,
+      "谁是你的汉语老师?",
+      "Who is your Chinese teacher?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333593,
+      "谁的老师是从英国来的?",
+      "Whose teacher is coming from the United Kingdom?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333599,
+      "我在银行工作。",
+      "I work in a bank.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333600,
+      "我不喜欢在银行工作.",
+      "I don't like working at the bank.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333602,
+      "你做什么工作?",
+      "What's your job?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333603,
+      "王小明说英语,但英语书不多.",
+      "Wang Xiaoming speaks English, but doesn't have a lot of English books.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333604,
+      "我有很多法语书.",
+      "I have many French books.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333605,
+      "你家有多少人？",
+      "How many people are there in your family?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333607,
+      "他的家在哪儿?",
+      "Where's his home?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333609,
+      "我汉语老师是男的.",
+      "My Chinese teacher is a man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333611,
+      "这是谁的语法书?",
+      "Whose grammar book is this?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333612,
+      "我的班不大，只有十一个学生。",
+      "My class is not very big; there are only 11 students.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333615,
+      "他说的词典图书馆没有.",
+      "The dictionary he talked about isn't available in the library.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333619,
+      "王小明还没有去过美国,他很想明年去.",
+      "Xiaoming Wang has never been to America. He really wants to go next year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333621,
+      "他现在在英国工作.",
+      "He currently works in the UK.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333623,
+      "他现在在法国工作.",
+      "He is now working in France.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333625,
+      "他还没有去过法国，他很想明年去。",
+      "He still hasn't been to France; he really wants to go next year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333627,
+      "我明年想学汉语.",
+      "I want to learn Chinese next year.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333629,
+      "我是法国人.",
+      "I am French.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333632,
+      "你有几个姐姐,几个哥哥?",
+      "How many sisters and brothers do you have?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333633,
+      "妈妈比爸爸大,",
+      "Mom is older than Dad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333648,
+      "Maria花很多钱买衣服。",
+      "Maria spends a lot of money on clothes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333649,
+      "他的分数总比我高，尽管他学习得少一点。",
+      "His scores are always better than mine, even though he doesn't study very much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333650,
+      "Bill跑得比Bob快。",
+      "Bill runs faster than Bob.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333653,
+      "这部电影很无聊，最好的部分是结局。",
+      "This film is really boring - the best bit is when it finishes.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333655,
+      "我是个男人。",
+      "I am a man.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333657,
+      "这消息让她很高兴。",
+      "The news made her happy.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333658,
+      "他的话暗示着什么？",
+      "What do his words imply?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333659,
+      "年轻的时候多看点好书是件好事。",
+      "It's a good thing to read good books when you are young.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333660,
+      "不要隐瞒你对此的想法。",
+      "Don't conceal what you feel about it.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333661,
+      "她对谁都很和蔼可亲。",
+      "She is gracious to everyone.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333662,
+      "如果他再努力一点，就可能已经成功了。",
+      "With just a little more effort, he would have succeeded.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333663,
+      "我已经吃饱了，谢谢。",
+      "I'm already full, thank you.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333664,
+      "这汤里盐放多了。",
+      "There's too much salt in this soup.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333665,
+      "区分善恶不容易。",
+      "It is not easy to distinguish good from evil.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333666,
+      "把梯子靠墙放着。",
+      "Stand the ladder against the wall.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333667,
+      "她很喜欢动物。",
+      "She is fond of animals.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333668,
+      "她在超市做秘书。",
+      "She is a clerk in the supermarket.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333670,
+      "吸烟有害健康。",
+      "Smoking affects your health.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333671,
+      "我不喜欢你嘲笑她的方式。",
+      "I don't like the way you laugh at her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333672,
+      "让我来给你举个例子吧。",
+      "Let me give you an example.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333673,
+      "“我该做什么呢？”我自言自语道。",
+      "\"What shall I do?\" I said to myself.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333674,
+      "你不该浪费你的时间。",
+      "You should not waste your time.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333675,
+      "他在他班里学习最努力。",
+      "He works hardest in his class.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333676,
+      "谁都知道知足常乐。",
+      "Everybody knows that happiness is in contentment.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333677,
+      "你能猜到我的年龄吗？",
+      "Can you guess my age?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333678,
+      "他明天会在家。",
+      "He will be at home tomorrow.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333679,
+      "他闭着眼，吻了她。",
+      "He kissed her, with his eyes closed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333682,
+      "很抱歉，我还有另一个约会。",
+      "I'm sorry. I have another appointment.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333700,
+      "我叔叔给了我一块漂亮的手表。",
+      "I was given a nice watch by my uncle.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333704,
+      "他过去认识她，但他们现在不再是朋友了。",
+      "He once knew her, but they are no longer friends.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333705,
+      "全班同学每周出席一次。",
+      "The whole class is present once a week.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333708,
+      "Sam比Tom小两岁。",
+      "Sam is two years younger than Tom.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333709,
+      "她养各种不同的宠物。",
+      "She kept various kinds of pets.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333710,
+      "不要再让这种事发生了！",
+      "Don't let that happen again!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333711,
+      "他站在街角。",
+      "He was standing at the street corner.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333713,
+      "他跟她说这样的话真是太残忍了。",
+      "It is cruel of him to say such things to her.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333715,
+      "我没有一个同学住在这儿附近。",
+      "None of my classmates live near here.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333716,
+      "“你去哪儿了？”“我去了火车站送我的一个朋友。”",
+      "\"Where have you been?\" \"I have been to the station to see a friend off.\"",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333718,
+      "我睡觉前总要洗个澡。",
+      "I always take a bath before going to bed.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333725,
+      "这样的举止只可能是个绅士。",
+      "He must be a gentleman to act that way.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333726,
+      "任何任务都可能变得费力。",
+      "Any task may become painful.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333728,
+      "我每天工作不同时段。",
+      "Every day I work different hours.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333729,
+      "他非常喜欢棒球。",
+      "He likes baseball very much.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333730,
+      "没关系。",
+      "It doesn't matter.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333731,
+      "你不懂的词做个记号。",
+      "Mark the words that you cannot understand.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333734,
+      "她说话幼稚。",
+      "She talked childishly.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333735,
+      "我希望能够戒烟。",
+      "I wish I could give up smoking.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333736,
+      "我很难过。",
+      "I'm sad.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333745,
+      "他把这记在他的笔记本上。",
+      "He wrote it down in his notebook.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333746,
+      "他们给图书馆提供了很多书。",
+      "They furnished the library with many books.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333747,
+      "你喜欢音乐吗？",
+      "Do you like music?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333748,
+      "有人能发这个词的音吗？",
+      "Can anyone pronounce this word?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333749,
+      "不是因为读者对某本书不感兴趣，这本书就肯定是有问题的了。",
+      "Just because a certain book does not interest readers does not mean that the fault lies in the book.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333751,
+      "那条新裙子让她很满意。",
+      "She was satisfied with the new dress.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333752,
+      "是谁教她怎么说英语的？",
+      "Who taught her how to speak English?",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333755,
+      "要解开谋杀背后潜藏之谜！",
+      "Solve the mystery lurking behind the murder!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333758,
+      "湖上的冰太薄了，承受不了你的重量。",
+      "The ice on the lake is too thin to bear your weight.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333759,
+      "工厂的废料导致了严重的环境污染。",
+      "The factory waste gave rise to serious environmental pollution.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333760,
+      "用英语说。",
+      "Say it in English.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333761,
+      "把手举起来！",
+      "Put your hands up!",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333762,
+      "我天黑后不喜欢出门。",
+      "I don't like to go out after dark.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333763,
+      "摄像机对我而言是必需品。",
+      "The camera was essential for me.",
+      "CC BY 2.0 FR"
+    ],
+    [
+      333764,
+      "她昨天看见一个高大的男人。",
+      "She saw a tall man yesterday.",
+      "CC BY 2.0 FR"
+    ]
+  ]
+}

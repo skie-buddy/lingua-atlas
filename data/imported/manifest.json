@@ -1,0 +1,209 @@
+{
+  "packs": {
+    "zh": {
+      "language": "zh",
+      "file": "zh.json",
+      "count": 5000,
+      "source": "CC-CEDICT",
+      "source_url": "https://cc-cedict.org/",
+      "license": "CC BY-SA 4.0",
+      "attribution": "CC-CEDICT, via MDBG",
+      "frequency_source": {
+        "name": "FrequencyWords (hermitdave)",
+        "url": "https://github.com/hermitdave/FrequencyWords",
+        "file_url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/zh_cn/zh_cn_50k.txt",
+        "license": "CC BY-SA 4.0",
+        "attribution": "Frequency ranking from FrequencyWords by hermitdave (content CC BY-SA 4.0), derived from OpenSubtitles"
+      },
+      "version": "1.0 2026-12-14T02:06:03Z",
+      "imported_at": "2026-12-15",
+      "size_bytes": 658761
+    },
+    "de": {
+      "language": "de",
+      "file": "de.json",
+      "count": 3000,
+      "source": "Kaikki / Wiktextract (Wiktionary)",
+      "source_url": "https://kaikki.org/dictionary/German/",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Wiktionary contributors via Wiktextract/Kaikki",
+      "version": "2026-10-30",
+      "imported_at": "2026-12-15",
+      "frequency_source": "FrequencyWords (CC BY-SA 4.0)",
+      "bytes": 335794
+    },
+    "es": {
+      "language": "es",
+      "file": "es.json",
+      "count": 3000,
+      "source": "Kaikki / Wiktextract (Wiktionary)",
+      "source_url": "https://kaikki.org/dictionary/Spanish/",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Wiktionary contributors via Wiktextract/Kaikki",
+      "version": "2026-10-30",
+      "imported_at": "2026-12-15",
+      "frequency_source": "FrequencyWords (CC BY-SA 4.0)",
+      "bytes": 317087
+    },
+    "fr": {
+      "language": "fr",
+      "file": "fr.json",
+      "count": 3000,
+      "source": "Kaikki / Wiktextract (Wiktionary)",
+      "source_url": "https://kaikki.org/dictionary/French/",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Wiktionary contributors via Wiktextract/Kaikki",
+      "version": "2026-10-30",
+      "imported_at": "2026-12-15",
+      "frequency_source": "FrequencyWords (CC BY-SA 4.0)",
+      "bytes": 305366
+    },
+    "it": {
+      "language": "it",
+      "file": "it.json",
+      "count": 3000,
+      "source": "Kaikki / Wiktextract (Wiktionary)",
+      "source_url": "https://kaikki.org/dictionary/Italian/",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Wiktionary contributors via Wiktextract/Kaikki",
+      "version": "2026-10-30",
+      "imported_at": "2026-12-15",
+      "frequency_source": "FrequencyWords (CC BY-SA 4.0)",
+      "bytes": 311865
+    },
+    "examples-ja": {
+      "language": "ja",
+      "file": "examples-ja.json",
+      "count": 1000,
+      "source": "Tatoeba",
+      "source_url": "https://tatoeba.org/",
+      "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+      "attribution": "Tatoeba contributors; sentence IDs preserved",
+      "imported_at": "2026-12-15",
+      "size_bytes": 177624,
+      "method": "Length-filtered target sentences (<=60 chars ja/zh, <=90 chars de/es/fr/it), lowest sentence IDs as candidates, direct English translation via links export (lowest English ID if several), deduplicated by normalised target and English text, lowest target sentence IDs selected.",
+      "source_files": [
+        "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/links.tar.bz2"
+      ]
+    },
+    "examples-zh": {
+      "language": "zh",
+      "file": "examples-zh.json",
+      "count": 1000,
+      "source": "Tatoeba",
+      "source_url": "https://tatoeba.org/",
+      "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+      "attribution": "Tatoeba contributors; sentence IDs preserved",
+      "imported_at": "2026-12-15",
+      "size_bytes": 138147,
+      "method": "Length-filtered target sentences (<=60 chars ja/zh, <=90 chars de/es/fr/it), lowest sentence IDs as candidates, direct English translation via links export (lowest English ID if several), deduplicated by normalised target and English text, lowest target sentence IDs selected.",
+      "source_files": [
+        "https://downloads.tatoeba.org/exports/per_language/cmn/cmn_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/links.tar.bz2"
+      ]
+    },
+    "examples-de": {
+      "language": "de",
+      "file": "examples-de.json",
+      "count": 1000,
+      "source": "Tatoeba",
+      "source_url": "https://tatoeba.org/",
+      "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+      "attribution": "Tatoeba contributors; sentence IDs preserved",
+      "imported_at": "2026-12-15",
+      "size_bytes": 149384,
+      "method": "Length-filtered target sentences (<=60 chars ja/zh, <=90 chars de/es/fr/it), lowest sentence IDs as candidates, direct English translation via links export (lowest English ID if several), deduplicated by normalised target and English text, lowest target sentence IDs selected.",
+      "source_files": [
+        "https://downloads.tatoeba.org/exports/per_language/deu/deu_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/links.tar.bz2"
+      ]
+    },
+    "examples-es": {
+      "language": "es",
+      "file": "examples-es.json",
+      "count": 1000,
+      "source": "Tatoeba",
+      "source_url": "https://tatoeba.org/",
+      "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+      "attribution": "Tatoeba contributors; sentence IDs preserved",
+      "imported_at": "2026-12-15",
+      "size_bytes": 142592,
+      "method": "Length-filtered target sentences (<=60 chars ja/zh, <=90 chars de/es/fr/it), lowest sentence IDs as candidates, direct English translation via links export (lowest English ID if several), deduplicated by normalised target and English text, lowest target sentence IDs selected.",
+      "source_files": [
+        "https://downloads.tatoeba.org/exports/per_language/spa/spa_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/links.tar.bz2"
+      ]
+    },
+    "examples-fr": {
+      "language": "fr",
+      "file": "examples-fr.json",
+      "count": 1000,
+      "source": "Tatoeba",
+      "source_url": "https://tatoeba.org/",
+      "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+      "attribution": "Tatoeba contributors; sentence IDs preserved",
+      "imported_at": "2026-12-15",
+      "size_bytes": 150349,
+      "method": "Length-filtered target sentences (<=60 chars ja/zh, <=90 chars de/es/fr/it), lowest sentence IDs as candidates, direct English translation via links export (lowest English ID if several), deduplicated by normalised target and English text, lowest target sentence IDs selected.",
+      "source_files": [
+        "https://downloads.tatoeba.org/exports/per_language/fra/fra_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/links.tar.bz2"
+      ]
+    },
+    "examples-it": {
+      "language": "it",
+      "file": "examples-it.json",
+      "count": 1000,
+      "source": "Tatoeba",
+      "source_url": "https://tatoeba.org/",
+      "license": "CC BY 2.0 FR (Tatoeba default; some records CC0)",
+      "attribution": "Tatoeba contributors; sentence IDs preserved",
+      "imported_at": "2026-12-15",
+      "size_bytes": 135059,
+      "method": "Length-filtered target sentences (<=60 chars ja/zh, <=90 chars de/es/fr/it), lowest sentence IDs as candidates, direct English translation via links export (lowest English ID if several), deduplicated by normalised target and English text, lowest target sentence IDs selected.",
+      "source_files": [
+        "https://downloads.tatoeba.org/exports/per_language/ita/ita_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+        "https://downloads.tatoeba.org/exports/links.tar.bz2"
+      ]
+    }
+  },
+  "jmdict": {
+    "count": 4500,
+    "version": "2026-12-15",
+    "license": "CC BY-SA 4.0",
+    "file": "ja.json"
+  },
+  "kanjidic2": {
+    "count": 2599,
+    "version": "2026-349 (2026-12-15)",
+    "license": "CC BY-SA 4.0",
+    "file": "kanji.json"
+  },
+  "updated_at": "2026-12-15",
+  "zh": {
+    "language": "zh",
+    "file": "zh.json",
+    "count": 5000,
+    "source": "CC-CEDICT",
+    "source_url": "https://cc-cedict.org/",
+    "license": "CC BY-SA 4.0",
+    "attribution": "CC-CEDICT, via MDBG",
+    "frequency_source": {
+      "name": "FrequencyWords (hermitdave)",
+      "url": "https://github.com/hermitdave/FrequencyWords",
+      "file_url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/zh_cn/zh_cn_50k.txt",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Frequency ranking from FrequencyWords by hermitdave (content CC BY-SA 4.0), derived from OpenSubtitles"
+    },
+    "version": "1.0 2026-12-14T02:06:03Z",
+    "imported_at": "2026-12-15",
+    "size_bytes": 658761
+  }
+}
