@@ -1,0 +1,1983 @@
+{
+  "language": "it",
+  "name": "Italian",
+  "nativeName": "Italiano",
+  "framework": "CEFR",
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "examName": "CILS-style practice (unofficial)",
+  "vocab": [
+    {
+      "id": "it-v001",
+      "headword": "casa",
+      "reading": "",
+      "transcription": "/ˈka.sa/",
+      "gloss": "house, home",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "La nostra casa è vicino al parco.",
+        "en": "Our house is near the park."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "case"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v002",
+      "headword": "pane",
+      "reading": "",
+      "transcription": "/ˈpa.ne/",
+      "gloss": "bread",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "food",
+      "example": {
+        "target": "Compro il pane ogni mattina.",
+        "en": "I buy bread every morning."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "pani"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v003",
+      "headword": "acqua",
+      "reading": "",
+      "transcription": "/ˈak.kwa/",
+      "gloss": "water",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "food",
+      "example": {
+        "target": "Un bicchiere d'acqua, per favore.",
+        "en": "A glass of water, please."
+      },
+      "meta": {
+        "article": "l'",
+        "gender": "f",
+        "plural": "acque"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v004",
+      "headword": "amico",
+      "reading": "",
+      "transcription": "/aˈmi.ko/",
+      "gloss": "friend",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "people",
+      "example": {
+        "target": "Il mio amico vive a Torino.",
+        "en": "My friend lives in Turin."
+      },
+      "meta": {
+        "article": "l'",
+        "gender": "m",
+        "plural": "amici",
+        "feminine": "amica"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v005",
+      "headword": "scuola",
+      "reading": "",
+      "transcription": "/ˈskwɔ.la/",
+      "gloss": "school",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "education",
+      "example": {
+        "target": "I bambini vanno a scuola a piedi.",
+        "en": "The children walk to school."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "scuole"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v006",
+      "headword": "libro",
+      "reading": "",
+      "transcription": "/ˈli.bro/",
+      "gloss": "book",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "education",
+      "example": {
+        "target": "Questo libro parla del mare.",
+        "en": "This book is about the sea."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "libri"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v007",
+      "headword": "mangiare",
+      "reading": "",
+      "transcription": "/manˈdʒa.re/",
+      "gloss": "to eat",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "food",
+      "example": {
+        "target": "Mangiamo insieme la sera.",
+        "en": "We eat together in the evening."
+      },
+      "meta": {
+        "auxiliary": "avere"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v008",
+      "headword": "andare",
+      "reading": "",
+      "transcription": "/anˈda.re/",
+      "gloss": "to go",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "Lei va al mercato sabato.",
+        "en": "She goes to the market on Saturday."
+      },
+      "meta": {
+        "auxiliary": "essere"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v009",
+      "headword": "piccolo",
+      "reading": "",
+      "transcription": "/ˈpik.ko.lo/",
+      "gloss": "small",
+      "pos": "adjective",
+      "level": "A1",
+      "topic": "description",
+      "example": {
+        "target": "Ho un piccolo giardino.",
+        "en": "I have a small garden."
+      },
+      "meta": {
+        "feminine": "piccola",
+        "plural": "piccoli"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v010",
+      "headword": "grazie",
+      "reading": "",
+      "transcription": "/ˈɡrat.tsje/",
+      "gloss": "thank you",
+      "pos": "expression",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "Grazie per il tuo aiuto.",
+        "en": "Thank you for your help."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v011",
+      "headword": "mattina",
+      "reading": "",
+      "transcription": "/matˈti.na/",
+      "gloss": "morning",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "La mattina bevo un caffè.",
+        "en": "In the morning I drink a coffee."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "mattine"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v012",
+      "headword": "città",
+      "reading": "",
+      "transcription": "/tʃitˈta/",
+      "gloss": "city, town",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "places",
+      "example": {
+        "target": "Questa città è tranquilla e verde.",
+        "en": "This city is quiet and green."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "città",
+        "stress": "città — stress on the final à; invariable in the plural"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v013",
+      "headword": "famiglia",
+      "reading": "",
+      "transcription": "/faˈmiʎ.ʎa/",
+      "gloss": "family",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "people",
+      "example": {
+        "target": "La mia famiglia si riunisce la domenica.",
+        "en": "My family gets together on Sundays."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "famiglie"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v014",
+      "headword": "rosso",
+      "reading": "",
+      "transcription": "/ˈros.so/",
+      "gloss": "red",
+      "pos": "adjective",
+      "level": "A1",
+      "topic": "description",
+      "example": {
+        "target": "Porta un vestito rosso.",
+        "en": "She is wearing a red dress."
+      },
+      "meta": {
+        "feminine": "rossa",
+        "plural": "rossi"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v015",
+      "headword": "oggi",
+      "reading": "",
+      "transcription": "/ˈɔd.dʒi/",
+      "gloss": "today",
+      "pos": "adverb",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "Oggi fa bel tempo.",
+        "en": "Today the weather is nice."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v016",
+      "headword": "gatto",
+      "reading": "",
+      "transcription": "/ˈɡat.to/",
+      "gloss": "cat",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "animals",
+      "example": {
+        "target": "Il gatto dorme sulla sedia.",
+        "en": "The cat sleeps on the chair."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "gatti",
+        "feminine": "gatta"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v017",
+      "headword": "lavorare",
+      "reading": "",
+      "transcription": "/la.voˈra.re/",
+      "gloss": "to work",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "work",
+      "example": {
+        "target": "Lui lavora in un ufficio.",
+        "en": "He works in an office."
+      },
+      "meta": {
+        "auxiliary": "avere"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v018",
+      "headword": "colazione",
+      "reading": "",
+      "transcription": "/ko.latˈtsjo.ne/",
+      "gloss": "breakfast",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "food",
+      "example": {
+        "target": "La colazione è alle sette.",
+        "en": "Breakfast is at seven o'clock."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "colazioni"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v019",
+      "headword": "viaggio",
+      "reading": "",
+      "transcription": "/ˈvjad.dʒo/",
+      "gloss": "trip, journey",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "Il nostro viaggio in treno è stato piacevole.",
+        "en": "Our train trip was pleasant."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "viaggi"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v020",
+      "headword": "tempo",
+      "reading": "",
+      "transcription": "/ˈtɛm.po/",
+      "gloss": "weather; time",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "weather",
+      "example": {
+        "target": "Che tempo fa domani?",
+        "en": "What will the weather be like tomorrow?"
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "tempi"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v021",
+      "headword": "comprare",
+      "reading": "",
+      "transcription": "/komˈpra.re/",
+      "gloss": "to buy",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "shopping",
+      "example": {
+        "target": "Vado a comprare frutta fresca.",
+        "en": "I am going to buy fresh fruit."
+      },
+      "meta": {
+        "auxiliary": "avere"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v022",
+      "headword": "lentamente",
+      "reading": "",
+      "transcription": "/len.taˈmen.te/",
+      "gloss": "slowly",
+      "pos": "adverb",
+      "level": "A2",
+      "topic": "description",
+      "example": {
+        "target": "Parli lentamente, per favore.",
+        "en": "Speak slowly, please."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v023",
+      "headword": "vicino",
+      "reading": "",
+      "transcription": "/viˈtʃi.no/",
+      "gloss": "neighbour",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "people",
+      "example": {
+        "target": "Il mio vicino annaffia le mie piante.",
+        "en": "My neighbour waters my plants."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "vicini",
+        "feminine": "vicina"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v024",
+      "headword": "appuntamento",
+      "reading": "",
+      "transcription": "/ap.pun.taˈmen.to/",
+      "gloss": "appointment, date",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "Ho un appuntamento dal medico.",
+        "en": "I have an appointment at the doctor's."
+      },
+      "meta": {
+        "article": "l'",
+        "gender": "m",
+        "plural": "appuntamenti"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v025",
+      "headword": "imparare",
+      "reading": "",
+      "transcription": "/im.paˈra.re/",
+      "gloss": "to learn",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "education",
+      "example": {
+        "target": "Imparano l'italiano insieme.",
+        "en": "They are learning Italian together."
+      },
+      "meta": {
+        "auxiliary": "avere"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v026",
+      "headword": "stanco",
+      "reading": "",
+      "transcription": "/ˈstaŋ.ko/",
+      "gloss": "tired",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "health",
+      "example": {
+        "target": "Dopo lo sport sono stanco.",
+        "en": "After sport I am tired."
+      },
+      "meta": {
+        "feminine": "stanca",
+        "plural": "stanchi"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v027",
+      "headword": "negozio",
+      "reading": "",
+      "transcription": "/neˈɡɔt.tsjo/",
+      "gloss": "shop, store",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "shopping",
+      "example": {
+        "target": "Questo negozio chiude alle otto.",
+        "en": "This shop closes at eight o'clock."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "negozi"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v028",
+      "headword": "spesso",
+      "reading": "",
+      "transcription": "/ˈspes.so/",
+      "gloss": "often",
+      "pos": "adverb",
+      "level": "A2",
+      "topic": "time",
+      "example": {
+        "target": "Cuciniamo spesso a casa.",
+        "en": "We often cook at home."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v029",
+      "headword": "salute",
+      "reading": "",
+      "transcription": "/saˈlu.te/",
+      "gloss": "health",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "health",
+      "example": {
+        "target": "Dormire abbastanza fa bene alla salute.",
+        "en": "Sleeping enough is good for your health."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "saluti"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v030",
+      "headword": "scegliere",
+      "reading": "",
+      "transcription": "/ˈʃeʎ.ʎe.re/",
+      "gloss": "to choose",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "Puoi scegliere un dolce.",
+        "en": "You can choose a dessert."
+      },
+      "meta": {
+        "auxiliary": "avere"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v031",
+      "headword": "biglietto",
+      "reading": "",
+      "transcription": "/biʎˈʎet.to/",
+      "gloss": "ticket",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "Conserva il biglietto fino all'uscita.",
+        "en": "Keep your ticket until the exit."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "biglietti"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v032",
+      "headword": "pranzo",
+      "reading": "",
+      "transcription": "/ˈpran.dzo/",
+      "gloss": "lunch",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "food",
+      "example": {
+        "target": "Il pranzo comincia all'una.",
+        "en": "Lunch starts at one o'clock."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "pranzi"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v033",
+      "headword": "cellulare",
+      "reading": "",
+      "transcription": "/tʃel.luˈla.re/",
+      "gloss": "mobile phone",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "technology",
+      "example": {
+        "target": "Il mio cellulare è scarico.",
+        "en": "My mobile phone is out of battery."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "cellulari"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v034",
+      "headword": "ambiente",
+      "reading": "",
+      "transcription": "/amˈbjɛn.te/",
+      "gloss": "environment",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "Proteggere l'ambiente riguarda tutti.",
+        "en": "Protecting the environment concerns everyone."
+      },
+      "meta": {
+        "article": "l'",
+        "gender": "m",
+        "plural": "ambienti"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v035",
+      "headword": "tuttavia",
+      "reading": "",
+      "transcription": "/tut.taˈvi.a/",
+      "gloss": "however, nevertheless",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "connectors",
+      "example": {
+        "target": "Pioveva; tuttavia siamo usciti.",
+        "en": "It was raining; however, we went out."
+      },
+      "meta": {
+        "stress": "tuttavia — stress on -vi-"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v036",
+      "headword": "successo",
+      "reading": "",
+      "transcription": "/sutˈtʃɛs.so/",
+      "gloss": "success",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "work",
+      "example": {
+        "target": "Il suo successo viene da un lungo lavoro.",
+        "en": "Her success comes from long work."
+      },
+      "meta": {
+        "article": "il",
+        "gender": "m",
+        "plural": "successi"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v037",
+      "headword": "evitare",
+      "reading": "",
+      "transcription": "/e.viˈta.re/",
+      "gloss": "to avoid",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "daily life",
+      "example": {
+        "target": "Evita di rispondere troppo in fretta.",
+        "en": "Avoid answering too quickly."
+      },
+      "meta": {
+        "auxiliary": "avere"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v038",
+      "headword": "fiducia",
+      "reading": "",
+      "transcription": "/fiˈdu.tʃa/",
+      "gloss": "trust, confidence",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "feelings",
+      "example": {
+        "target": "Lei ha fiducia nella sua squadra.",
+        "en": "She trusts her team."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "fiducie"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v039",
+      "headword": "precedentemente",
+      "reading": "",
+      "transcription": "/pre.tʃe.den.teˈmen.te/",
+      "gloss": "previously",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "time",
+      "example": {
+        "target": "Precedentemente abitava in campagna.",
+        "en": "Previously he lived in the countryside."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v040",
+      "headword": "accogliente",
+      "reading": "",
+      "transcription": "/ak.koʎˈʎɛn.te/",
+      "gloss": "welcoming, cosy",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "description",
+      "example": {
+        "target": "Abbiamo ricevuto un'accoglienza calda e accogliente.",
+        "en": "We received a warm, welcoming reception."
+      },
+      "meta": {
+        "feminine": "accogliente",
+        "plural": "accoglienti"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v041",
+      "headword": "approccio",
+      "reading": "",
+      "transcription": "/apˈprɔt.tʃo/",
+      "gloss": "approach",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "Questo approccio richiede pazienza.",
+        "en": "This approach requires patience."
+      },
+      "meta": {
+        "article": "l'",
+        "gender": "m",
+        "plural": "approcci"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v042",
+      "headword": "nonostante",
+      "reading": "",
+      "transcription": "/no.nosˈtan.te/",
+      "gloss": "despite, in spite of",
+      "pos": "preposition",
+      "level": "B1",
+      "topic": "connectors",
+      "example": {
+        "target": "Nonostante la pioggia, siamo partiti.",
+        "en": "Despite the rain, we left."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v043",
+      "headword": "fiorire",
+      "reading": "",
+      "transcription": "/fjoˈri.re/",
+      "gloss": "to bloom, to flourish",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "nature",
+      "example": {
+        "target": "In primavera gli alberi fioriscono.",
+        "en": "In spring the trees bloom."
+      },
+      "meta": {
+        "auxiliary": "essere"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v044",
+      "headword": "quotidiano",
+      "reading": "",
+      "transcription": "/kwo.tiˈdja.no/",
+      "gloss": "daily, everyday",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "daily life",
+      "example": {
+        "target": "La lettura fa parte della mia vita quotidiana.",
+        "en": "Reading is part of my daily life."
+      },
+      "meta": {
+        "feminine": "quotidiana",
+        "plural": "quotidiani"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-v045",
+      "headword": "perché",
+      "reading": "",
+      "transcription": "/perˈke/",
+      "gloss": "why; because",
+      "pos": "expression",
+      "level": "B1",
+      "topic": "connectors",
+      "example": {
+        "target": "Non esco perché sono stanco.",
+        "en": "I am not going out because I am tired."
+      },
+      "meta": {
+        "stress": "perché — stress on the final é"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "it-g01",
+      "title": "Articles: il, lo, la",
+      "level": "A1",
+      "category": "nouns",
+      "form": "il / lo / l' / la; i / gli / le; un / uno / una",
+      "explanation": "Italian articles agree with the noun's gender and number, and the masculine form also depends on the next sound. Use lo (plural gli) before s + consonant, z, gn, ps and similar clusters, il (plural i) before most other consonants, and l' before a vowel. Feminine nouns take la, or l' before a vowel, with plural le.",
+      "examples": [
+        {
+          "target": "Il libro è sul tavolo.",
+          "en": "The book is on the table.",
+          "note": "il before a normal consonant"
+        },
+        {
+          "target": "Lo studente arriva alle nove.",
+          "en": "The student arrives at nine.",
+          "note": "lo before s + consonant"
+        },
+        {
+          "target": "Gli amici e le amiche sono qui.",
+          "en": "The male friends and the female friends are here.",
+          "note": "gli / le in the plural"
+        }
+      ],
+      "commonErrors": [
+        "Using il before s + consonant: *il studente instead of lo studente.",
+        "Forgetting that the feminine plural is always le."
+      ],
+      "exercise": {
+        "question": "Choose the correct article: ___ zaino è pesante.",
+        "options": [
+          "il",
+          "lo",
+          "la",
+          "i"
+        ],
+        "answer": 1,
+        "explanations": [
+          "z requires lo, not il.",
+          "Correct: lo zaino.",
+          "zaino is masculine, so la is wrong.",
+          "i is plural; zaino here is singular."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-g02",
+      "title": "Essere and avere",
+      "level": "A1",
+      "category": "verbs",
+      "form": "essere: sono, sei, è, siamo, siete, sono; avere: ho, hai, ha, abbiamo, avete, hanno",
+      "explanation": "Essere (to be) describes identity, origin and states, and also helps form compound tenses. Avere (to have) expresses possession and age, and is the other main auxiliary. Note the silent h in ho, hai, ha and hanno, which distinguishes them in writing from o (or) and ai (to the).",
+      "examples": [
+        {
+          "target": "Sono di Milano e sono insegnante.",
+          "en": "I am from Milan and I am a teacher.",
+          "note": "essere for origin and job"
+        },
+        {
+          "target": "Ho vent'anni e ho due fratelli.",
+          "en": "I am twenty and I have two brothers.",
+          "note": "avere for age and possession"
+        },
+        {
+          "target": "Lei è stanca ma ha molta energia.",
+          "en": "She is tired but has lots of energy.",
+          "note": "state vs possession"
+        }
+      ],
+      "commonErrors": [
+        "Using essere for age, copying English: *sono vent'anni.",
+        "Dropping the h in ho / ha in writing."
+      ],
+      "exercise": {
+        "question": "Complete: Noi ___ una casa vicino al mare.",
+        "options": [
+          "siamo",
+          "abbiamo",
+          "è",
+          "hanno"
+        ],
+        "answer": 1,
+        "explanations": [
+          "siamo means 'we are', not 'we have'.",
+          "Correct: abbiamo = we have.",
+          "è is third person singular.",
+          "hanno is third person plural."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-g03",
+      "title": "Passato prossimo",
+      "level": "A2",
+      "category": "verbs",
+      "form": "avere/essere (present) + past participle (-ato, -uto, -ito)",
+      "explanation": "The passato prossimo describes completed past events. Most verbs use avere; verbs of movement, change of state and reflexive verbs usually use essere, and then the participle agrees with the subject. Many common participles are irregular: fatto, detto, visto, stato.",
+      "examples": [
+        {
+          "target": "Ieri abbiamo visitato un museo.",
+          "en": "Yesterday we visited a museum.",
+          "note": "avere + visitato"
+        },
+        {
+          "target": "Lei è arrivata alle otto.",
+          "en": "She arrived at eight.",
+          "note": "essere + arrivata, feminine agreement"
+        },
+        {
+          "target": "Ho fatto colazione a casa.",
+          "en": "I had breakfast at home.",
+          "note": "irregular participle fatto"
+        }
+      ],
+      "commonErrors": [
+        "Using avere with andare: *ho andato instead of sono andato.",
+        "Forgetting agreement with essere: lei è arrivato."
+      ],
+      "exercise": {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "Ho andato a Roma.",
+          "Sono andato a Roma.",
+          "Io sono andati a Roma.",
+          "Ho andati a Roma."
+        ],
+        "answer": 1,
+        "explanations": [
+          "andare takes essere, not avere.",
+          "Correct: sono andato (masculine singular).",
+          "andati is plural and does not match io.",
+          "Both the auxiliary and the agreement are wrong."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-g04",
+      "title": "Imperfetto vs passato prossimo",
+      "level": "A2",
+      "category": "verbs",
+      "form": "imperfetto: -avo, -evo, -ivo…; passato prossimo: auxiliary + participle",
+      "explanation": "Use the imperfetto for past habits, descriptions and ongoing background, and the passato prossimo for single completed events. A typical story pattern sets the scene in the imperfetto and then reports what happened in the passato prossimo. Expressions like ogni estate (every summer) point to the imperfetto; ieri (yesterday) usually points to the passato prossimo.",
+      "examples": [
+        {
+          "target": "Da bambino giocavo fuori ogni giorno.",
+          "en": "As a child I played outside every day.",
+          "note": "habit: imperfetto"
+        },
+        {
+          "target": "Ieri ho comprato una bicicletta.",
+          "en": "Yesterday I bought a bicycle.",
+          "note": "completed event: passato prossimo"
+        },
+        {
+          "target": "Pioveva quando il treno è arrivato.",
+          "en": "It was raining when the train arrived.",
+          "note": "background + event"
+        }
+      ],
+      "commonErrors": [
+        "Using the passato prossimo for a childhood habit.",
+        "Using the imperfetto for a single finished action with ieri."
+      ],
+      "exercise": {
+        "question": "Complete: Quando ero piccolo, ___ dai nonni ogni estate.",
+        "options": [
+          "sono andato",
+          "andavo",
+          "vado",
+          "andrò"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A repeated habit needs the imperfetto.",
+          "Correct: andavo expresses a past habit.",
+          "vado is present tense.",
+          "andrò is future tense."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-g05",
+      "title": "Reflexive verbs",
+      "level": "A2",
+      "category": "verbs",
+      "form": "mi / ti / si / ci / vi / si + verb; auxiliary essere",
+      "explanation": "Reflexive verbs describe actions done to oneself, such as alzarsi (to get up) and lavarsi (to wash oneself). The reflexive pronoun goes before the conjugated verb and changes with the subject. In the passato prossimo they take essere, with participle agreement.",
+      "examples": [
+        {
+          "target": "Mi alzo alle sei e mezzo.",
+          "en": "I get up at half past six.",
+          "note": "mi + alzo"
+        },
+        {
+          "target": "Lei si è svegliata presto.",
+          "en": "She woke up early.",
+          "note": "essere + agreement: svegliata"
+        },
+        {
+          "target": "Ci incontriamo davanti alla stazione.",
+          "en": "We meet in front of the station.",
+          "note": "reciprocal use: ci incontriamo"
+        }
+      ],
+      "commonErrors": [
+        "Dropping the reflexive pronoun: *alzo alle sei for 'I get up'.",
+        "Using avere in the past: *mi ho alzato."
+      ],
+      "exercise": {
+        "question": "Complete: Loro ___ alzano tardi la domenica.",
+        "options": [
+          "mi",
+          "si",
+          "ci",
+          "ti"
+        ],
+        "answer": 1,
+        "explanations": [
+          "mi matches io, not loro.",
+          "Correct: si is the reflexive pronoun for loro.",
+          "ci matches noi.",
+          "ti matches tu."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-g06",
+      "title": "Preposizioni articolate",
+      "level": "B1",
+      "category": "prepositions",
+      "form": "di+il=del, a+la=alla, da+lo=dallo, in+le=nelle, su+i=sui…",
+      "explanation": "When the prepositions di, a, da, in and su meet a definite article, they merge into one word: di + il = del, a + la = alla, in + le = nelle. Con sometimes merges (col, coi) but is often written separately; per and tra/fra never merge. These fused forms are obligatory, not optional.",
+      "examples": [
+        {
+          "target": "Il libro del professore è nuovo.",
+          "en": "The teacher's book is new.",
+          "note": "di + il = del"
+        },
+        {
+          "target": "Vado alla stazione a piedi.",
+          "en": "I walk to the station.",
+          "note": "a + la = alla"
+        },
+        {
+          "target": "Le chiavi sono nelle borse.",
+          "en": "The keys are in the bags.",
+          "note": "in + le = nelle"
+        }
+      ],
+      "commonErrors": [
+        "Writing the two words separately: *di il professore.",
+        "Merging per with an article: *pel treno."
+      ],
+      "exercise": {
+        "question": "Complete: Andiamo ___ cinema stasera.",
+        "options": [
+          "a il",
+          "al",
+          "del",
+          "nel"
+        ],
+        "answer": 1,
+        "explanations": [
+          "a + il must merge.",
+          "Correct: a + il = al.",
+          "del means 'of the', which does not fit.",
+          "nel means 'in the', which does not fit here."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-g07",
+      "title": "Congiuntivo (introduction)",
+      "level": "B1",
+      "category": "verbs",
+      "form": "che + congiuntivo after penso che, voglio che, è importante che…",
+      "explanation": "The congiuntivo (subjunctive) follows expressions of opinion, wishes, doubt and emotion, usually after che: penso che sia vero (I think it is true). Present-tense forms often end in -i for -are verbs and -a for -ere/-ire verbs, with irregulars such as sia (essere), abbia (avere) and vada (andare). In careful Italian it is expected after verbs like credere and sperare.",
+      "examples": [
+        {
+          "target": "Penso che lui sia stanco.",
+          "en": "I think he is tired.",
+          "note": "penso che + sia"
+        },
+        {
+          "target": "Voglio che tu venga domani.",
+          "en": "I want you to come tomorrow.",
+          "note": "voglio che + venga"
+        },
+        {
+          "target": "È importante che voi studiate.",
+          "en": "It is important that you study.",
+          "note": "è importante che + studiate"
+        }
+      ],
+      "commonErrors": [
+        "Using the indicative after penso che in careful writing: *penso che è vero.",
+        "Using the infinitive when the subject changes."
+      ],
+      "exercise": {
+        "question": "Complete: Spero che lei ___ presto.",
+        "options": [
+          "arriva",
+          "arrivi",
+          "arrivare",
+          "arriverà"
+        ],
+        "answer": 1,
+        "explanations": [
+          "arriva is indicative; spero che takes the congiuntivo.",
+          "Correct: arrivi is the congiuntivo of arrivare.",
+          "An infinitive cannot follow che with a subject here.",
+          "arriverà is future indicative."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "readings": [
+    {
+      "id": "it-r01",
+      "title": "Un sabato al mercato",
+      "level": "A1",
+      "topic": "daily life",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "target": "Sabato mattina, Giulia va al mercato con suo fratello. Fa bel tempo e le strade sono piene di gente.",
+          "en": "On Saturday morning, Giulia goes to the market with her brother. The weather is nice and the streets are full of people."
+        },
+        {
+          "target": "Lei compra mele, formaggio e un mazzo di fiori gialli. Suo fratello sceglie del pane fresco.",
+          "en": "She buys apples, cheese and a bunch of yellow flowers. Her brother chooses some fresh bread."
+        },
+        {
+          "target": "Poi bevono una cioccolata calda in un piccolo bar. Giulia dice: «Adoro i sabati così.»",
+          "en": "Then they drink a hot chocolate in a small café. Giulia says: 'I love Saturdays like this.'"
+        }
+      ],
+      "glossary": {
+        "mercato": "market",
+        "mazzo": "bunch (of flowers)",
+        "fresco": "fresh",
+        "poi": "then"
+      },
+      "questions": [
+        {
+          "q": "Quando va Giulia al mercato?",
+          "options": [
+            "Domenica sera",
+            "Sabato mattina",
+            "Lunedì mattina",
+            "Venerdì pomeriggio"
+          ],
+          "answer": 1,
+          "explanation": "The first sentence says sabato mattina."
+        },
+        {
+          "q": "Che cosa sceglie suo fratello?",
+          "options": [
+            "Il formaggio",
+            "Le mele",
+            "Del pane fresco",
+            "I fiori"
+          ],
+          "answer": 2,
+          "explanation": "Her brother chooses fresh bread."
+        },
+        {
+          "q": "Dove bevono la cioccolata calda?",
+          "options": [
+            "A casa",
+            "Al mercato",
+            "In un piccolo bar",
+            "Nel parco"
+          ],
+          "answer": 2,
+          "explanation": "They drink it in a small café."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-r02",
+      "title": "La nuova bicicletta di Marco",
+      "level": "A2",
+      "topic": "travel and health",
+      "minutes": 4,
+      "paragraphs": [
+        {
+          "target": "Marco ha iniziato un nuovo lavoro a settembre. Prima prendeva l'autobus e arrivava spesso in ritardo a causa del traffico.",
+          "en": "Marco started a new job in September. Before, he took the bus and often arrived late because of traffic."
+        },
+        {
+          "target": "Un collega gli ha consigliato di provare la bicicletta. Così Marco ha comprato una bicicletta usata e un casco rosso.",
+          "en": "A colleague advised him to try cycling. So Marco bought a used bicycle and a red helmet."
+        },
+        {
+          "target": "Adesso impiega venti minuti per arrivare in ufficio, si sente più in forma e ha anche conosciuto due vicini lungo la strada.",
+          "en": "Now he takes twenty minutes to get to the office, he feels fitter, and he has even met two neighbours along the way."
+        }
+      ],
+      "glossary": {
+        "lavoro": "job, work",
+        "traffico": "traffic",
+        "usata": "used, second-hand",
+        "casco": "helmet",
+        "impiega": "takes (time)"
+      },
+      "questions": [
+        {
+          "q": "Perché Marco arrivava in ritardo prima?",
+          "options": [
+            "Si alzava tardi",
+            "A causa del traffico",
+            "L'autobus costava troppo",
+            "Abitava molto lontano"
+          ],
+          "answer": 1,
+          "explanation": "Traffic made the bus late."
+        },
+        {
+          "q": "Che bicicletta ha comprato?",
+          "options": [
+            "Una bicicletta nuova",
+            "Una bicicletta elettrica",
+            "Una bicicletta usata",
+            "La bicicletta del collega"
+          ],
+          "answer": 2,
+          "explanation": "He bought a used bicycle."
+        },
+        {
+          "q": "Quanto tempo impiega adesso?",
+          "options": [
+            "Dieci minuti",
+            "Venti minuti",
+            "Mezz'ora",
+            "Un'ora"
+          ],
+          "answer": 1,
+          "explanation": "The text says venti minuti."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "characters": {
+    "title": "Alphabet & sounds",
+    "intro": "Italian spelling is largely phonetic: words are mostly pronounced as they are written. The traditional alphabet has 21 letters; j, k, w, x and y appear mainly in foreign words. A few letter groups, listed below, have their own sounds.",
+    "groups": [
+      {
+        "title": "The 21 letters",
+        "items": [
+          {
+            "char": "a b c d e f g",
+            "reading": "/a bi tʃi di ɛ ɛffe dʒi/",
+            "meaning": "letter names; c and g change sound before e and i"
+          },
+          {
+            "char": "h",
+            "reading": "silent",
+            "meaning": "h is never pronounced; it changes c/g before e/i (che, ghi) and distinguishes ho/ha"
+          },
+          {
+            "char": "i l m n o p q",
+            "reading": "/i ɛlle ɛmme ɛnne ɔ pi ku/",
+            "meaning": "letter names"
+          },
+          {
+            "char": "r s t u v z",
+            "reading": "/ɛrre ɛsse ti u vu dzɛta/",
+            "meaning": "r is rolled or tapped; z can be /ts/ or /dz/"
+          },
+          {
+            "char": "j k w x y",
+            "reading": "foreign letters",
+            "meaning": "used in loanwords and names, e.g. jazz, yogurt"
+          }
+        ]
+      },
+      {
+        "title": "Letter groups",
+        "items": [
+          {
+            "char": "gli",
+            "reading": "/ʎ/",
+            "meaning": "as in famiglia (family) and biglietto (ticket)"
+          },
+          {
+            "char": "gn",
+            "reading": "/ɲ/",
+            "meaning": "as in bagno (bathroom) and giugno (June)"
+          },
+          {
+            "char": "sc + e/i",
+            "reading": "/ʃ/",
+            "meaning": "as in scena (scene) and pesce (fish); before a/o/u it is /sk/"
+          },
+          {
+            "char": "ch",
+            "reading": "/k/",
+            "meaning": "keeps c hard before e/i, as in perché (why/because)"
+          },
+          {
+            "char": "gh",
+            "reading": "/ɡ/",
+            "meaning": "keeps g hard before e/i, as in laghi (lakes)"
+          },
+          {
+            "char": "c/g + e/i",
+            "reading": "/tʃ/ and /dʒ/",
+            "meaning": "as in città (city) and gelato (ice cream)"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Every Italian word ends in a vowel except a few loanwords and words like il, non, per.",
+      "Double letters are pronounced longer: pala (shovel) vs palla (ball).",
+      "A grave or acute accent on a final vowel marks stress and must be written: città, perché, caffè."
+    ]
+  },
+  "pronunciation": {
+    "title": "Italian pronunciation essentials",
+    "points": [
+      {
+        "title": "Open and closed vowels",
+        "body": "The vowels e and o each have an open and a closed quality, and the difference can change meaning: pesca /ˈpɛska/ (peach) versus pesca /ˈpeska/ (fishing). Dictionaries mark the quality; in everyday speech the contrast varies by region, so aim for clear, consistent vowels.",
+        "examples": [
+          "pesca /ˈpɛska/ — peach",
+          "botte /ˈbɔtte/ — barrel",
+          "bene /ˈbɛne/ — well"
+        ]
+      },
+      {
+        "title": "Double consonants",
+        "body": "Double consonants are held noticeably longer than single ones, and the preceding vowel is short. The contrast matters: pala (shovel) vs palla (ball), note (notes) vs notte (night). Practise by pausing slightly on the double letter.",
+        "examples": [
+          "palla /ˈpal.la/ — ball",
+          "notte /ˈnɔt.te/ — night",
+          "caffè /kafˈfɛ/ — coffee"
+        ]
+      },
+      {
+        "title": "Stress",
+        "body": "Most words are stressed on the second-to-last syllable: ca-SA, a-MI-co. Words stressed on the final vowel write an accent: città, perché. Some words are stressed earlier, such as TE-le-fo-no, and dictionaries mark this.",
+        "examples": [
+          "casa /ˈka.sa/ — house",
+          "città /tʃitˈta/ — city",
+          "telefono /teˈlɛ.fo.no/ — telephone"
+        ]
+      },
+      {
+        "title": "Elision",
+        "body": "A final unstressed vowel often drops before a word beginning with a vowel, written with an apostrophe: la + acqua becomes l'acqua, di + Italia becomes d'Italia. Articles and short prepositions elide most often; the result is pronounced as one smooth unit.",
+        "examples": [
+          "l'amico — the friend",
+          "d'accordo — agreed / OK",
+          "quest'anno — this year"
+        ]
+      }
+    ]
+  },
+  "speaking": [
+    {
+      "id": "it-s01",
+      "title": "At the market",
+      "level": "A1",
+      "scenario": "You are buying fruit and bread at a market stall. Greet the seller, ask for two items and their price, and say thank you.",
+      "prompts": [
+        "Greet the seller and say what you would like.",
+        "Ask how much the apples cost.",
+        "Say goodbye politely."
+      ],
+      "checklist": [
+        "Used vorrei for a polite request",
+        "Named at least two foods",
+        "Asked a price question with quanto"
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-s02",
+      "title": "Describing a past weekend",
+      "level": "A2",
+      "scenario": "Tell a friend what you did last weekend: where you went, who you were with, and one thing you enjoyed.",
+      "prompts": [
+        "Say where you went on Saturday.",
+        "Describe the weather and the place.",
+        "Say what you liked most and why."
+      ],
+      "checklist": [
+        "Used passato prossimo for completed events",
+        "Used imperfetto for background or weather",
+        "Connected ideas with prima, poi, infine"
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "writing": [
+    {
+      "id": "it-w01",
+      "title": "A short message to a friend",
+      "level": "A1",
+      "task": "Write 40-60 words inviting a friend to your home this weekend. Say the day, the time, and one activity you will do together.",
+      "checklist": [
+        "Greeting and invitation included",
+        "Day and time stated",
+        "One activity mentioned",
+        "Polite closing"
+      ],
+      "modelOutline": "Greeting, invitation, day/time, activity, closing",
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "it-w02",
+      "title": "An email about a trip",
+      "level": "A2",
+      "task": "Write 80-100 words to a friend about a recent trip: where you went, how you travelled, what you saw, and whether you recommend it.",
+      "checklist": [
+        "Past tenses used for events",
+        "Transport and place named",
+        "One opinion with perché",
+        "Clear paragraphs"
+      ],
+      "modelOutline": "Opening, journey, what you saw, opinion, closing",
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "exam": {
+    "title": "Italian practice set 1",
+    "note": "Unofficial original practice. Not an official test.",
+    "minutes": 10,
+    "questions": [
+      {
+        "q": "« Casa » means…",
+        "options": [
+          "school",
+          "house",
+          "market",
+          "garden"
+        ],
+        "answer": 1,
+        "explanation": "casa = house.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Choose the correct article: ___ studente è in ritardo.",
+        "options": [
+          "il",
+          "lo",
+          "la",
+          "i"
+        ],
+        "answer": 1,
+        "explanation": "Before s + consonant, use lo.",
+        "skill": "grammar"
+      },
+      {
+        "q": "« Ho vent'anni » means…",
+        "options": [
+          "I am twenty years old",
+          "I have twenty brothers",
+          "I am twenty minutes late",
+          "I have twenty euros"
+        ],
+        "answer": 0,
+        "explanation": "Italian uses avere for age.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Which word means 'often'?",
+        "options": [
+          "lentamente",
+          "spesso",
+          "precedentemente",
+          "tuttavia"
+        ],
+        "answer": 1,
+        "explanation": "spesso = often.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Complete: Lei ___ arrivata alle otto.",
+        "options": [
+          "ha",
+          "è",
+          "hanno",
+          "sono"
+        ],
+        "answer": 1,
+        "explanation": "arrivare takes essere, with feminine agreement.",
+        "skill": "grammar"
+      },
+      {
+        "q": "« Tuttavia » is closest in meaning to…",
+        "options": [
+          "because",
+          "however",
+          "finally",
+          "instead"
+        ],
+        "answer": 1,
+        "explanation": "tuttavia introduces a contrast.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Complete: Andiamo ___ stazione a piedi.",
+        "options": [
+          "a la",
+          "alla",
+          "della",
+          "nella"
+        ],
+        "answer": 1,
+        "explanation": "a + la merges into alla.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Read: « Domani fa bel tempo, ma domenica piove. » When will it rain?",
+        "options": [
+          "Tomorrow",
+          "Sunday",
+          "Monday",
+          "Never"
+        ],
+        "answer": 1,
+        "explanation": "Rain is forecast for domenica (Sunday).",
+        "skill": "reading"
+      },
+      {
+        "q": "Read: « Marco impiega venti minuti in bicicletta e quaranta in autobus. » What is faster for Marco?",
+        "options": [
+          "The bus",
+          "Cycling",
+          "Walking",
+          "The train"
+        ],
+        "answer": 1,
+        "explanation": "Twenty minutes by bike beats forty by bus.",
+        "skill": "reading"
+      },
+      {
+        "q": "Complete: Penso che lui ___ stanco.",
+        "options": [
+          "è",
+          "sia",
+          "essere",
+          "sarà"
+        ],
+        "answer": 1,
+        "explanation": "penso che takes the congiuntivo: sia.",
+        "skill": "grammar"
+      }
+    ]
+  }
+}

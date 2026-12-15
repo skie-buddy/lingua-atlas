@@ -1,0 +1,1957 @@
+{
+  "language": "de",
+  "name": "German",
+  "nativeName": "Deutsch",
+  "framework": "CEFR",
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "examName": "Goethe-style practice (unofficial)",
+  "vocab": [
+    {
+      "id": "de-v001",
+      "headword": "Haus",
+      "reading": "",
+      "transcription": "/haʊs/",
+      "gloss": "house",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "Das Haus steht neben einem kleinen Garten.",
+        "en": "The house stands next to a small garden."
+      },
+      "meta": {
+        "article": "das",
+        "gender": "n",
+        "plural": "Häuser"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v002",
+      "headword": "Wasser",
+      "reading": "",
+      "transcription": "/ˈvasɐ/",
+      "gloss": "water",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "food and drink",
+      "example": {
+        "target": "Ich trinke jeden Morgen ein Glas Wasser.",
+        "en": "I drink a glass of water every morning."
+      },
+      "meta": {
+        "article": "das",
+        "gender": "n",
+        "plural": "Wasser"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v003",
+      "headword": "Freund",
+      "reading": "",
+      "transcription": "/fʁɔʏnt/",
+      "gloss": "friend (male)",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "people",
+      "example": {
+        "target": "Mein Freund wohnt in derselben Straße.",
+        "en": "My friend lives on the same street."
+      },
+      "meta": {
+        "article": "der",
+        "gender": "m",
+        "plural": "Freunde",
+        "feminine": "Freundin"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v004",
+      "headword": "Stadt",
+      "reading": "",
+      "transcription": "/ʃtat/",
+      "gloss": "city",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "places",
+      "example": {
+        "target": "Die Stadt ist am Abend sehr ruhig.",
+        "en": "The city is very quiet in the evening."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Städte"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v005",
+      "headword": "essen",
+      "reading": "",
+      "transcription": "/ˈɛsn̩/",
+      "gloss": "to eat",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "food and drink",
+      "example": {
+        "target": "Wir essen heute zusammen zu Hause.",
+        "en": "We are eating together at home today."
+      },
+      "meta": {
+        "auxiliary": "haben",
+        "participle": "gegessen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v006",
+      "headword": "gehen",
+      "reading": "",
+      "transcription": "/ˈɡeːən/",
+      "gloss": "to go / walk",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "Sie geht jeden Tag zu Fuß zur Arbeit.",
+        "en": "She walks to work every day."
+      },
+      "meta": {
+        "auxiliary": "sein",
+        "participle": "gegangen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v007",
+      "headword": "groß",
+      "reading": "",
+      "transcription": "/ɡʁoːs/",
+      "gloss": "big / tall",
+      "pos": "adjective",
+      "level": "A1",
+      "topic": "descriptions",
+      "example": {
+        "target": "Der Baum im Park ist sehr groß.",
+        "en": "The tree in the park is very big."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v008",
+      "headword": "heute",
+      "reading": "",
+      "transcription": "/ˈhɔʏtə/",
+      "gloss": "today",
+      "pos": "adverb",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "Heute habe ich viel Zeit für meine Familie.",
+        "en": "Today I have a lot of time for my family."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v009",
+      "headword": "Morgen",
+      "reading": "",
+      "transcription": "/ˈmɔʁɡn̩/",
+      "gloss": "morning",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "Am Morgen trinke ich gern Tee.",
+        "en": "In the morning I like to drink tea."
+      },
+      "meta": {
+        "article": "der",
+        "gender": "m",
+        "plural": "Morgen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v010",
+      "headword": "Zeit",
+      "reading": "",
+      "transcription": "/tsaɪt/",
+      "gloss": "time",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "Hast du am Wochenende Zeit für einen Spaziergang?",
+        "en": "Do you have time for a walk at the weekend?"
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Zeiten"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v011",
+      "headword": "Schule",
+      "reading": "",
+      "transcription": "/ˈʃuːlə/",
+      "gloss": "school",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "education",
+      "example": {
+        "target": "Die Kinder lernen in der Schule neue Wörter.",
+        "en": "The children learn new words at school."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Schulen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v012",
+      "headword": "Arbeit",
+      "reading": "",
+      "transcription": "/ˈaʁbaɪt/",
+      "gloss": "work / job",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "work",
+      "example": {
+        "target": "Meine Arbeit beginnt um acht Uhr.",
+        "en": "My work begins at eight o'clock."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Arbeiten"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v013",
+      "headword": "kaufen",
+      "reading": "",
+      "transcription": "/ˈkaʊfn̩/",
+      "gloss": "to buy",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "shopping",
+      "example": {
+        "target": "Er kauft Brot und Käse auf dem Markt.",
+        "en": "He buys bread and cheese at the market."
+      },
+      "meta": {
+        "auxiliary": "haben",
+        "participle": "gekauft"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v014",
+      "headword": "sprechen",
+      "reading": "",
+      "transcription": "/ˈʃpʁɛçn̩/",
+      "gloss": "to speak",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "communication",
+      "example": {
+        "target": "Sie spricht langsam und deutlich.",
+        "en": "She speaks slowly and clearly."
+      },
+      "meta": {
+        "auxiliary": "haben",
+        "participle": "gesprochen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v015",
+      "headword": "klein",
+      "reading": "",
+      "transcription": "/klaɪn/",
+      "gloss": "small",
+      "pos": "adjective",
+      "level": "A1",
+      "topic": "descriptions",
+      "example": {
+        "target": "Unser Zimmer ist klein, aber hell.",
+        "en": "Our room is small but bright."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v016",
+      "headword": "Straße",
+      "reading": "",
+      "transcription": "/ˈʃtʁaːsə/",
+      "gloss": "street",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "places",
+      "example": {
+        "target": "Diese Straße führt direkt zum Bahnhof.",
+        "en": "This street leads straight to the station."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Straßen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v017",
+      "headword": "Kind",
+      "reading": "",
+      "transcription": "/kɪnt/",
+      "gloss": "child",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "people",
+      "example": {
+        "target": "Das Kind spielt mit einem roten Ball.",
+        "en": "The child is playing with a red ball."
+      },
+      "meta": {
+        "article": "das",
+        "gender": "n",
+        "plural": "Kinder"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v018",
+      "headword": "danke",
+      "reading": "",
+      "transcription": "/ˈdaŋkə/",
+      "gloss": "thank you",
+      "pos": "expression",
+      "level": "A1",
+      "topic": "communication",
+      "example": {
+        "target": "Danke für deine Hilfe gestern.",
+        "en": "Thank you for your help yesterday."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v019",
+      "headword": "Reise",
+      "reading": "",
+      "transcription": "/ˈʁaɪzə/",
+      "gloss": "journey / trip",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "Unsere Reise beginnt am Freitagmorgen.",
+        "en": "Our trip begins on Friday morning."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Reisen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v020",
+      "headword": "Wetter",
+      "reading": "",
+      "transcription": "/ˈvɛtɐ/",
+      "gloss": "weather",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "nature",
+      "example": {
+        "target": "Das Wetter wird morgen sonnig und warm.",
+        "en": "The weather will be sunny and warm tomorrow."
+      },
+      "meta": {
+        "article": "das",
+        "gender": "n",
+        "plural": "Wetter"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v021",
+      "headword": "Gesundheit",
+      "reading": "",
+      "transcription": "/ɡəˈzʊnthaɪt/",
+      "gloss": "health",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "health",
+      "example": {
+        "target": "Regelmäßiger Schlaf ist gut für die Gesundheit.",
+        "en": "Regular sleep is good for your health."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "—"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v022",
+      "headword": "entscheiden",
+      "reading": "",
+      "transcription": "/ɛntˈʃaɪdn̩/",
+      "gloss": "to decide",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "Wir müssen uns heute für einen Termin entscheiden.",
+        "en": "We have to decide on a date today."
+      },
+      "meta": {
+        "auxiliary": "haben",
+        "participle": "entschieden"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v023",
+      "headword": "versuchen",
+      "reading": "",
+      "transcription": "/fɛɐˈzuːxn̩/",
+      "gloss": "to try",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "Ich versuche, jeden Tag zehn Minuten zu lesen.",
+        "en": "I try to read for ten minutes every day."
+      },
+      "meta": {
+        "auxiliary": "haben",
+        "participle": "versucht"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v024",
+      "headword": "wichtig",
+      "reading": "",
+      "transcription": "/ˈvɪçtɪç/",
+      "gloss": "important",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "descriptions",
+      "example": {
+        "target": "Es ist wichtig, die Regeln vorher zu lesen.",
+        "en": "It is important to read the rules beforehand."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v025",
+      "headword": "vielleicht",
+      "reading": "",
+      "transcription": "/fiˈlaɪçt/",
+      "gloss": "perhaps",
+      "pos": "adverb",
+      "level": "A2",
+      "topic": "communication",
+      "example": {
+        "target": "Vielleicht kommen wir am Sonntag zu Besuch.",
+        "en": "Perhaps we will come to visit on Sunday."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v026",
+      "headword": "Bahnhof",
+      "reading": "",
+      "transcription": "/ˈbaːnhoːf/",
+      "gloss": "train station",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "Der Bahnhof liegt nur fünf Minuten von hier.",
+        "en": "The station is only five minutes from here."
+      },
+      "meta": {
+        "article": "der",
+        "gender": "m",
+        "plural": "Bahnhöfe"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v027",
+      "headword": "Rechnung",
+      "reading": "",
+      "transcription": "/ˈʁɛçnʊŋ/",
+      "gloss": "bill / invoice",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "money",
+      "example": {
+        "target": "Können wir bitte die Rechnung haben?",
+        "en": "Can we have the bill, please?"
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Rechnungen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v028",
+      "headword": "Umwelt",
+      "reading": "",
+      "transcription": "/ˈʊmvɛlt/",
+      "gloss": "environment",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "nature",
+      "example": {
+        "target": "Weniger Plastik hilft der Umwelt.",
+        "en": "Less plastic helps the environment."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Umwelten"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v029",
+      "headword": "ankommen",
+      "reading": "",
+      "transcription": "/ˈankɔmən/",
+      "gloss": "to arrive",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "Der Zug kommt um neun Uhr an.",
+        "en": "The train arrives at nine o'clock."
+      },
+      "meta": {
+        "auxiliary": "sein",
+        "participle": "angekommen",
+        "separable": true
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v030",
+      "headword": "einladen",
+      "reading": "",
+      "transcription": "/ˈaɪnlaːdn̩/",
+      "gloss": "to invite",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "people",
+      "example": {
+        "target": "Sie lädt ihre Nachbarn zum Essen ein.",
+        "en": "She invites her neighbours to dinner."
+      },
+      "meta": {
+        "auxiliary": "haben",
+        "participle": "eingeladen",
+        "separable": true
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v031",
+      "headword": "müde",
+      "reading": "",
+      "transcription": "/ˈmyːdə/",
+      "gloss": "tired",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "health",
+      "example": {
+        "target": "Nach der langen Fahrt war ich sehr müde.",
+        "en": "After the long journey I was very tired."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v032",
+      "headword": "Termin",
+      "reading": "",
+      "transcription": "/tɛʁˈmiːn/",
+      "gloss": "appointment",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "Mein Termin beim Arzt ist am Dienstag.",
+        "en": "My doctor's appointment is on Tuesday."
+      },
+      "meta": {
+        "article": "der",
+        "gender": "m",
+        "plural": "Termine"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v033",
+      "headword": "Erfahrung",
+      "reading": "",
+      "transcription": "/ɛɐˈfaːʁʊŋ/",
+      "gloss": "experience",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "work",
+      "example": {
+        "target": "Sie hat viel Erfahrung mit neuen Teams.",
+        "en": "She has a lot of experience with new teams."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Erfahrungen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v034",
+      "headword": "Verantwortung",
+      "reading": "",
+      "transcription": "/fɛɐˈʔantvɔʁtʊŋ/",
+      "gloss": "responsibility",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "Jeder trägt Verantwortung für seine Entscheidungen.",
+        "en": "Everyone bears responsibility for their decisions."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Verantwortungen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v035",
+      "headword": "Entwicklung",
+      "reading": "",
+      "transcription": "/ɛntˈvɪklʊŋ/",
+      "gloss": "development",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "Die Entwicklung der Stadt geht schnell voran.",
+        "en": "The development of the city is progressing quickly."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Entwicklungen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v036",
+      "headword": "allerdings",
+      "reading": "",
+      "transcription": "/ˈalɐdɪŋs/",
+      "gloss": "however / admittedly",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "communication",
+      "example": {
+        "target": "Das Angebot ist gut, allerdings nur bis Freitag.",
+        "en": "The offer is good, however only until Friday."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v037",
+      "headword": "vermeiden",
+      "reading": "",
+      "transcription": "/fɛɐˈmaɪdn̩/",
+      "gloss": "to avoid",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "daily life",
+      "example": {
+        "target": "Wir wollen unnötige Kosten vermeiden.",
+        "en": "We want to avoid unnecessary costs."
+      },
+      "meta": {
+        "auxiliary": "haben",
+        "participle": "vermieden"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v038",
+      "headword": "berücksichtigen",
+      "reading": "",
+      "transcription": "/bəˈʁʏkzɪçtɪɡn̩/",
+      "gloss": "to take into account",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "work",
+      "example": {
+        "target": "Bitte berücksichtigen Sie die Meinung aller Beteiligten.",
+        "en": "Please take everyone's opinion into account."
+      },
+      "meta": {
+        "auxiliary": "haben",
+        "participle": "berücksichtigt"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v039",
+      "headword": "Voraussetzung",
+      "reading": "",
+      "transcription": "/foˈʁaʊszɛtsʊŋ/",
+      "gloss": "prerequisite / condition",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "education",
+      "example": {
+        "target": "Gute Sprachkenntnisse sind eine wichtige Voraussetzung.",
+        "en": "Good language skills are an important prerequisite."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Voraussetzungen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v040",
+      "headword": "zuverlässig",
+      "reading": "",
+      "transcription": "/ˈtsuːfɛɐlɛsɪç/",
+      "gloss": "reliable",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "people",
+      "example": {
+        "target": "Er ist zuverlässig und antwortet immer schnell.",
+        "en": "He is reliable and always replies quickly."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v041",
+      "headword": "Zusammenhang",
+      "reading": "",
+      "transcription": "/tsuˈzamənhaŋ/",
+      "gloss": "connection / context",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "ideas",
+      "example": {
+        "target": "In diesem Zusammenhang ist ein Beispiel hilfreich.",
+        "en": "In this context an example is helpful."
+      },
+      "meta": {
+        "article": "der",
+        "gender": "m",
+        "plural": "Zusammenhänge"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v042",
+      "headword": "dagegen",
+      "reading": "",
+      "transcription": "/daˈɡeːɡn̩/",
+      "gloss": "on the other hand / against it",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "communication",
+      "example": {
+        "target": "Ich bin nicht dagegen, aber ich habe Fragen.",
+        "en": "I am not against it, but I have questions."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v043",
+      "headword": "feststellen",
+      "reading": "",
+      "transcription": "/ˈfɛstʃtɛlən/",
+      "gloss": "to notice / establish",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "ideas",
+      "example": {
+        "target": "Sie stellte fest, dass ein Dokument fehlte.",
+        "en": "She noticed that a document was missing."
+      },
+      "meta": {
+        "auxiliary": "haben",
+        "participle": "festgestellt",
+        "separable": true
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v044",
+      "headword": "Meinung",
+      "reading": "",
+      "transcription": "/ˈmaɪnʊŋ/",
+      "gloss": "opinion",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "communication",
+      "example": {
+        "target": "Meiner Meinung nach sollten wir früher beginnen.",
+        "en": "In my opinion we should begin earlier."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Meinungen"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-v045",
+      "headword": "Zukunft",
+      "reading": "",
+      "transcription": "/ˈtsuːkʊnft/",
+      "gloss": "future",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "Wir planen heute für eine bessere Zukunft.",
+        "en": "We are planning today for a better future."
+      },
+      "meta": {
+        "article": "die",
+        "gender": "f",
+        "plural": "Zukünfte"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "de-g01",
+      "title": "Articles and gender (der / die / das)",
+      "level": "A1",
+      "category": "nouns",
+      "form": "der (m) · die (f) · das (n); plural die",
+      "explanation": "Every German noun has a grammatical gender, and the article shows it: der for masculine, die for feminine and das for neuter nouns. Gender is not always logical, so learn each noun together with its article. In the plural, all nouns take die.",
+      "examples": [
+        {
+          "target": "Der Freund wartet vor dem Haus.",
+          "en": "The friend is waiting in front of the house.",
+          "note": "Freund is masculine: der Freund."
+        },
+        {
+          "target": "Die Stadt ist heute ruhig.",
+          "en": "The city is quiet today.",
+          "note": "Stadt is feminine: die Stadt."
+        },
+        {
+          "target": "Das Kind spielt im Garten.",
+          "en": "The child is playing in the garden.",
+          "note": "Kind is neuter: das Kind."
+        }
+      ],
+      "commonErrors": [
+        "Guessing the article from meaning alone — always learn noun + article together.",
+        "Using der/die/das in the plural; the plural article is always die."
+      ],
+      "exercise": {
+        "question": "Which article goes with 'Schule' (school)?",
+        "options": [
+          "der Schule",
+          "die Schule",
+          "das Schule",
+          "den Schule"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Schule is not masculine.",
+          "Correct: Schule is feminine, so die Schule.",
+          "Schule is not neuter.",
+          "Den is an accusative/dative form, not the nominative article."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-g02",
+      "title": "The accusative case",
+      "level": "A1",
+      "category": "cases",
+      "form": "masculine der → den; die/das unchanged",
+      "explanation": "The accusative marks the direct object — the person or thing directly affected by the verb. Only masculine articles change: der becomes den and ein becomes einen. Feminine, neuter and plural articles stay the same as in the nominative.",
+      "examples": [
+        {
+          "target": "Ich sehe den Freund im Park.",
+          "en": "I see the friend in the park.",
+          "note": "Masculine object: der → den."
+        },
+        {
+          "target": "Sie kauft die Zeitung.",
+          "en": "She buys the newspaper.",
+          "note": "Feminine article stays die."
+        },
+        {
+          "target": "Wir besuchen das Museum.",
+          "en": "We visit the museum.",
+          "note": "Neuter article stays das."
+        }
+      ],
+      "commonErrors": [
+        "Forgetting den for masculine objects: 'Ich sehe der Mann' is wrong.",
+        "Changing feminine or neuter articles in the accusative — they do not change."
+      ],
+      "exercise": {
+        "question": "Complete: 'Er liest ___ Brief.' (der Brief = the letter)",
+        "options": [
+          "der",
+          "die",
+          "den",
+          "das"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Der is nominative; the letter is the object here.",
+          "Brief is masculine, not feminine.",
+          "Correct: masculine accusative is den.",
+          "Brief is not neuter."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-g03",
+      "title": "The dative case",
+      "level": "A2",
+      "category": "cases",
+      "form": "der/das → dem · die → der · plural → den (+ -n on noun)",
+      "explanation": "The dative marks the indirect object — the person who receives something or benefits. Articles change to dem (masculine/neuter), der (feminine) and den in the plural, where the noun usually adds -n. Many common prepositions, such as mit, bei, von and zu, always take the dative.",
+      "examples": [
+        {
+          "target": "Ich gebe dem Kind ein Buch.",
+          "en": "I give the child a book.",
+          "note": "Neuter dative: das → dem."
+        },
+        {
+          "target": "Sie fährt mit dem Zug.",
+          "en": "She travels by train.",
+          "note": "Mit always takes the dative."
+        },
+        {
+          "target": "Wir helfen den Nachbarn.",
+          "en": "We help the neighbours.",
+          "note": "Plural dative den, noun adds -n."
+        }
+      ],
+      "commonErrors": [
+        "Using accusative after mit/bei/von/zu — these prepositions always need dative.",
+        "Forgetting the extra -n on plural nouns in the dative."
+      ],
+      "exercise": {
+        "question": "Complete: 'Sie spricht mit ___ Lehrerin.' (die Lehrerin)",
+        "options": [
+          "die",
+          "der",
+          "den",
+          "das"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Die is nominative/accusative; mit needs dative.",
+          "Correct: feminine dative is der.",
+          "Den is masculine accusative or plural dative.",
+          "Lehrerin is feminine, not neuter."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-g04",
+      "title": "Separable verbs",
+      "level": "A2",
+      "category": "verbs",
+      "form": "prefix moves to the end: Er kommt um neun an.",
+      "explanation": "Some German verbs have a separable prefix such as an-, ein- or auf-. In a main clause the verb stem is conjugated in second position and the prefix goes to the end of the sentence. In the Perfekt, ge- sits between prefix and stem: angekommen, eingeladen.",
+      "examples": [
+        {
+          "target": "Der Zug kommt um neun Uhr an.",
+          "en": "The train arrives at nine o'clock.",
+          "note": "Ankommen splits: kommt … an."
+        },
+        {
+          "target": "Sie lädt uns zum Essen ein.",
+          "en": "She invites us to dinner.",
+          "note": "Einladen splits: lädt … ein."
+        },
+        {
+          "target": "Ich stehe jeden Tag um sechs auf.",
+          "en": "I get up at six every day.",
+          "note": "Aufstehen splits: stehe … auf."
+        }
+      ],
+      "commonErrors": [
+        "Leaving the prefix attached in a main clause: 'Er ankommt um neun' is wrong.",
+        "Forgetting the prefix at the end, which can change the meaning."
+      ],
+      "exercise": {
+        "question": "Which sentence is correct?",
+        "options": [
+          "Er aufsteht um sechs.",
+          "Er steht um sechs auf.",
+          "Er steht auf um sechs Uhr jeden.",
+          "Auf er steht um sechs."
+        ],
+        "answer": 1,
+        "explanations": [
+          "The prefix must separate and go to the end.",
+          "Correct: stem in second position, auf at the end.",
+          "Auf must be the last word here.",
+          "The conjugated verb must be in second position."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-g05",
+      "title": "The Perfekt (spoken past)",
+      "level": "A2",
+      "category": "verbs",
+      "form": "haben/sein (present) + past participle at the end",
+      "explanation": "The Perfekt is the usual past tense in spoken German. It combines a present-tense form of haben or sein with a past participle at the end of the clause. Most verbs take haben; verbs of movement or change of state, such as gehen and ankommen, take sein.",
+      "examples": [
+        {
+          "target": "Ich habe gestern ein Buch gelesen.",
+          "en": "I read a book yesterday.",
+          "note": "Lesen takes haben; participle gelesen."
+        },
+        {
+          "target": "Wir sind nach Berlin gefahren.",
+          "en": "We travelled to Berlin.",
+          "note": "Movement verb fahren takes sein."
+        },
+        {
+          "target": "Sie hat ihre Freunde eingeladen.",
+          "en": "She invited her friends.",
+          "note": "Separable verb: eingeladen."
+        }
+      ],
+      "commonErrors": [
+        "Putting the participle right after haben instead of at the end.",
+        "Using haben with movement verbs like gehen, fahren, ankommen — these take sein."
+      ],
+      "exercise": {
+        "question": "Complete: 'Gestern ___ ich zu Hause geblieben.' (bleiben = to stay)",
+        "options": [
+          "habe",
+          "bin",
+          "ist",
+          "haben"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Bleiben takes sein, not haben.",
+          "Correct: ich bin … geblieben.",
+          "Ist is the er/sie/es form, not ich.",
+          "Bleiben takes sein, and the form would not fit ich."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-g06",
+      "title": "Subordinate clauses with weil and dass",
+      "level": "B1",
+      "category": "sentence structure",
+      "form": "weil/dass + … + conjugated verb at the end",
+      "explanation": "Weil (because) and dass (that) introduce subordinate clauses, and in these clauses the conjugated verb moves to the very end. The main clause keeps its normal word order, and a comma separates the two clauses. This verb-final pattern is one of the most important habits in German.",
+      "examples": [
+        {
+          "target": "Ich bleibe zu Hause, weil ich müde bin.",
+          "en": "I am staying at home because I am tired.",
+          "note": "Bin goes to the end after weil."
+        },
+        {
+          "target": "Er sagt, dass er morgen kommt.",
+          "en": "He says that he is coming tomorrow.",
+          "note": "Kommt goes to the end after dass."
+        },
+        {
+          "target": "Sie lernt Deutsch, weil sie in Berlin arbeiten möchte.",
+          "en": "She is learning German because she would like to work in Berlin.",
+          "note": "The modal möchte is last."
+        }
+      ],
+      "commonErrors": [
+        "Keeping main-clause word order after weil/dass: 'weil ich bin müde' is wrong.",
+        "Forgetting the comma before weil/dass."
+      ],
+      "exercise": {
+        "question": "Which sentence is correct?",
+        "options": [
+          "Ich lerne, weil ich möchte reisen.",
+          "Ich lerne, weil ich reisen möchte.",
+          "Ich lerne weil, ich reisen möchte.",
+          "Weil ich möchte reisen, ich lerne."
+        ],
+        "answer": 1,
+        "explanations": [
+          "After weil the conjugated verb möchte must be last.",
+          "Correct: möchte is at the end of the weil-clause.",
+          "The comma comes before weil, not after it.",
+          "Both word orders are wrong here."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-g07",
+      "title": "Adjective endings: an introduction",
+      "level": "B1",
+      "category": "adjectives",
+      "form": "after der/die/das: mostly -e (nom.) / -en (acc. masc., dat., plural)",
+      "explanation": "When an adjective stands before a noun, it takes an ending that depends on gender, case and the article before it. After a definite article the pattern is friendly: -e in most nominative and feminine/neuter accusative forms, and -en for masculine accusative, all dative and all plural forms. Learn the -e/-en contrast first and add the ein-pattern later.",
+      "examples": [
+        {
+          "target": "Der kleine Hund schläft.",
+          "en": "The small dog is sleeping.",
+          "note": "Masculine nominative after der: -e."
+        },
+        {
+          "target": "Ich sehe den kleinen Hund.",
+          "en": "I see the small dog.",
+          "note": "Masculine accusative after den: -en."
+        },
+        {
+          "target": "Mit dem kleinen Hund gehen wir spazieren.",
+          "en": "We go for a walk with the small dog.",
+          "note": "Dative after dem: -en."
+        }
+      ],
+      "commonErrors": [
+        "Leaving the adjective without an ending before a noun: 'der klein Hund' is wrong.",
+        "Using -e everywhere; masculine accusative, dative and plural need -en after definite articles."
+      ],
+      "exercise": {
+        "question": "Complete: 'Das ist die ___ Straße.' (klein = small)",
+        "options": [
+          "klein",
+          "kleine",
+          "kleinen",
+          "kleiner"
+        ],
+        "answer": 1,
+        "explanations": [
+          "An adjective before a noun needs an ending.",
+          "Correct: feminine nominative after die takes -e.",
+          "-en is used in dative/plural and masculine accusative.",
+          "Kleiner is a comparative or masculine nominative form after ein/kein."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "readings": [
+    {
+      "id": "de-r01",
+      "title": "Ein Morgen in der Stadt",
+      "level": "A1",
+      "topic": "daily life",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "target": "Anna steht um sieben Uhr auf. Sie trinkt einen Tee und isst ein kleines Frühstück. Dann geht sie zu Fuß zur Arbeit.",
+          "en": "Anna gets up at seven o'clock. She drinks a tea and eats a small breakfast. Then she walks to work."
+        },
+        {
+          "target": "Die Straße ist noch ruhig. Ein Kind fährt mit dem Fahrrad zur Schule, und ein alter Mann kauft Brot auf dem Markt.",
+          "en": "The street is still quiet. A child rides a bicycle to school, and an old man buys bread at the market."
+        },
+        {
+          "target": "Anna lächelt. Sie mag ihre Stadt am Morgen, weil alles langsam und freundlich ist.",
+          "en": "Anna smiles. She likes her city in the morning because everything is slow and friendly."
+        }
+      ],
+      "glossary": {
+        "aufstehen": "to get up",
+        "zu Fuß": "on foot",
+        "ruhig": "quiet",
+        "lächeln": "to smile"
+      },
+      "questions": [
+        {
+          "q": "Um wie viel Uhr steht Anna auf?",
+          "options": [
+            "Um sechs Uhr",
+            "Um sieben Uhr",
+            "Um acht Uhr",
+            "Um neun Uhr"
+          ],
+          "answer": 1,
+          "explanation": "The first sentence says she gets up at seven."
+        },
+        {
+          "q": "Wie geht Anna zur Arbeit?",
+          "options": [
+            "Mit dem Bus",
+            "Mit dem Fahrrad",
+            "Zu Fuß",
+            "Mit dem Zug"
+          ],
+          "answer": 2,
+          "explanation": "She walks: 'Sie geht zu Fuß zur Arbeit.'"
+        },
+        {
+          "q": "Warum mag Anna ihre Stadt am Morgen?",
+          "options": [
+            "Weil sie groß ist",
+            "Weil alles langsam und freundlich ist",
+            "Weil es viele Autos gibt",
+            "Weil der Markt geschlossen ist"
+          ],
+          "answer": 1,
+          "explanation": "The last sentence gives this reason with weil."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "de-r02",
+      "title": "Ein Wochenende am See",
+      "level": "A2",
+      "topic": "travel",
+      "minutes": 4,
+      "paragraphs": [
+        {
+          "target": "Letztes Wochenende sind Jonas und Mia an einen See gefahren. Das Wetter war sonnig, und sie haben ein kleines Zimmer in einem Hotel am Wasser gefunden.",
+          "en": "Last weekend Jonas and Mia travelled to a lake. The weather was sunny, and they found a small room in a hotel by the water."
+        },
+        {
+          "target": "Am Samstag haben sie Fahrräder gemietet und sind um den See gefahren. Unterwegs haben sie in einem Dorf zu Mittag gegessen und viele Fotos gemacht.",
+          "en": "On Saturday they rented bicycles and rode around the lake. On the way they had lunch in a village and took many photos."
+        },
+        {
+          "target": "Am Abend waren sie müde, aber glücklich. Mia sagte: 'Diese Reise war kurz, aber wir haben viel erlebt.' Nächstes Jahr wollen sie wiederkommen.",
+          "en": "In the evening they were tired but happy. Mia said: 'This trip was short, but we experienced a lot.' Next year they want to come back."
+        }
+      ],
+      "glossary": {
+        "See": "lake",
+        "mieten": "to rent",
+        "unterwegs": "on the way",
+        "erleben": "to experience",
+        "wiederkommen": "to come back"
+      },
+      "questions": [
+        {
+          "q": "Wie war das Wetter am Wochenende?",
+          "options": [
+            "Regnerisch und kalt",
+            "Sonnig",
+            "Windig und grau",
+            "Es hat geschneit"
+          ],
+          "answer": 1,
+          "explanation": "The text says the weather was sunny."
+        },
+        {
+          "q": "Was haben Jonas und Mia am Samstag gemacht?",
+          "options": [
+            "Sie sind geschwommen",
+            "Sie sind mit Fahrrädern um den See gefahren",
+            "Sie haben im Hotel geschlafen",
+            "Sie sind in die Stadt gefahren"
+          ],
+          "answer": 1,
+          "explanation": "They rented bicycles and rode around the lake."
+        },
+        {
+          "q": "Was wollen sie nächstes Jahr tun?",
+          "options": [
+            "Ein Hotel kaufen",
+            "Wiederkommen",
+            "Zu Hause bleiben",
+            "Ans Meer fahren"
+          ],
+          "answer": 1,
+          "explanation": "Mia says they want to come back next year."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "characters": {
+    "title": "Alphabet & sounds",
+    "intro": "German uses the Latin alphabet plus three umlaut vowels (ä, ö, ü) and the sharp s (ß). Several letter combinations have fixed sounds, so spelling is a fairly reliable guide to pronunciation.",
+    "groups": [
+      {
+        "title": "Special letters",
+        "items": [
+          {
+            "char": "ä",
+            "reading": "/ɛː/ or /ɛ/",
+            "meaning": "example: Käse (cheese), Mädchen (girl)"
+          },
+          {
+            "char": "ö",
+            "reading": "/øː/ or /œ/",
+            "meaning": "example: schön (beautiful), zwölf (twelve)"
+          },
+          {
+            "char": "ü",
+            "reading": "/yː/ or /ʏ/",
+            "meaning": "example: Tür (door), fünf (five)"
+          },
+          {
+            "char": "ß",
+            "reading": "/s/",
+            "meaning": "example: Straße (street), groß (big); used after long vowels and diphthongs"
+          }
+        ]
+      },
+      {
+        "title": "Letter combinations",
+        "items": [
+          {
+            "char": "sch",
+            "reading": "/ʃ/",
+            "meaning": "example: Schule (school), Fisch (fish)"
+          },
+          {
+            "char": "ch",
+            "reading": "/ç/ or /x/",
+            "meaning": "example: ich (I) with soft ch; Buch (book) with hard ch"
+          },
+          {
+            "char": "ei",
+            "reading": "/aɪ/",
+            "meaning": "example: Zeit (time), mein (my)"
+          },
+          {
+            "char": "ie",
+            "reading": "/iː/",
+            "meaning": "example: Liebe (love), viel (much)"
+          },
+          {
+            "char": "eu / äu",
+            "reading": "/ɔʏ/",
+            "meaning": "example: heute (today), Häuser (houses)"
+          },
+          {
+            "char": "w",
+            "reading": "/v/",
+            "meaning": "example: Wasser (water), Weg (way)"
+          },
+          {
+            "char": "v",
+            "reading": "/f/ (often)",
+            "meaning": "example: viel (much), Vater (father)"
+          },
+          {
+            "char": "z",
+            "reading": "/ts/",
+            "meaning": "example: Zeit (time), zehn (ten)"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Nouns are always written with a capital letter: der Freund, die Stadt, das Haus.",
+      "When ß cannot be typed, write ss instead: Strasse is understood, though Straße is standard.",
+      "Umlauts can be written ae, oe, ue in a pinch (Maedchen), but ä, ö, ü are preferred."
+    ]
+  },
+  "pronunciation": {
+    "title": "German pronunciation essentials",
+    "points": [
+      {
+        "title": "Long and short vowels",
+        "body": "Vowel length changes meaning. A vowel is usually long before a single consonant or when doubled or followed by h (Staat, Bahn), and short before double consonants (Stadt, Bett).",
+        "examples": [
+          "Staat /ʃtaːt/ (state) vs Stadt /ʃtat/ (city)",
+          "Bahn /baːn/ (railway) vs Bann /ban/ (spell)"
+        ]
+      },
+      {
+        "title": "Final devoicing",
+        "body": "Voiced consonants at the end of a word or syllable are pronounced voiceless: b sounds like p, d like t and g like k. The spelling keeps the voiced letter, so listen for the devoiced sound.",
+        "examples": [
+          "Hund /hʊnt/ (dog)",
+          "Tag /taːk/ (day)",
+          "halb /halp/ (half)"
+        ]
+      },
+      {
+        "title": "The two ch sounds",
+        "body": "After a, o, u and au, ch is a throaty /x/ (Buch, auch). After e, i, ä, ö, ü and consonants, ch is a soft /ç/ made with the tongue high and forward (ich, Milch).",
+        "examples": [
+          "Buch /buːx/ (book)",
+          "ich /ɪç/ (I)",
+          "Milch /mɪlç/ (milk)"
+        ]
+      },
+      {
+        "title": "Word stress",
+        "body": "Stress usually falls on the first syllable of a word, including most separable-prefix verbs (AUFstehen). Inseparable prefixes be-, ge-, er-, ver- are never stressed (beKOMmen, verSTEhen), and many loanwords stress a later syllable (HoTEL, MuSIK).",
+        "examples": [
+          "AUFstehen (to get up)",
+          "verSTEhen (to understand)",
+          "MuSIK (music)"
+        ]
+      }
+    ]
+  },
+  "speaking": [
+    {
+      "id": "de-s01",
+      "title": "Introduce yourself",
+      "level": "A1",
+      "scenario": "You meet a new neighbour in your building. Introduce yourself, say where you come from, what you do, and ask two friendly questions back.",
+      "prompts": [
+        "Say your name, where you live and where you come from.",
+        "Say what you do for work or study, and one thing you like doing.",
+        "Ask your neighbour two questions, for example about their work or hobbies."
+      ],
+      "checklist": [
+        "Used ich heiße / ich komme aus / ich wohne in",
+        "Asked at least two questions with correct word order",
+        "Spoke for about one minute without reading"
+      ]
+    },
+    {
+      "id": "de-s02",
+      "title": "Plan a weekend trip",
+      "level": "A2",
+      "scenario": "You and a friend want to spend a weekend at a lake. Discuss when to leave, how to travel, where to stay and what to do there.",
+      "prompts": [
+        "Suggest a departure time and a means of transport, and say why.",
+        "Talk about the weather and what you want to do at the lake.",
+        "Agree on a plan and say who will book the room."
+      ],
+      "checklist": [
+        "Used weil with the verb at the end at least once",
+        "Used möchten / wollen for wishes and plans",
+        "Reached a clear agreement with times and tasks"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "de-w01",
+      "title": "A short message to a friend",
+      "level": "A1",
+      "task": "Write a short message (40–60 words) inviting a friend to dinner at your home. Say when, what you will cook, and ask if they can come.",
+      "checklist": [
+        "Greeting and closing included",
+        "Day and time stated clearly",
+        "At least one question to your friend",
+        "Checked article and verb position in each sentence"
+      ],
+      "modelOutline": "Hallo …! / invitation with day and time / what you will cook / question: Kannst du kommen? / Liebe Grüße, …"
+    },
+    {
+      "id": "de-w02",
+      "title": "My last trip",
+      "level": "A2",
+      "task": "Write a short text (80–110 words) about a trip you took. Say where you went, how you travelled, what you did, and how you felt.",
+      "checklist": [
+        "Perfekt used for completed events (ich bin gefahren, wir haben … gemacht)",
+        "At least two time expressions (zuerst, dann, am Abend)",
+        "Sein used with movement verbs",
+        "A closing sentence with your opinion"
+      ],
+      "modelOutline": "Where and when / journey there / two or three activities in order / feelings and opinion / would you go again?"
+    }
+  ],
+  "exam": {
+    "title": "German practice set 1",
+    "note": "Unofficial original practice. Not an official test.",
+    "minutes": 10,
+    "questions": [
+      {
+        "q": "Was bedeutet 'die Rechnung'?",
+        "options": [
+          "the journey",
+          "the bill",
+          "the weather",
+          "the appointment"
+        ],
+        "answer": 1,
+        "explanation": "Rechnung is the bill or invoice.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Complete: 'Ich sehe ___ Mann im Park.'",
+        "options": [
+          "der",
+          "den",
+          "die",
+          "das"
+        ],
+        "answer": 1,
+        "explanation": "Masculine accusative: der becomes den.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Welches Wort passt? 'Der Zug kommt um neun Uhr ___.'",
+        "options": [
+          "ein",
+          "auf",
+          "an",
+          "mit"
+        ],
+        "answer": 2,
+        "explanation": "Ankommen splits: kommt … an.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Lesen: 'Anna geht zu Fuß zur Arbeit, weil der Weg kurz ist.' Warum geht Anna zu Fuß?",
+        "options": [
+          "Der Weg ist kurz",
+          "Es regnet",
+          "Sie hat kein Fahrrad",
+          "Die Arbeit ist weit weg"
+        ],
+        "answer": 0,
+        "explanation": "The weil-clause gives the reason: the way is short.",
+        "skill": "reading"
+      },
+      {
+        "q": "Was ist das Gegenteil von 'groß'?",
+        "options": [
+          "schnell",
+          "klein",
+          "laut",
+          "neu"
+        ],
+        "answer": 1,
+        "explanation": "Klein means small, the opposite of groß.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Complete: 'Gestern ___ wir nach Berlin gefahren.'",
+        "options": [
+          "haben",
+          "sind",
+          "ist",
+          "habt"
+        ],
+        "answer": 1,
+        "explanation": "Fahren (movement) takes sein: wir sind gefahren.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Lesen: 'Das Hotel liegt am See. Die Zimmer sind klein, aber hell.' Wie sind die Zimmer?",
+        "options": [
+          "Groß und dunkel",
+          "Klein, aber hell",
+          "Laut und teuer",
+          "Neu und leer"
+        ],
+        "answer": 1,
+        "explanation": "The text describes the rooms as small but bright.",
+        "skill": "reading"
+      },
+      {
+        "q": "Was bedeutet 'zuverlässig'?",
+        "options": [
+          "tired",
+          "reliable",
+          "important",
+          "quiet"
+        ],
+        "answer": 1,
+        "explanation": "Zuverlässig means reliable.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Which sentence is correct?",
+        "options": [
+          "Ich bleibe, weil ich bin müde.",
+          "Ich bleibe, weil müde ich bin.",
+          "Ich bleibe, weil ich müde bin.",
+          "Weil ich müde bin, bleibe ich nicht."
+        ],
+        "answer": 2,
+        "explanation": "After weil the conjugated verb bin goes to the end.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Lesen: 'Mia lädt ihre Nachbarn zum Essen ein. Sie kocht Suppe und Salat.' Was kocht Mia?",
+        "options": [
+          "Reis und Fisch",
+          "Suppe und Salat",
+          "Kuchen und Tee",
+          "Nur Brot"
+        ],
+        "answer": 1,
+        "explanation": "The text says she cooks soup and salad.",
+        "skill": "reading"
+      }
+    ]
+  }
+}

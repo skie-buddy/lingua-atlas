@@ -1,0 +1,1910 @@
+{
+  "language": "zh",
+  "name": "Mandarin Chinese",
+  "nativeName": "中文",
+  "framework": "HSK",
+  "levels": [
+    "HSK1",
+    "HSK2",
+    "HSK3",
+    "HSK4",
+    "HSK5",
+    "HSK6",
+    "HSK7",
+    "HSK8",
+    "HSK9"
+  ],
+  "examName": "HSK-style practice (unofficial)",
+  "vocab": [
+    {
+      "id": "zh-v001",
+      "headword": "你好",
+      "reading": "nǐ hǎo",
+      "transcription": "nǐ hǎo",
+      "gloss": "hello",
+      "pos": "expression",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "你好，我是小明。",
+        "en": "Hello, I am Xiaoming."
+      },
+      "meta": {
+        "traditional": "你好"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v002",
+      "headword": "谢谢",
+      "reading": "xièxie",
+      "transcription": "xièxie",
+      "gloss": "thank you",
+      "pos": "expression",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "谢谢你的帮助。",
+        "en": "Thank you for your help."
+      },
+      "meta": {
+        "traditional": "謝謝"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v003",
+      "headword": "水",
+      "reading": "shuǐ",
+      "transcription": "shuǐ",
+      "gloss": "water",
+      "pos": "noun",
+      "level": "HSK1",
+      "topic": "food",
+      "example": {
+        "target": "我想喝水。",
+        "en": "I want to drink water."
+      },
+      "meta": {
+        "traditional": "水",
+        "classifier": "杯"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v004",
+      "headword": "学校",
+      "reading": "xuéxiào",
+      "transcription": "xuéxiào",
+      "gloss": "school",
+      "pos": "noun",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "学校在车站附近。",
+        "en": "The school is near the station."
+      },
+      "meta": {
+        "traditional": "學校",
+        "classifier": "所"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v005",
+      "headword": "老师",
+      "reading": "lǎoshī",
+      "transcription": "lǎoshī",
+      "gloss": "teacher",
+      "pos": "noun",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "老师很耐心。",
+        "en": "The teacher is patient."
+      },
+      "meta": {
+        "traditional": "老師",
+        "classifier": "位"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v006",
+      "headword": "朋友",
+      "reading": "péngyou",
+      "transcription": "péngyou",
+      "gloss": "friend",
+      "pos": "noun",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "他是我的朋友。",
+        "en": "He is my friend."
+      },
+      "meta": {
+        "traditional": "朋友",
+        "classifier": "个"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v007",
+      "headword": "吃",
+      "reading": "chī",
+      "transcription": "chī",
+      "gloss": "to eat",
+      "pos": "verb",
+      "level": "HSK1",
+      "topic": "food",
+      "example": {
+        "target": "我吃米饭。",
+        "en": "I eat rice."
+      },
+      "meta": {
+        "traditional": "吃"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v008",
+      "headword": "喝",
+      "reading": "hē",
+      "transcription": "hē",
+      "gloss": "to drink",
+      "pos": "verb",
+      "level": "HSK1",
+      "topic": "food",
+      "example": {
+        "target": "她喝茶。",
+        "en": "She drinks tea."
+      },
+      "meta": {
+        "traditional": "喝"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v009",
+      "headword": "大",
+      "reading": "dà",
+      "transcription": "dà",
+      "gloss": "big",
+      "pos": "adjective",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "这个包很大。",
+        "en": "This bag is big."
+      },
+      "meta": {
+        "traditional": "大"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v010",
+      "headword": "小",
+      "reading": "xiǎo",
+      "transcription": "xiǎo",
+      "gloss": "small",
+      "pos": "adjective",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "小猫很可爱。",
+        "en": "The kitten is cute."
+      },
+      "meta": {
+        "traditional": "小"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v011",
+      "headword": "今天",
+      "reading": "jīntiān",
+      "transcription": "jīntiān",
+      "gloss": "today",
+      "pos": "noun",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "今天天气很好。",
+        "en": "The weather is good today."
+      },
+      "meta": {
+        "traditional": "今天"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v012",
+      "headword": "明天",
+      "reading": "míngtiān",
+      "transcription": "míngtiān",
+      "gloss": "tomorrow",
+      "pos": "noun",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "明天我去北京。",
+        "en": "Tomorrow I go to Beijing."
+      },
+      "meta": {
+        "traditional": "明天"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v013",
+      "headword": "家",
+      "reading": "jiā",
+      "transcription": "jiā",
+      "gloss": "home, family",
+      "pos": "noun",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "我家在上海。",
+        "en": "My home is in Shanghai."
+      },
+      "meta": {
+        "traditional": "家",
+        "classifier": "个"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v014",
+      "headword": "书",
+      "reading": "shū",
+      "transcription": "shū",
+      "gloss": "book",
+      "pos": "noun",
+      "level": "HSK1",
+      "topic": "daily life",
+      "example": {
+        "target": "这本书很有意思。",
+        "en": "This book is interesting."
+      },
+      "meta": {
+        "traditional": "書",
+        "classifier": "本"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v015",
+      "headword": "去",
+      "reading": "qù",
+      "transcription": "qù",
+      "gloss": "to go",
+      "pos": "verb",
+      "level": "HSK1",
+      "topic": "travel",
+      "example": {
+        "target": "我们去公园吧。",
+        "en": "Let's go to the park."
+      },
+      "meta": {
+        "traditional": "去"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v016",
+      "headword": "忙",
+      "reading": "máng",
+      "transcription": "máng",
+      "gloss": "busy",
+      "pos": "adjective",
+      "level": "HSK2",
+      "topic": "work",
+      "example": {
+        "target": "我这周很忙。",
+        "en": "I am busy this week."
+      },
+      "meta": {
+        "traditional": "忙"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v017",
+      "headword": "旅行",
+      "reading": "lǚxíng",
+      "transcription": "lǚxíng",
+      "gloss": "to travel; trip",
+      "pos": "verb",
+      "level": "HSK2",
+      "topic": "travel",
+      "example": {
+        "target": "我们计划去旅行。",
+        "en": "We plan to travel."
+      },
+      "meta": {
+        "traditional": "旅行",
+        "classifier": "次"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v018",
+      "headword": "买",
+      "reading": "mǎi",
+      "transcription": "mǎi",
+      "gloss": "to buy",
+      "pos": "verb",
+      "level": "HSK2",
+      "topic": "daily life",
+      "example": {
+        "target": "我想买一件衣服。",
+        "en": "I want to buy a piece of clothing."
+      },
+      "meta": {
+        "traditional": "買"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v019",
+      "headword": "便宜",
+      "reading": "piányi",
+      "transcription": "piányi",
+      "gloss": "cheap",
+      "pos": "adjective",
+      "level": "HSK2",
+      "topic": "daily life",
+      "example": {
+        "target": "这家店很便宜。",
+        "en": "This shop is cheap."
+      },
+      "meta": {
+        "traditional": "便宜"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v020",
+      "headword": "方便",
+      "reading": "fāngbiàn",
+      "transcription": "fāngbiàn",
+      "gloss": "convenient",
+      "pos": "adjective",
+      "level": "HSK2",
+      "topic": "daily life",
+      "example": {
+        "target": "坐地铁很方便。",
+        "en": "Taking the subway is convenient."
+      },
+      "meta": {
+        "traditional": "方便"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v021",
+      "headword": "会议",
+      "reading": "huìyì",
+      "transcription": "huìyì",
+      "gloss": "meeting",
+      "pos": "noun",
+      "level": "HSK2",
+      "topic": "work",
+      "example": {
+        "target": "会议十点开始。",
+        "en": "The meeting starts at ten."
+      },
+      "meta": {
+        "traditional": "會議",
+        "classifier": "个"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v022",
+      "headword": "工作",
+      "reading": "gōngzuò",
+      "transcription": "gōngzuò",
+      "gloss": "work, job",
+      "pos": "noun",
+      "level": "HSK2",
+      "topic": "work",
+      "example": {
+        "target": "他的工作很忙。",
+        "en": "His work is busy."
+      },
+      "meta": {
+        "traditional": "工作",
+        "classifier": "份"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v023",
+      "headword": "天气",
+      "reading": "tiānqì",
+      "transcription": "tiānqì",
+      "gloss": "weather",
+      "pos": "noun",
+      "level": "HSK2",
+      "topic": "daily life",
+      "example": {
+        "target": "今天天气冷。",
+        "en": "The weather is cold today."
+      },
+      "meta": {
+        "traditional": "天氣"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v024",
+      "headword": "快乐",
+      "reading": "kuàilè",
+      "transcription": "kuàilè",
+      "gloss": "happy",
+      "pos": "adjective",
+      "level": "HSK2",
+      "topic": "feelings",
+      "example": {
+        "target": "祝你生日快乐！",
+        "en": "Happy birthday to you!"
+      },
+      "meta": {
+        "traditional": "快樂"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v025",
+      "headword": "累",
+      "reading": "lèi",
+      "transcription": "lèi",
+      "gloss": "tired",
+      "pos": "adjective",
+      "level": "HSK2",
+      "topic": "feelings",
+      "example": {
+        "target": "我今天很累。",
+        "en": "I am tired today."
+      },
+      "meta": {
+        "traditional": "累"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v026",
+      "headword": "电影",
+      "reading": "diànyǐng",
+      "transcription": "diànyǐng",
+      "gloss": "film",
+      "pos": "noun",
+      "level": "HSK2",
+      "topic": "daily life",
+      "example": {
+        "target": "我们看电影吧。",
+        "en": "Let's watch a film."
+      },
+      "meta": {
+        "traditional": "電影",
+        "classifier": "部"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v027",
+      "headword": "手机",
+      "reading": "shǒujī",
+      "transcription": "shǒujī",
+      "gloss": "mobile phone",
+      "pos": "noun",
+      "level": "HSK2",
+      "topic": "daily life",
+      "example": {
+        "target": "我的手机没电了。",
+        "en": "My phone is out of battery."
+      },
+      "meta": {
+        "traditional": "手機",
+        "classifier": "部"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v028",
+      "headword": "环境",
+      "reading": "huánjìng",
+      "transcription": "huánjìng",
+      "gloss": "environment",
+      "pos": "noun",
+      "level": "HSK3",
+      "topic": "society",
+      "example": {
+        "target": "保护环境很重要。",
+        "en": "Protecting the environment is important."
+      },
+      "meta": {
+        "traditional": "環境",
+        "classifier": "个"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v029",
+      "headword": "习惯",
+      "reading": "xíguàn",
+      "transcription": "xíguàn",
+      "gloss": "habit",
+      "pos": "noun",
+      "level": "HSK3",
+      "topic": "daily life",
+      "example": {
+        "target": "早起是好习惯。",
+        "en": "Getting up early is a good habit."
+      },
+      "meta": {
+        "traditional": "習慣",
+        "classifier": "个"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v030",
+      "headword": "决定",
+      "reading": "juédìng",
+      "transcription": "juédìng",
+      "gloss": "to decide; decision",
+      "pos": "verb",
+      "level": "HSK3",
+      "topic": "work",
+      "example": {
+        "target": "我们决定明天出发。",
+        "en": "We decided to set off tomorrow."
+      },
+      "meta": {
+        "traditional": "決定",
+        "classifier": "个"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v031",
+      "headword": "担心",
+      "reading": "dānxīn",
+      "transcription": "dānxīn",
+      "gloss": "to worry",
+      "pos": "verb",
+      "level": "HSK3",
+      "topic": "feelings",
+      "example": {
+        "target": "不要担心，我很好。",
+        "en": "Don't worry, I am fine."
+      },
+      "meta": {
+        "traditional": "擔心"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v032",
+      "headword": "经验",
+      "reading": "jīngyàn",
+      "transcription": "jīngyàn",
+      "gloss": "experience",
+      "pos": "noun",
+      "level": "HSK3",
+      "topic": "work",
+      "example": {
+        "target": "他有很多经验。",
+        "en": "He has a lot of experience."
+      },
+      "meta": {
+        "traditional": "經驗"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v033",
+      "headword": "参加",
+      "reading": "cānjiā",
+      "transcription": "cānjiā",
+      "gloss": "to participate",
+      "pos": "verb",
+      "level": "HSK3",
+      "topic": "society",
+      "example": {
+        "target": "我参加了比赛。",
+        "en": "I took part in the competition."
+      },
+      "meta": {
+        "traditional": "參加"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v034",
+      "headword": "比较",
+      "reading": "bǐjiào",
+      "transcription": "bǐjiào",
+      "gloss": "relatively; to compare",
+      "pos": "adverb",
+      "level": "HSK3",
+      "topic": "daily life",
+      "example": {
+        "target": "今天比较冷。",
+        "en": "Today is relatively cold."
+      },
+      "meta": {
+        "traditional": "比較"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v035",
+      "headword": "简单",
+      "reading": "jiǎndān",
+      "transcription": "jiǎndān",
+      "gloss": "simple",
+      "pos": "adjective",
+      "level": "HSK3",
+      "topic": "daily life",
+      "example": {
+        "target": "这个问题很简单。",
+        "en": "This question is simple."
+      },
+      "meta": {
+        "traditional": "簡單"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v036",
+      "headword": "城市",
+      "reading": "chéngshì",
+      "transcription": "chéngshì",
+      "gloss": "city",
+      "pos": "noun",
+      "level": "HSK3",
+      "topic": "travel",
+      "example": {
+        "target": "这个城市很安静。",
+        "en": "This city is quiet."
+      },
+      "meta": {
+        "traditional": "城市",
+        "classifier": "座"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v037",
+      "headword": "文化",
+      "reading": "wénhuà",
+      "transcription": "wénhuà",
+      "gloss": "culture",
+      "pos": "noun",
+      "level": "HSK3",
+      "topic": "society",
+      "example": {
+        "target": "我喜欢中国文化。",
+        "en": "I like Chinese culture."
+      },
+      "meta": {
+        "traditional": "文化"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v038",
+      "headword": "影响",
+      "reading": "yǐngxiǎng",
+      "transcription": "yǐngxiǎng",
+      "gloss": "influence",
+      "pos": "noun",
+      "level": "HSK4",
+      "topic": "society",
+      "example": {
+        "target": "天气会影响心情。",
+        "en": "Weather can influence mood."
+      },
+      "meta": {
+        "traditional": "影響",
+        "classifier": "个"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v039",
+      "headword": "责任",
+      "reading": "zérèn",
+      "transcription": "zérèn",
+      "gloss": "responsibility",
+      "pos": "noun",
+      "level": "HSK4",
+      "topic": "work",
+      "example": {
+        "target": "这是我的责任。",
+        "en": "This is my responsibility."
+      },
+      "meta": {
+        "traditional": "責任",
+        "classifier": "份"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v040",
+      "headword": "解决",
+      "reading": "jiějué",
+      "transcription": "jiějué",
+      "gloss": "to solve",
+      "pos": "verb",
+      "level": "HSK4",
+      "topic": "work",
+      "example": {
+        "target": "我们解决了问题。",
+        "en": "We solved the problem."
+      },
+      "meta": {
+        "traditional": "解決"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v041",
+      "headword": "效率",
+      "reading": "xiàolǜ",
+      "transcription": "xiàolǜ",
+      "gloss": "efficiency",
+      "pos": "noun",
+      "level": "HSK4",
+      "topic": "work",
+      "example": {
+        "target": "提高效率很重要。",
+        "en": "Improving efficiency is important."
+      },
+      "meta": {
+        "traditional": "效率"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v042",
+      "headword": "支持",
+      "reading": "zhīchí",
+      "transcription": "zhīchí",
+      "gloss": "to support",
+      "pos": "verb",
+      "level": "HSK4",
+      "topic": "society",
+      "example": {
+        "target": "谢谢你的支持。",
+        "en": "Thank you for your support."
+      },
+      "meta": {
+        "traditional": "支持"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v043",
+      "headword": "调查",
+      "reading": "diàochá",
+      "transcription": "diàochá",
+      "gloss": "to investigate; survey",
+      "pos": "verb",
+      "level": "HSK4",
+      "topic": "work",
+      "example": {
+        "target": "他们做了一个调查。",
+        "en": "They did a survey."
+      },
+      "meta": {
+        "traditional": "調查",
+        "classifier": "项"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v044",
+      "headword": "深刻",
+      "reading": "shēnkè",
+      "transcription": "shēnkè",
+      "gloss": "profound, deep",
+      "pos": "adjective",
+      "level": "HSK4",
+      "topic": "feelings",
+      "example": {
+        "target": "这本书给我深刻的印象。",
+        "en": "This book left a deep impression on me."
+      },
+      "meta": {
+        "traditional": "深刻"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-v045",
+      "headword": "柔软",
+      "reading": "róuruǎn",
+      "transcription": "róuruǎn",
+      "gloss": "soft, flexible",
+      "pos": "adjective",
+      "level": "HSK4",
+      "topic": "daily life",
+      "example": {
+        "target": "这块布很柔软。",
+        "en": "This cloth is soft."
+      },
+      "meta": {
+        "traditional": "柔軟"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh-g01",
+      "title": "是 (shì): 'to be' with nouns",
+      "level": "HSK1",
+      "category": "copula",
+      "form": "A 是 B",
+      "explanation": "是 links a subject to a noun or noun phrase, like 'is/am/are'. It is not used before adjectives alone — say 我很忙, not 我是忙. Negation is 不是 (bú shì), with 不 changing tone before 是.",
+      "examples": [
+        {
+          "target": "我是学生。",
+          "en": "I am a student.",
+          "note": "是 + noun."
+        },
+        {
+          "target": "他不是老师。",
+          "en": "He is not a teacher.",
+          "note": "不是 = is not."
+        }
+      ],
+      "commonErrors": [
+        "我是忙 (wrong) instead of 我很忙.",
+        "Using 是 where English uses 'is' but Chinese needs no verb."
+      ],
+      "exercise": {
+        "question": "'She is my friend' is:",
+        "options": [
+          "她是我的朋友。",
+          "她很是我的朋友。",
+          "她我的朋友是。",
+          "她是朋友我的。"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Correct: subject + 是 + noun phrase.",
+          "很 cannot go before 是 here.",
+          "Word order is wrong.",
+          "我的 must come before 朋友."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-g02",
+      "title": "的 (de): possession and description",
+      "level": "HSK1",
+      "category": "particle",
+      "form": "A 的 B / adjective + 的 + noun",
+      "explanation": "的 connects a possessor or description to a noun: 我的书 'my book'. With close relationships and some fixed phrases it can be dropped, e.g. 我妈妈. It also turns descriptions into noun phrases, as in 红色的 'the red one'.",
+      "examples": [
+        {
+          "target": "这是我的书。",
+          "en": "This is my book.",
+          "note": "Possession."
+        },
+        {
+          "target": "我喜欢红色的。",
+          "en": "I like the red one.",
+          "note": "的 makes a noun phrase."
+        }
+      ],
+      "commonErrors": [
+        "Putting 的 after the noun: 书我的.",
+        "Adding 的 in every adjective phrase even when it is not needed."
+      ],
+      "exercise": {
+        "question": "'My teacher' is:",
+        "options": [
+          "老师我的",
+          "我的老师",
+          "我老师的",
+          "的我老师"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Possessor comes first.",
+          "Correct.",
+          "的 is misplaced.",
+          "的 cannot start the phrase."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-g03",
+      "title": "了 (le): completed action and change",
+      "level": "HSK2",
+      "category": "aspect particle",
+      "form": "V + 了 / sentence-final 了",
+      "explanation": "了 after a verb often marks a completed action, and sentence-final 了 marks a new situation or change. It is not simply past tense: time words and context still matter. Negation of a completed action usually uses 没(有) and drops 了.",
+      "examples": [
+        {
+          "target": "我吃了早饭。",
+          "en": "I ate breakfast.",
+          "note": "Completed action."
+        },
+        {
+          "target": "下雨了。",
+          "en": "It has started raining.",
+          "note": "Change of situation."
+        }
+      ],
+      "commonErrors": [
+        "Using 了 in every past sentence.",
+        "Keeping 了 after 没: 我没吃了 (wrong)."
+      ],
+      "exercise": {
+        "question": "'I didn't eat' is:",
+        "options": [
+          "我没吃饭。",
+          "我没吃了饭。",
+          "我不吃了饭昨天。",
+          "我吃饭没了。"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Correct: 没 + verb, no 了.",
+          "了 must drop after 没.",
+          "不 is for habit/intention, not this past negation.",
+          "Word order is wrong."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-g04",
+      "title": "把 (bǎ) construction",
+      "level": "HSK3",
+      "category": "construction",
+      "form": "subject + 把 + object + verb + result",
+      "explanation": "The 把 construction moves a definite object before the verb to focus on what happens to it. The verb phrase must show a result, direction, or disposal — a bare verb is not enough. It is common for putting, moving, and finishing things.",
+      "examples": [
+        {
+          "target": "请把门关上。",
+          "en": "Please close the door.",
+          "note": "Object 门 + result 关上."
+        },
+        {
+          "target": "我把书放在桌子上。",
+          "en": "I put the book on the table.",
+          "note": "Placement with 在."
+        }
+      ],
+      "commonErrors": [
+        "我把书看 (incomplete) instead of adding a result.",
+        "Using 把 with an indefinite object."
+      ],
+      "exercise": {
+        "question": "Choose the correct 把 sentence:",
+        "options": [
+          "我把作业做完了。",
+          "我把作业做。",
+          "我作业把做完了。",
+          "把我作业做完了。"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Correct: object + verb + result 完.",
+          "Bare verb 做 is incomplete after 把.",
+          "把 must come before the object.",
+          "Subject must come before 把 here."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-g05",
+      "title": "比 (bǐ): comparisons",
+      "level": "HSK2",
+      "category": "comparison",
+      "form": "A 比 B + adjective",
+      "explanation": "比 compares two things: A 比 B + adjective, optionally with 一点儿 or a specific difference. Do not add 很 before the adjective in this pattern. For 'not as…as', use 没有.",
+      "examples": [
+        {
+          "target": "今天比昨天冷。",
+          "en": "Today is colder than yesterday.",
+          "note": "Basic comparison."
+        },
+        {
+          "target": "他比我高一点儿。",
+          "en": "He is a little taller than me.",
+          "note": "Small difference."
+        }
+      ],
+      "commonErrors": [
+        "今天比昨天很冷 (extra 很).",
+        "Reversing A and B and changing the meaning."
+      ],
+      "exercise": {
+        "question": "'This book is more expensive than that one':",
+        "options": [
+          "这本书比那本书贵。",
+          "这本书比那本书很贵。",
+          "这本书贵比那本书。",
+          "比这本书那本书贵。"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Correct comparison pattern.",
+          "很 is not used after 比 + adjective.",
+          "比 phrase must come before the adjective.",
+          "Word order is wrong."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-g06",
+      "title": "过 (guo) experience and 正在 (zhèngzài) ongoing",
+      "level": "HSK2",
+      "category": "aspect",
+      "form": "V + 过 / 正在 + V",
+      "explanation": "过 after a verb marks past experience: 我去过北京 'I have been to Beijing'. 正在 before a verb marks an action in progress right now, often with 呢 at the end. They answer different questions: experience versus current activity.",
+      "examples": [
+        {
+          "target": "我去过上海。",
+          "en": "I have been to Shanghai.",
+          "note": "Experience with 过."
+        },
+        {
+          "target": "他正在打电话呢。",
+          "en": "He is on the phone right now.",
+          "note": "Ongoing with 正在…呢."
+        }
+      ],
+      "commonErrors": [
+        "Using 过 for a specific finished event yesterday.",
+        "Putting 正在 after the verb."
+      ],
+      "exercise": {
+        "question": "'I have eaten Chinese food before':",
+        "options": [
+          "我吃过中国菜。",
+          "我正在吃过中国菜。",
+          "我吃正在中国菜。",
+          "我过吃中国菜。"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Correct experience marker 过.",
+          "正在 and 过 clash here.",
+          "正在 goes before the verb.",
+          "过 goes after the verb."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh-r01",
+      "title": "我的早上",
+      "level": "HSK1",
+      "topic": "daily life",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "target": "早上我七点起床。我喝水，吃早饭。然后我坐地铁去学校。",
+          "en": "In the morning I get up at seven. I drink water and eat breakfast. Then I take the subway to school."
+        },
+        {
+          "target": "学校里有很多朋友。我们一起学习中文。我很喜欢学校。",
+          "en": "There are many friends at school. We study Chinese together. I like school very much."
+        }
+      ],
+      "glossary": {
+        "起床": "to get up",
+        "地铁": "subway",
+        "一起": "together",
+        "学习": "to study"
+      },
+      "questions": [
+        {
+          "q": "What time does the writer get up?",
+          "options": [
+            "Six",
+            "Seven",
+            "Eight",
+            "Nine"
+          ],
+          "answer": 1,
+          "explanation": "早上我七点起床 — seven o'clock."
+        },
+        {
+          "q": "How does the writer go to school?",
+          "options": [
+            "By bus",
+            "By subway",
+            "On foot",
+            "By car"
+          ],
+          "answer": 1,
+          "explanation": "坐地铁去学校 — by subway."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "zh-r02",
+      "title": "城市里的图书馆",
+      "level": "HSK3",
+      "topic": "society",
+      "minutes": 5,
+      "paragraphs": [
+        {
+          "target": "我们城市有一座新的图书馆。周末，很多人来这里看书和学习。孩子们喜欢听故事，老年人喜欢看报纸。",
+          "en": "Our city has a new library. On weekends, many people come here to read and study. Children like listening to stories, and older people like reading newspapers."
+        },
+        {
+          "target": "图书馆的工作人员说，现在来参加活动的人也越来越多了。图书馆不只是看书的地方，也是大家交流的中心。",
+          "en": "Library staff say that more and more people now come to join activities too. The library is not only a place to read, but also a centre for everyone to connect."
+        }
+      ],
+      "glossary": {
+        "图书馆": "library",
+        "周末": "weekend",
+        "活动": "activity",
+        "交流": "to exchange, connect"
+      },
+      "questions": [
+        {
+          "q": "Who likes listening to stories?",
+          "options": [
+            "Older people",
+            "Children",
+            "Staff",
+            "Teachers only"
+          ],
+          "answer": 1,
+          "explanation": "孩子们喜欢听故事."
+        },
+        {
+          "q": "The library is also a centre for what?",
+          "options": [
+            "Shopping",
+            "Connecting/exchanging",
+            "Sports",
+            "Cooking"
+          ],
+          "answer": 1,
+          "explanation": "也是大家交流的中心."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "characters": {
+    "title": "Radicals and tones",
+    "intro": "Most Chinese characters combine a meaning hint (radical) with a sound hint. Learning common radicals helps you guess meaning and remember characters. Simplified characters are used in this pack, with traditional forms in vocab metadata.",
+    "groups": [
+      {
+        "title": "Common radicals (20)",
+        "items": [
+          {
+            "char": "人",
+            "reading": "rén",
+            "meaning": "person"
+          },
+          {
+            "char": "口",
+            "reading": "kǒu",
+            "meaning": "mouth"
+          },
+          {
+            "char": "日",
+            "reading": "rì",
+            "meaning": "sun, day"
+          },
+          {
+            "char": "月",
+            "reading": "yuè",
+            "meaning": "moon, month"
+          },
+          {
+            "char": "水",
+            "reading": "shuǐ",
+            "meaning": "water (氵in compounds)"
+          },
+          {
+            "char": "火",
+            "reading": "huǒ",
+            "meaning": "fire"
+          },
+          {
+            "char": "木",
+            "reading": "mù",
+            "meaning": "tree, wood"
+          },
+          {
+            "char": "金",
+            "reading": "jīn",
+            "meaning": "metal, gold (钅)"
+          },
+          {
+            "char": "土",
+            "reading": "tǔ",
+            "meaning": "earth"
+          },
+          {
+            "char": "山",
+            "reading": "shān",
+            "meaning": "mountain"
+          },
+          {
+            "char": "女",
+            "reading": "nǚ",
+            "meaning": "woman"
+          },
+          {
+            "char": "子",
+            "reading": "zǐ",
+            "meaning": "child"
+          },
+          {
+            "char": "手",
+            "reading": "shǒu",
+            "meaning": "hand (扌)"
+          },
+          {
+            "char": "心",
+            "reading": "xīn",
+            "meaning": "heart (忄)"
+          },
+          {
+            "char": "言",
+            "reading": "yán",
+            "meaning": "speech (讠)"
+          },
+          {
+            "char": "食",
+            "reading": "shí",
+            "meaning": "food (饣)"
+          },
+          {
+            "char": "走",
+            "reading": "zǒu",
+            "meaning": "walk (辶 related)"
+          },
+          {
+            "char": "门",
+            "reading": "mén",
+            "meaning": "door, gate"
+          },
+          {
+            "char": "马",
+            "reading": "mǎ",
+            "meaning": "horse"
+          },
+          {
+            "char": "鱼",
+            "reading": "yú",
+            "meaning": "fish"
+          }
+        ]
+      },
+      {
+        "title": "Tone 1 (high level)",
+        "items": [
+          {
+            "char": "妈",
+            "reading": "mā",
+            "meaning": "mother"
+          }
+        ]
+      },
+      {
+        "title": "Tone 2 (rising)",
+        "items": [
+          {
+            "char": "麻",
+            "reading": "má",
+            "meaning": "hemp, numb"
+          }
+        ]
+      },
+      {
+        "title": "Tone 3 (dipping)",
+        "items": [
+          {
+            "char": "马",
+            "reading": "mǎ",
+            "meaning": "horse"
+          }
+        ]
+      },
+      {
+        "title": "Tone 4 (falling)",
+        "items": [
+          {
+            "char": "骂",
+            "reading": "mà",
+            "meaning": "to scold"
+          }
+        ]
+      },
+      {
+        "title": "Neutral tone",
+        "items": [
+          {
+            "char": "吗",
+            "reading": "ma",
+            "meaning": "question particle"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Radicals often appear in a compressed side form, e.g. 水 → 氵, 手 → 扌, 言 → 讠.",
+      "Character order matters: the same syllable with a different tone is a different word."
+    ]
+  },
+  "pronunciation": {
+    "title": "Mandarin pronunciation essentials",
+    "points": [
+      {
+        "title": "Four tones and neutral tone",
+        "body": "Tone 1 is high and level, tone 2 rises, tone 3 dips, and tone 4 falls sharply. A neutral-tone syllable is short and light, as in 谢谢 xièxie.",
+        "examples": [
+          "妈 mā / 麻 má / 马 mǎ / 骂 mà",
+          "谢谢 xièxie"
+        ]
+      },
+      {
+        "title": "Tone pairs",
+        "body": "Practise two-syllable words as units so tones stay clear in phrases. Common pairs include 1-1 (今天 jīntiān), 2-3 (朋友 péngyou, second syllable light), and 4-4 (谢谢 xièxie, second light).",
+        "examples": [
+          "今天 jīntiān",
+          "学校 xuéxiào"
+        ]
+      },
+      {
+        "title": "Tone sandhi: 不 and 一",
+        "body": "不 is bù but becomes bú before a fourth tone, as in 不是 bú shì. 一 is yī alone, yí before a fourth tone, and yì before tones 1–3 in many counting contexts.",
+        "examples": [
+          "不是 bú shì",
+          "一个 yí gè",
+          "一天 yì tiān"
+        ]
+      },
+      {
+        "title": "Pinyin initials",
+        "body": "Watch pairs English does not separate the same way: zh/ch/sh (tongue curled back) versus z/c/s, and j/q/x before i/ü sounds. Aspiration distinguishes b/p, d/t, g/k.",
+        "examples": [
+          "知道 zhīdào vs 自己 zìjǐ",
+          "请 qǐng"
+        ]
+      },
+      {
+        "title": "Pinyin finals",
+        "body": "Finals include -ang/-eng, -ian/-iang, and ü written u after j/q/x/y. In pinyin, 'e' alone is a back unrounded vowel, not English 'eh' in all contexts.",
+        "examples": [
+          "学习 xuéxí",
+          "女 nǚ"
+        ]
+      }
+    ]
+  },
+  "speaking": [
+    {
+      "id": "zh-s01",
+      "title": "Self-introduction",
+      "level": "HSK1",
+      "scenario": "Introduce yourself to a new classmate.",
+      "prompts": [
+        "Say hello and your name with 是.",
+        "Say where you are from.",
+        "Ask the other person's name."
+      ],
+      "checklist": [
+        "Used 是 with a noun",
+        "Kept tones clear on 你好",
+        "Asked a question back"
+      ]
+    },
+    {
+      "id": "zh-s02",
+      "title": "Comparing two phones",
+      "level": "HSK2",
+      "scenario": "Compare two phones and choose one.",
+      "prompts": [
+        "Compare price with 比.",
+        "Compare size or convenience.",
+        "Say your decision with 决定 or 我想买."
+      ],
+      "checklist": [
+        "Used A 比 B + adjective without 很",
+        "Gave two comparisons",
+        "Stated a choice"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "zh-w01",
+      "title": "My day",
+      "level": "HSK1",
+      "task": "Write 5–7 short sentences about your day using 今天 and time expressions.",
+      "checklist": [
+        "Used 是 only before nouns",
+        "Included at least three verbs",
+        "Used 的 correctly once"
+      ],
+      "modelOutline": "Morning → school/work → evening → feeling."
+    },
+    {
+      "id": "zh-w02",
+      "title": "A place I recommend",
+      "level": "HSK3",
+      "task": "Write a short paragraph recommending a place, using 比 for one comparison and 过 for experience.",
+      "checklist": [
+        "Used 比 comparison correctly",
+        "Used V+过 for experience",
+        "Gave a clear recommendation"
+      ],
+      "modelOutline": "Place → experience → comparison → recommendation."
+    }
+  ],
+  "exam": {
+    "title": "Mandarin mixed practice (HSK1–HSK4)",
+    "note": "Unofficial original practice. Not an official test.",
+    "minutes": 10,
+    "questions": [
+      {
+        "q": "「水」的拼音是？",
+        "options": [
+          "shuǐ",
+          "huǒ",
+          "shān",
+          "mǎ"
+        ],
+        "answer": 0,
+        "explanation": "水 is shuǐ.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Choose: 我___学生。",
+        "options": [
+          "是",
+          "很",
+          "的",
+          "了"
+        ],
+        "answer": 0,
+        "explanation": "是 links subject to noun 学生.",
+        "skill": "grammar"
+      },
+      {
+        "q": "「谢谢」的意思是？",
+        "options": [
+          "hello",
+          "thank you",
+          "goodbye",
+          "please"
+        ],
+        "answer": 1,
+        "explanation": "谢谢 = thank you.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "我没___饭。(didn't eat)",
+        "options": [
+          "吃",
+          "吃了",
+          "吃过正在",
+          "的吃"
+        ],
+        "answer": 0,
+        "explanation": "没 + verb without 了: 没吃饭.",
+        "skill": "grammar"
+      },
+      {
+        "q": "今天比昨天___。(colder)",
+        "options": [
+          "冷",
+          "很冷",
+          "冷的",
+          "了冷"
+        ],
+        "answer": 0,
+        "explanation": "比 comparison takes bare adjective 冷.",
+        "skill": "grammar"
+      },
+      {
+        "q": "「环境」的意思是？",
+        "options": [
+          "environment",
+          "meeting",
+          "habit",
+          "culture"
+        ],
+        "answer": 0,
+        "explanation": "环境 = environment.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "请把门___。(close it)",
+        "options": [
+          "关上",
+          "关",
+          "是关",
+          "关的"
+        ],
+        "answer": 0,
+        "explanation": "把 needs a result: 关上.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Passage: 早上我七点起床。Writer gets up at…",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "answer": 1,
+        "explanation": "七点 = seven o'clock.",
+        "skill": "reading"
+      },
+      {
+        "q": "我去___北京。(have been)",
+        "options": [
+          "过",
+          "正在",
+          "的",
+          "比"
+        ],
+        "answer": 0,
+        "explanation": "Experience marker 过.",
+        "skill": "grammar"
+      },
+      {
+        "q": "「责任」的意思是？",
+        "options": [
+          "responsibility",
+          "efficiency",
+          "support",
+          "survey"
+        ],
+        "answer": 0,
+        "explanation": "责任 = responsibility.",
+        "skill": "vocabulary"
+      }
+    ]
+  }
+}

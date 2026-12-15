@@ -1,0 +1,3144 @@
+{
+  "language": "ja",
+  "name": "Japanese",
+  "nativeName": "日本語",
+  "framework": "JLPT",
+  "levels": [
+    "N5",
+    "N4",
+    "N3",
+    "N2",
+    "N1"
+  ],
+  "examName": "JLPT-style practice (unofficial)",
+  "vocab": [
+    {
+      "id": "ja-v001",
+      "headword": "水",
+      "reading": "みず",
+      "transcription": "mizu",
+      "gloss": "water",
+      "pos": "noun",
+      "level": "N5",
+      "topic": "food",
+      "example": {
+        "target": "冷たい水を飲みます。",
+        "en": "I drink cold water."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v002",
+      "headword": "学校",
+      "reading": "がっこう",
+      "transcription": "gakkō",
+      "gloss": "school",
+      "pos": "noun",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "学校は駅の近くです。",
+        "en": "The school is near the station."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v003",
+      "headword": "食べる",
+      "reading": "たべる",
+      "transcription": "taberu",
+      "gloss": "to eat",
+      "pos": "verb",
+      "level": "N5",
+      "topic": "food",
+      "example": {
+        "target": "朝ごはんを食べます。",
+        "en": "I eat breakfast."
+      },
+      "meta": {
+        "verb_group": "ichidan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v004",
+      "headword": "大きい",
+      "reading": "おおきい",
+      "transcription": "ōkii",
+      "gloss": "big",
+      "pos": "adjective",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "大きいかばんがあります。",
+        "en": "There is a big bag."
+      },
+      "meta": {
+        "adjective_type": "i-adjective"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v005",
+      "headword": "今日",
+      "reading": "きょう",
+      "transcription": "kyō",
+      "gloss": "today",
+      "pos": "noun",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "今日はいい天気です。",
+        "en": "The weather is good today."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v006",
+      "headword": "明日",
+      "reading": "あした",
+      "transcription": "ashita",
+      "gloss": "tomorrow",
+      "pos": "noun",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "明日、友達に会います。",
+        "en": "I will meet a friend tomorrow."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v007",
+      "headword": "家",
+      "reading": "いえ",
+      "transcription": "ie",
+      "gloss": "house, home",
+      "pos": "noun",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "家で音楽を聞きます。",
+        "en": "I listen to music at home."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v008",
+      "headword": "電車",
+      "reading": "でんしゃ",
+      "transcription": "densha",
+      "gloss": "train",
+      "pos": "noun",
+      "level": "N5",
+      "topic": "travel",
+      "example": {
+        "target": "電車で会社へ行きます。",
+        "en": "I go to work by train."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v009",
+      "headword": "友達",
+      "reading": "ともだち",
+      "transcription": "tomodachi",
+      "gloss": "friend",
+      "pos": "noun",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "友達と映画を見ます。",
+        "en": "I watch a film with a friend."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v010",
+      "headword": "買う",
+      "reading": "かう",
+      "transcription": "kau",
+      "gloss": "to buy",
+      "pos": "verb",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "新しい本を買いました。",
+        "en": "I bought a new book."
+      },
+      "meta": {
+        "verb_group": "godan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v011",
+      "headword": "新しい",
+      "reading": "あたらしい",
+      "transcription": "atarashii",
+      "gloss": "new",
+      "pos": "adjective",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "新しい靴が欲しいです。",
+        "en": "I want new shoes."
+      },
+      "meta": {
+        "adjective_type": "i-adjective"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v012",
+      "headword": "暑い",
+      "reading": "あつい",
+      "transcription": "atsui",
+      "gloss": "hot (weather)",
+      "pos": "adjective",
+      "level": "N5",
+      "topic": "feelings",
+      "example": {
+        "target": "今日は暑いですね。",
+        "en": "It is hot today, isn't it?"
+      },
+      "meta": {
+        "adjective_type": "i-adjective"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v013",
+      "headword": "雨",
+      "reading": "あめ",
+      "transcription": "ame",
+      "gloss": "rain",
+      "pos": "noun",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "雨が降っています。",
+        "en": "It is raining."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v014",
+      "headword": "部屋",
+      "reading": "へや",
+      "transcription": "heya",
+      "gloss": "room",
+      "pos": "noun",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "部屋を掃除しました。",
+        "en": "I cleaned the room."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v015",
+      "headword": "行く",
+      "reading": "いく",
+      "transcription": "iku",
+      "gloss": "to go",
+      "pos": "verb",
+      "level": "N5",
+      "topic": "travel",
+      "example": {
+        "target": "来週、京都へ行きます。",
+        "en": "I will go to Kyoto next week."
+      },
+      "meta": {
+        "verb_group": "godan (irregular te-form)"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v016",
+      "headword": "来る",
+      "reading": "くる",
+      "transcription": "kuru",
+      "gloss": "to come",
+      "pos": "verb",
+      "level": "N5",
+      "topic": "travel",
+      "example": {
+        "target": "友達が家に来ます。",
+        "en": "A friend will come to my house."
+      },
+      "meta": {
+        "verb_group": "irregular"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v017",
+      "headword": "見る",
+      "reading": "みる",
+      "transcription": "miru",
+      "gloss": "to see, watch",
+      "pos": "verb",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "テレビでニュースを見ます。",
+        "en": "I watch the news on TV."
+      },
+      "meta": {
+        "verb_group": "ichidan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v018",
+      "headword": "話す",
+      "reading": "はなす",
+      "transcription": "hanasu",
+      "gloss": "to speak",
+      "pos": "verb",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "日本語を少し話します。",
+        "en": "I speak a little Japanese."
+      },
+      "meta": {
+        "verb_group": "godan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v019",
+      "headword": "ありがとう",
+      "reading": "ありがとう",
+      "transcription": "arigatō",
+      "gloss": "thank you",
+      "pos": "expression",
+      "level": "N5",
+      "topic": "daily life",
+      "example": {
+        "target": "手伝ってくれて、ありがとう。",
+        "en": "Thank you for helping me."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v020",
+      "headword": "ください",
+      "reading": "ください",
+      "transcription": "kudasai",
+      "gloss": "please (give me)",
+      "pos": "expression",
+      "level": "N5",
+      "topic": "food",
+      "example": {
+        "target": "お茶をください。",
+        "en": "Tea, please."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v021",
+      "headword": "会議",
+      "reading": "かいぎ",
+      "transcription": "kaigi",
+      "gloss": "meeting",
+      "pos": "noun",
+      "level": "N4",
+      "topic": "work",
+      "example": {
+        "target": "会議は十時に始まります。",
+        "en": "The meeting starts at ten."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v022",
+      "headword": "旅行",
+      "reading": "りょこう",
+      "transcription": "ryokō",
+      "gloss": "travel, trip",
+      "pos": "noun",
+      "level": "N4",
+      "topic": "travel",
+      "example": {
+        "target": "旅行の写真を見せてください。",
+        "en": "Please show me your trip photos."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v023",
+      "headword": "料理",
+      "reading": "りょうり",
+      "transcription": "ryōri",
+      "gloss": "cooking, dish",
+      "pos": "noun",
+      "level": "N4",
+      "topic": "food",
+      "example": {
+        "target": "母の料理はおいしいです。",
+        "en": "My mother's cooking is delicious."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v024",
+      "headword": "忙しい",
+      "reading": "いそがしい",
+      "transcription": "isogashii",
+      "gloss": "busy",
+      "pos": "adjective",
+      "level": "N4",
+      "topic": "work",
+      "example": {
+        "target": "今週はとても忙しいです。",
+        "en": "I am very busy this week."
+      },
+      "meta": {
+        "adjective_type": "i-adjective"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v025",
+      "headword": "便利",
+      "reading": "べんり",
+      "transcription": "benri",
+      "gloss": "convenient",
+      "pos": "adjective",
+      "level": "N4",
+      "topic": "daily life",
+      "example": {
+        "target": "このアプリは便利です。",
+        "en": "This app is convenient."
+      },
+      "meta": {
+        "adjective_type": "na-adjective"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v026",
+      "headword": "決める",
+      "reading": "きめる",
+      "transcription": "kimeru",
+      "gloss": "to decide",
+      "pos": "verb",
+      "level": "N4",
+      "topic": "work",
+      "example": {
+        "target": "日程を決めましょう。",
+        "en": "Let's decide the schedule."
+      },
+      "meta": {
+        "verb_group": "ichidan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v027",
+      "headword": "始める",
+      "reading": "はじめる",
+      "transcription": "hajimeru",
+      "gloss": "to begin (something)",
+      "pos": "verb",
+      "level": "N4",
+      "topic": "work",
+      "example": {
+        "target": "仕事を始めます。",
+        "en": "I will begin work."
+      },
+      "meta": {
+        "verb_group": "ichidan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v028",
+      "headword": "忘れる",
+      "reading": "わすれる",
+      "transcription": "wasureru",
+      "gloss": "to forget",
+      "pos": "verb",
+      "level": "N4",
+      "topic": "daily life",
+      "example": {
+        "target": "傘を忘れました。",
+        "en": "I forgot my umbrella."
+      },
+      "meta": {
+        "verb_group": "ichidan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v029",
+      "headword": "安全",
+      "reading": "あんぜん",
+      "transcription": "anzen",
+      "gloss": "safety; safe",
+      "pos": "noun",
+      "level": "N4",
+      "topic": "society",
+      "example": {
+        "target": "安全のために確認します。",
+        "en": "I check for safety."
+      },
+      "meta": {
+        "adjective_type": "na-adjective (also noun)"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v030",
+      "headword": "経験",
+      "reading": "けいけん",
+      "transcription": "keiken",
+      "gloss": "experience",
+      "pos": "noun",
+      "level": "N4",
+      "topic": "work",
+      "example": {
+        "target": "いい経験になりました。",
+        "en": "It was a good experience."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v031",
+      "headword": "習慣",
+      "reading": "しゅうかん",
+      "transcription": "shūkan",
+      "gloss": "habit",
+      "pos": "noun",
+      "level": "N4",
+      "topic": "daily life",
+      "example": {
+        "target": "毎朝走る習慣があります。",
+        "en": "I have a habit of running every morning."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v032",
+      "headword": "心配",
+      "reading": "しんぱい",
+      "transcription": "shinpai",
+      "gloss": "worry",
+      "pos": "noun",
+      "level": "N4",
+      "topic": "feelings",
+      "example": {
+        "target": "心配しないでください。",
+        "en": "Please don't worry."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v033",
+      "headword": "届く",
+      "reading": "とどく",
+      "transcription": "todoku",
+      "gloss": "to arrive, be delivered",
+      "pos": "verb",
+      "level": "N4",
+      "topic": "daily life",
+      "example": {
+        "target": "荷物が届きました。",
+        "en": "The parcel arrived."
+      },
+      "meta": {
+        "verb_group": "godan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v034",
+      "headword": "集める",
+      "reading": "あつめる",
+      "transcription": "atsumeru",
+      "gloss": "to collect, gather",
+      "pos": "verb",
+      "level": "N4",
+      "topic": "daily life",
+      "example": {
+        "target": "切手を集めています。",
+        "en": "I collect stamps."
+      },
+      "meta": {
+        "verb_group": "ichidan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v035",
+      "headword": "連絡",
+      "reading": "れんらく",
+      "transcription": "renraku",
+      "gloss": "contact, message",
+      "pos": "noun",
+      "level": "N4",
+      "topic": "work",
+      "example": {
+        "target": "あとで連絡します。",
+        "en": "I will contact you later."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v036",
+      "headword": "環境",
+      "reading": "かんきょう",
+      "transcription": "kankyō",
+      "gloss": "environment",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "society",
+      "example": {
+        "target": "環境を守ることが大切です。",
+        "en": "Protecting the environment is important."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v037",
+      "headword": "影響",
+      "reading": "えいきょう",
+      "transcription": "eikyō",
+      "gloss": "influence",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "society",
+      "example": {
+        "target": "天気は気分に影響します。",
+        "en": "Weather influences mood."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v038",
+      "headword": "増える",
+      "reading": "ふえる",
+      "transcription": "fueru",
+      "gloss": "to increase",
+      "pos": "verb",
+      "level": "N3",
+      "topic": "society",
+      "example": {
+        "target": "観光客が増えています。",
+        "en": "Tourists are increasing."
+      },
+      "meta": {
+        "verb_group": "ichidan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v039",
+      "headword": "減る",
+      "reading": "へる",
+      "transcription": "heru",
+      "gloss": "to decrease",
+      "pos": "verb",
+      "level": "N3",
+      "topic": "society",
+      "example": {
+        "target": "人口が少し減りました。",
+        "en": "The population decreased a little."
+      },
+      "meta": {
+        "verb_group": "godan"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v040",
+      "headword": "比較",
+      "reading": "ひかく",
+      "transcription": "hikaku",
+      "gloss": "comparison",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "work",
+      "example": {
+        "target": "二つの案を比較します。",
+        "en": "I compare the two plans."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v041",
+      "headword": "提案",
+      "reading": "ていあん",
+      "transcription": "teian",
+      "gloss": "proposal, suggestion",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "work",
+      "example": {
+        "target": "新しい提案があります。",
+        "en": "I have a new proposal."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v042",
+      "headword": "解決",
+      "reading": "かいけつ",
+      "transcription": "kaiketsu",
+      "gloss": "solution, resolution",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "work",
+      "example": {
+        "target": "問題を解決しました。",
+        "en": "We solved the problem."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v043",
+      "headword": "気持ち",
+      "reading": "きもち",
+      "transcription": "kimochi",
+      "gloss": "feeling",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "feelings",
+      "example": {
+        "target": "うれしい気持ちです。",
+        "en": "I feel happy."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v044",
+      "headword": "景色",
+      "reading": "けしき",
+      "transcription": "keshiki",
+      "gloss": "scenery",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "travel",
+      "example": {
+        "target": "山の景色がきれいです。",
+        "en": "The mountain scenery is beautiful."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v045",
+      "headword": "産業",
+      "reading": "さんぎょう",
+      "transcription": "sangyō",
+      "gloss": "industry",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "society",
+      "example": {
+        "target": "この町では農業が大切な産業です。",
+        "en": "Farming is an important industry in this town."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v046",
+      "headword": "責任",
+      "reading": "せきにん",
+      "transcription": "sekinin",
+      "gloss": "responsibility",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "work",
+      "example": {
+        "target": "責任を持って仕事をします。",
+        "en": "I work with responsibility."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v047",
+      "headword": "相談",
+      "reading": "そうだん",
+      "transcription": "sōdan",
+      "gloss": "consultation",
+      "pos": "noun",
+      "level": "N3",
+      "topic": "work",
+      "example": {
+        "target": "先生に相談しました。",
+        "en": "I consulted the teacher."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v048",
+      "headword": "対策",
+      "reading": "たいさく",
+      "transcription": "taisaku",
+      "gloss": "countermeasure",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "society",
+      "example": {
+        "target": "暑さへの対策を考えます。",
+        "en": "We think of measures against the heat."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v049",
+      "headword": "傾向",
+      "reading": "けいこう",
+      "transcription": "keikō",
+      "gloss": "tendency, trend",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "society",
+      "example": {
+        "target": "オンラインで買う傾向が強いです。",
+        "en": "There is a strong trend to buy online."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v050",
+      "headword": "実現",
+      "reading": "じつげん",
+      "transcription": "jitsugen",
+      "gloss": "realisation",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "work",
+      "example": {
+        "target": "夢を実現したいです。",
+        "en": "I want to realise my dream."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v051",
+      "headword": "維持",
+      "reading": "いじ",
+      "transcription": "iji",
+      "gloss": "maintenance, keeping",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "society",
+      "example": {
+        "target": "健康を維持するために歩きます。",
+        "en": "I walk to maintain my health."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v052",
+      "headword": "対象",
+      "reading": "たいしょう",
+      "transcription": "taishō",
+      "gloss": "target, subject",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "society",
+      "example": {
+        "target": "子どもが対象の教室です。",
+        "en": "It is a class aimed at children."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v053",
+      "headword": "深刻",
+      "reading": "しんこく",
+      "transcription": "shinkoku",
+      "gloss": "serious",
+      "pos": "adjective",
+      "level": "N2",
+      "topic": "society",
+      "example": {
+        "target": "水不足は深刻な問題です。",
+        "en": "Water shortage is a serious problem."
+      },
+      "meta": {
+        "adjective_type": "na-adjective"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v054",
+      "headword": "柔軟",
+      "reading": "じゅうなん",
+      "transcription": "jūnan",
+      "gloss": "flexible",
+      "pos": "adjective",
+      "level": "N2",
+      "topic": "work",
+      "example": {
+        "target": "柔軟に予定を変えます。",
+        "en": "We change the schedule flexibly."
+      },
+      "meta": {
+        "adjective_type": "na-adjective"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v055",
+      "headword": "効率",
+      "reading": "こうりつ",
+      "transcription": "kōritsu",
+      "gloss": "efficiency",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "work",
+      "example": {
+        "target": "効率よく働く方法を探します。",
+        "en": "I look for a way to work efficiently."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v056",
+      "headword": "課題",
+      "reading": "かだい",
+      "transcription": "kadai",
+      "gloss": "task, issue",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "work",
+      "example": {
+        "target": "残された課題を整理します。",
+        "en": "I organise the remaining issues."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v057",
+      "headword": "普及",
+      "reading": "ふきゅう",
+      "transcription": "fukyū",
+      "gloss": "spread, popularisation",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "society",
+      "example": {
+        "target": "スマホが広く普及しました。",
+        "en": "Smartphones have spread widely."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v058",
+      "headword": "支援",
+      "reading": "しえん",
+      "transcription": "shien",
+      "gloss": "support",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "society",
+      "example": {
+        "target": "地域の支援が必要です。",
+        "en": "Local support is needed."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v059",
+      "headword": "検討",
+      "reading": "けんとう",
+      "transcription": "kentō",
+      "gloss": "examination, consideration",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "work",
+      "example": {
+        "target": "新しい方法を検討しています。",
+        "en": "We are considering a new method."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-v060",
+      "headword": "把握",
+      "reading": "はあく",
+      "transcription": "haaku",
+      "gloss": "grasping, understanding",
+      "pos": "noun",
+      "level": "N2",
+      "topic": "work",
+      "example": {
+        "target": "状況を正確に把握します。",
+        "en": "I grasp the situation accurately."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "ja-g01",
+      "title": "Particles は・が・を・に and です／ます",
+      "level": "N5",
+      "category": "particles and polite form",
+      "form": "Aは Bです / Aが … / Nを Vます / placeに",
+      "explanation": "は marks the topic, what the sentence is about, while が often marks the subject or new information. を marks the direct object of a verb, and に can mark a destination or time. です is the polite copula and ます makes verbs polite.",
+      "examples": [
+        {
+          "target": "私は学生です。",
+          "en": "I am a student.",
+          "note": "は = topic, です = polite 'is'."
+        },
+        {
+          "target": "水を飲みます。",
+          "en": "I drink water.",
+          "note": "を marks the object."
+        },
+        {
+          "target": "駅に行きます。",
+          "en": "I go to the station.",
+          "note": "に marks destination."
+        }
+      ],
+      "commonErrors": [
+        "Using は after every noun, even for objects.",
+        "Forgetting を before a transitive verb."
+      ],
+      "exercise": {
+        "question": "Choose the correct sentence: 'I eat bread.'",
+        "options": [
+          "私はパンは食べます。",
+          "私はパンを食べます。",
+          "私はパンに食べます。",
+          "私はパンが食べます。"
+        ],
+        "answer": 1,
+        "explanations": [
+          "は would make bread a contrasted topic, not the object here.",
+          "Correct: を marks bread as the object.",
+          "に does not mark a direct object.",
+          "が would suggest bread does the eating."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-g02",
+      "title": "The て-form: linking and requests",
+      "level": "N5",
+      "category": "verb form",
+      "form": "Vて、… / Vてください",
+      "explanation": "The て-form links actions in sequence and is used in requests with ください. Godan verbs change their ending in patterned ways, while ichidan verbs simply replace る with て. It is also the base for patterns like ている and てもいい.",
+      "examples": [
+        {
+          "target": "起きて、顔を洗います。",
+          "en": "I get up and wash my face.",
+          "note": "Sequence of actions."
+        },
+        {
+          "target": "ここに名前を書いてください。",
+          "en": "Please write your name here.",
+          "note": "Polite request."
+        }
+      ],
+      "commonErrors": [
+        "Using dictionary form + ください for a request.",
+        "Forgetting 行く → 行って (exception)."
+      ],
+      "exercise": {
+        "question": "What is the て-form of 読む (to read)?",
+        "options": [
+          "読んで",
+          "読いて",
+          "読て",
+          "読みて"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Correct: む → んで.",
+          "読いて is not a form of 読む.",
+          "読て drops a needed sound change.",
+          "読みて uses the stem incorrectly."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-g03",
+      "title": "Wanting to do: 〜たい",
+      "level": "N4",
+      "category": "desire",
+      "form": "V stem + たいです",
+      "explanation": "Attach たい to the verb stem to say you want to do something. It behaves like an i-adjective, so the past is たかった and the negative is たくない. For other people's wishes, Japanese often prefers 〜たがっています.",
+      "examples": [
+        {
+          "target": "日本へ行きたいです。",
+          "en": "I want to go to Japan.",
+          "note": "行く stem 行き + たい."
+        },
+        {
+          "target": "今日は早く寝たくないです。",
+          "en": "I don't want to sleep early today.",
+          "note": "Negative たくない."
+        }
+      ],
+      "commonErrors": [
+        "Saying 行くたい instead of 行きたい.",
+        "Using たい directly for a third person's feelings in plain statements."
+      ],
+      "exercise": {
+        "question": "'I want to drink tea' is:",
+        "options": [
+          "お茶を飲むたいです。",
+          "お茶を飲みたいます。",
+          "お茶を飲みたいです。",
+          "お茶を飲んでたいです。"
+        ],
+        "answer": 2,
+        "explanations": [
+          "たい attaches to the stem 飲み, not 飲む.",
+          "たい conjugates like an adjective, not with ます.",
+          "Correct.",
+          "て-form cannot take たい."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-g04",
+      "title": "Giving reasons: から and ので",
+      "level": "N4",
+      "category": "reason",
+      "form": "〜から / 〜ので",
+      "explanation": "Both から and ので mean 'because'. から is more direct and common in speech, while ので sounds softer and is often preferred in polite or written explanations. With nouns and na-adjectives, ので needs な before it, and から needs だ/です.",
+      "examples": [
+        {
+          "target": "雨だから、家にいます。",
+          "en": "Because it is raining, I stay home.",
+          "note": "Noun + だから."
+        },
+        {
+          "target": "忙しいので、明日連絡します。",
+          "en": "Because I am busy, I will contact you tomorrow.",
+          "note": "Softer reason with ので."
+        }
+      ],
+      "commonErrors": [
+        "学生ので instead of 学生なので.",
+        "Mixing plain and polite styles awkwardly in one sentence."
+      ],
+      "exercise": {
+        "question": "Choose the natural polite reason: 'Because I am a student, …'",
+        "options": [
+          "学生ので、割引があります。",
+          "学生なので、割引があります。",
+          "学生をので、割引があります。",
+          "学生にので、割引があります。"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Nouns need な before ので.",
+          "Correct: 学生なので.",
+          "を cannot join a reason clause.",
+          "に cannot join a reason clause."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-g05",
+      "title": "If / when: 〜たら",
+      "level": "N4",
+      "category": "conditional",
+      "form": "past form + ら",
+      "explanation": "たら is a versatile conditional meaning 'if' or 'when'. Form it from the past tense plus ら: 行った → 行ったら, 暑かった → 暑かったら. It often focuses on what happens after the condition is realised.",
+      "examples": [
+        {
+          "target": "雨が降ったら、家にいます。",
+          "en": "If it rains, I will stay home.",
+          "note": "降った + ら."
+        },
+        {
+          "target": "駅に着いたら、電話してください。",
+          "en": "When you arrive at the station, please call me.",
+          "note": "'When' reading."
+        }
+      ],
+      "commonErrors": [
+        "Building たら from the dictionary form: 行くたら.",
+        "Using たら for a general scientific truth where と fits better."
+      ],
+      "exercise": {
+        "question": "'If it is cheap, I will buy it' — 安い →",
+        "options": [
+          "安いたら買います。",
+          "安いら買います。",
+          "安かったら買います。",
+          "安くたら買います。"
+        ],
+        "answer": 2,
+        "explanations": [
+          "たら needs the past form first.",
+          "安いら is not a form.",
+          "Correct: 安かった + ら.",
+          "安く is the adverbial form, not past."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-g06",
+      "title": "Just did / nothing but: 〜ばかり",
+      "level": "N3",
+      "category": "aspect and emphasis",
+      "form": "Vたばかり / Nばかり",
+      "explanation": "After a past-tense verb, ばかり means 'just did' something recently. After a noun it can mean 'nothing but' or 'only', often with a slightly critical tone. Context decides which meaning is intended.",
+      "examples": [
+        {
+          "target": "日本に来たばかりです。",
+          "en": "I have just come to Japan.",
+          "note": "Recent action."
+        },
+        {
+          "target": "彼はゲームばかりしています。",
+          "en": "He does nothing but play games.",
+          "note": "'Nothing but' with a noun."
+        }
+      ],
+      "commonErrors": [
+        "Using dictionary form + ばかり to mean 'just did'.",
+        "Assuming ばかり is always negative; the 'just did' use is neutral."
+      ],
+      "exercise": {
+        "question": "'I have just eaten' is:",
+        "options": [
+          "食べるばかりです。",
+          "食べたばかりです。",
+          "食べてばかりです。",
+          "食べたいばかりです。"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Dictionary form + ばかり does not mean 'just did'.",
+          "Correct: past form + ばかり.",
+          "食べてばかり suggests doing nothing but eating.",
+          "たい expresses desire, not recency."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-g07",
+      "title": "Not necessarily: 〜わけではない",
+      "level": "N2",
+      "category": "partial negation",
+      "form": "plain form + わけではない",
+      "explanation": "わけではない denies a conclusion or generalisation rather than the fact itself: 'it is not that… / not necessarily'. It is common when correcting a possible misunderstanding. The softer わけでもない also appears.",
+      "examples": [
+        {
+          "target": "忙しいわけではないが、今日は無理だ。",
+          "en": "It is not that I am busy, but today is impossible.",
+          "note": "Correcting an assumption."
+        },
+        {
+          "target": "高いものが必ずいいわけではない。",
+          "en": "Expensive things are not necessarily good.",
+          "note": "Denying a general rule."
+        }
+      ],
+      "commonErrors": [
+        "Using it as a simple 'not' where plain negative is enough.",
+        "Forgetting な after a noun/na-adjective: 学生なわけではない."
+      ],
+      "exercise": {
+        "question": "高いものが必ずいい＿＿＿。",
+        "options": [
+          "わけではない",
+          "ばかりだ",
+          "たいだ",
+          "たらだ"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Correct: 'not necessarily good'.",
+          "ばかり would not fit this meaning.",
+          "たい expresses the speaker's desire.",
+          "たら is a conditional ending."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-g08",
+      "title": "Must be: 〜に違いない",
+      "level": "N2",
+      "category": "inference",
+      "form": "plain form + に違いない",
+      "explanation": "に違いない expresses a confident inference: 'must be / surely'. It is stronger than だろう and is based on evidence the speaker trusts. In speech, にちがいない is often contracted or replaced by はずだ depending on nuance.",
+      "examples": [
+        {
+          "target": "彼はもう着いたに違いない。",
+          "en": "He must have arrived already.",
+          "note": "Confident inference about the past."
+        },
+        {
+          "target": "あの店は人気があるに違いない。",
+          "en": "That shop must be popular.",
+          "note": "Inference from evidence."
+        }
+      ],
+      "commonErrors": [
+        "Using it for your own plans or intentions.",
+        "Confusing it with はずがない, which means 'cannot possibly be'."
+      ],
+      "exercise": {
+        "question": "'She must be tired' (confident inference):",
+        "options": [
+          "彼女は疲れているに違いない。",
+          "彼女は疲れているわけではない。",
+          "彼女は疲れたい。",
+          "彼女は疲れたばかりではない。"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Correct: confident inference.",
+          "わけではない would deny the idea.",
+          "たい would mean she wants to get tired.",
+          "ばかりではない is unnatural here."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "readings": [
+    {
+      "id": "ja-r01",
+      "title": "朝の駅",
+      "level": "N5",
+      "topic": "daily life",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "target": "朝、駅は人が多いです。私は電車で学校へ行きます。電車の中で本を読みます。",
+          "en": "In the morning, the station is crowded. I go to school by train. I read a book on the train."
+        },
+        {
+          "target": "学校の近くに小さい店があります。そこでお茶を買います。今日もいい一日です。",
+          "en": "Near the school there is a small shop. I buy tea there. Today is another good day."
+        }
+      ],
+      "glossary": {
+        "駅": "station",
+        "多い": "many",
+        "近く": "nearby",
+        "店": "shop"
+      },
+      "questions": [
+        {
+          "q": "How does the writer go to school?",
+          "options": [
+            "By bus",
+            "By train",
+            "On foot",
+            "By bicycle"
+          ],
+          "answer": 1,
+          "explanation": "The text says 電車で学校へ行きます."
+        },
+        {
+          "q": "What does the writer buy near school?",
+          "options": [
+            "Bread",
+            "A book",
+            "Tea",
+            "A ticket"
+          ],
+          "answer": 2,
+          "explanation": "そこでお茶を買います — buys tea there."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-r02",
+      "title": "町の図書館",
+      "level": "N3",
+      "topic": "society",
+      "minutes": 5,
+      "paragraphs": [
+        {
+          "target": "私の町では、古い建物が図書館になりました。子どもからお年寄りまで、多くの人が利用しています。週末には読み聞かせの会も開かれ、親子でにぎわいます。",
+          "en": "In my town, an old building became a library. Many people use it, from children to the elderly. On weekends there are story-reading sessions, lively with parents and children."
+        },
+        {
+          "target": "図書館の職員によると、本を借りる人だけでなく、勉強や相談のために来る人も増えているそうです。地域の中心として、大切な場所になっています。",
+          "en": "According to library staff, not only borrowers but also people coming to study or seek advice are increasing. It is becoming an important place as the centre of the community."
+        }
+      ],
+      "glossary": {
+        "建物": "building",
+        "利用する": "to use",
+        "職員": "staff member",
+        "地域": "community, region"
+      },
+      "questions": [
+        {
+          "q": "What was the library building before?",
+          "options": [
+            "A school",
+            "An old building reused",
+            "A station",
+            "A shop"
+          ],
+          "answer": 1,
+          "explanation": "古い建物が図書館になりました."
+        },
+        {
+          "q": "Why else do people come besides borrowing?",
+          "options": [
+            "To eat",
+            "To study or get advice",
+            "To sleep",
+            "To shop"
+          ],
+          "answer": 1,
+          "explanation": "勉強や相談のために来る人."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "ja-r03",
+      "title": "働き方の変化",
+      "level": "N2",
+      "topic": "work",
+      "minutes": 6,
+      "paragraphs": [
+        {
+          "target": "近年、在宅勤務が普及し、働く場所の選択肢が広がった。一方で、対面で話す機会が減り、若い社員が先輩から学ぶ機会をどう維持するかが課題となっている。",
+          "en": "In recent years, working from home has spread and choices of workplace have widened. On the other hand, face-to-face conversation has decreased, and how to maintain chances for young employees to learn from seniors has become an issue."
+        },
+        {
+          "target": "ある会社では、週に一度、全員が出社する日を設けた。効率だけを追求するのではなく、信頼関係を築く時間も必要だという考えからである。柔軟さと一体感の両立が求められている。",
+          "en": "One company set one day a week when everyone comes to the office. The thinking is that time to build trust is needed, not only pursuing efficiency. Balancing flexibility and a sense of unity is required."
+        }
+      ],
+      "glossary": {
+        "在宅勤務": "working from home",
+        "対面": "face to face",
+        "追求する": "to pursue",
+        "両立": "balancing both"
+      },
+      "questions": [
+        {
+          "q": "What problem came with remote work?",
+          "options": [
+            "Higher rent",
+            "Fewer chances to learn from seniors",
+            "Longer commutes",
+            "Fewer computers"
+          ],
+          "answer": 1,
+          "explanation": "若い社員が先輩から学ぶ機会をどう維持するか."
+        },
+        {
+          "q": "Why did the company set an office day?",
+          "options": [
+            "To cut costs",
+            "To build trust, not only efficiency",
+            "To sell products",
+            "To hire more people"
+          ],
+          "answer": 1,
+          "explanation": "信頼関係を築く時間も必要だという考えから."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "characters": {
+    "title": "Kana and starter kanji",
+    "intro": "Japanese uses two kana syllabaries plus kanji. Hiragana is used for native words and grammar endings; katakana mainly for loanwords and emphasis. Start with the 46 basic sounds in each.",
+    "groups": [
+      {
+        "title": "Hiragana (46 basic)",
+        "items": [
+          {
+            "char": "あ",
+            "reading": "a",
+            "meaning": ""
+          },
+          {
+            "char": "い",
+            "reading": "i",
+            "meaning": ""
+          },
+          {
+            "char": "う",
+            "reading": "u",
+            "meaning": ""
+          },
+          {
+            "char": "え",
+            "reading": "e",
+            "meaning": ""
+          },
+          {
+            "char": "お",
+            "reading": "o",
+            "meaning": ""
+          },
+          {
+            "char": "か",
+            "reading": "ka",
+            "meaning": ""
+          },
+          {
+            "char": "き",
+            "reading": "ki",
+            "meaning": ""
+          },
+          {
+            "char": "く",
+            "reading": "ku",
+            "meaning": ""
+          },
+          {
+            "char": "け",
+            "reading": "ke",
+            "meaning": ""
+          },
+          {
+            "char": "こ",
+            "reading": "ko",
+            "meaning": ""
+          },
+          {
+            "char": "さ",
+            "reading": "sa",
+            "meaning": ""
+          },
+          {
+            "char": "し",
+            "reading": "shi",
+            "meaning": ""
+          },
+          {
+            "char": "す",
+            "reading": "su",
+            "meaning": ""
+          },
+          {
+            "char": "せ",
+            "reading": "se",
+            "meaning": ""
+          },
+          {
+            "char": "そ",
+            "reading": "so",
+            "meaning": ""
+          },
+          {
+            "char": "た",
+            "reading": "ta",
+            "meaning": ""
+          },
+          {
+            "char": "ち",
+            "reading": "chi",
+            "meaning": ""
+          },
+          {
+            "char": "つ",
+            "reading": "tsu",
+            "meaning": ""
+          },
+          {
+            "char": "て",
+            "reading": "te",
+            "meaning": ""
+          },
+          {
+            "char": "と",
+            "reading": "to",
+            "meaning": ""
+          },
+          {
+            "char": "な",
+            "reading": "na",
+            "meaning": ""
+          },
+          {
+            "char": "に",
+            "reading": "ni",
+            "meaning": ""
+          },
+          {
+            "char": "ぬ",
+            "reading": "nu",
+            "meaning": ""
+          },
+          {
+            "char": "ね",
+            "reading": "ne",
+            "meaning": ""
+          },
+          {
+            "char": "の",
+            "reading": "no",
+            "meaning": ""
+          },
+          {
+            "char": "は",
+            "reading": "ha",
+            "meaning": ""
+          },
+          {
+            "char": "ひ",
+            "reading": "hi",
+            "meaning": ""
+          },
+          {
+            "char": "ふ",
+            "reading": "fu",
+            "meaning": ""
+          },
+          {
+            "char": "へ",
+            "reading": "he",
+            "meaning": ""
+          },
+          {
+            "char": "ほ",
+            "reading": "ho",
+            "meaning": ""
+          },
+          {
+            "char": "ま",
+            "reading": "ma",
+            "meaning": ""
+          },
+          {
+            "char": "み",
+            "reading": "mi",
+            "meaning": ""
+          },
+          {
+            "char": "む",
+            "reading": "mu",
+            "meaning": ""
+          },
+          {
+            "char": "め",
+            "reading": "me",
+            "meaning": ""
+          },
+          {
+            "char": "も",
+            "reading": "mo",
+            "meaning": ""
+          },
+          {
+            "char": "や",
+            "reading": "ya",
+            "meaning": ""
+          },
+          {
+            "char": "ゆ",
+            "reading": "yu",
+            "meaning": ""
+          },
+          {
+            "char": "よ",
+            "reading": "yo",
+            "meaning": ""
+          },
+          {
+            "char": "ら",
+            "reading": "ra",
+            "meaning": ""
+          },
+          {
+            "char": "り",
+            "reading": "ri",
+            "meaning": ""
+          },
+          {
+            "char": "る",
+            "reading": "ru",
+            "meaning": ""
+          },
+          {
+            "char": "れ",
+            "reading": "re",
+            "meaning": ""
+          },
+          {
+            "char": "ろ",
+            "reading": "ro",
+            "meaning": ""
+          },
+          {
+            "char": "わ",
+            "reading": "wa",
+            "meaning": ""
+          },
+          {
+            "char": "を",
+            "reading": "wo",
+            "meaning": ""
+          },
+          {
+            "char": "ん",
+            "reading": "n",
+            "meaning": ""
+          }
+        ]
+      },
+      {
+        "title": "Katakana (46 basic)",
+        "items": [
+          {
+            "char": "ア",
+            "reading": "a",
+            "meaning": ""
+          },
+          {
+            "char": "イ",
+            "reading": "i",
+            "meaning": ""
+          },
+          {
+            "char": "ウ",
+            "reading": "u",
+            "meaning": ""
+          },
+          {
+            "char": "エ",
+            "reading": "e",
+            "meaning": ""
+          },
+          {
+            "char": "オ",
+            "reading": "o",
+            "meaning": ""
+          },
+          {
+            "char": "カ",
+            "reading": "ka",
+            "meaning": ""
+          },
+          {
+            "char": "キ",
+            "reading": "ki",
+            "meaning": ""
+          },
+          {
+            "char": "ク",
+            "reading": "ku",
+            "meaning": ""
+          },
+          {
+            "char": "ケ",
+            "reading": "ke",
+            "meaning": ""
+          },
+          {
+            "char": "コ",
+            "reading": "ko",
+            "meaning": ""
+          },
+          {
+            "char": "サ",
+            "reading": "sa",
+            "meaning": ""
+          },
+          {
+            "char": "シ",
+            "reading": "shi",
+            "meaning": ""
+          },
+          {
+            "char": "ス",
+            "reading": "su",
+            "meaning": ""
+          },
+          {
+            "char": "セ",
+            "reading": "se",
+            "meaning": ""
+          },
+          {
+            "char": "ソ",
+            "reading": "so",
+            "meaning": ""
+          },
+          {
+            "char": "タ",
+            "reading": "ta",
+            "meaning": ""
+          },
+          {
+            "char": "チ",
+            "reading": "chi",
+            "meaning": ""
+          },
+          {
+            "char": "ツ",
+            "reading": "tsu",
+            "meaning": ""
+          },
+          {
+            "char": "テ",
+            "reading": "te",
+            "meaning": ""
+          },
+          {
+            "char": "ト",
+            "reading": "to",
+            "meaning": ""
+          },
+          {
+            "char": "ナ",
+            "reading": "na",
+            "meaning": ""
+          },
+          {
+            "char": "ニ",
+            "reading": "ni",
+            "meaning": ""
+          },
+          {
+            "char": "ヌ",
+            "reading": "nu",
+            "meaning": ""
+          },
+          {
+            "char": "ネ",
+            "reading": "ne",
+            "meaning": ""
+          },
+          {
+            "char": "ノ",
+            "reading": "no",
+            "meaning": ""
+          },
+          {
+            "char": "ハ",
+            "reading": "ha",
+            "meaning": ""
+          },
+          {
+            "char": "ヒ",
+            "reading": "hi",
+            "meaning": ""
+          },
+          {
+            "char": "フ",
+            "reading": "fu",
+            "meaning": ""
+          },
+          {
+            "char": "ヘ",
+            "reading": "he",
+            "meaning": ""
+          },
+          {
+            "char": "ホ",
+            "reading": "ho",
+            "meaning": ""
+          },
+          {
+            "char": "マ",
+            "reading": "ma",
+            "meaning": ""
+          },
+          {
+            "char": "ミ",
+            "reading": "mi",
+            "meaning": ""
+          },
+          {
+            "char": "ム",
+            "reading": "mu",
+            "meaning": ""
+          },
+          {
+            "char": "メ",
+            "reading": "me",
+            "meaning": ""
+          },
+          {
+            "char": "モ",
+            "reading": "mo",
+            "meaning": ""
+          },
+          {
+            "char": "ヤ",
+            "reading": "ya",
+            "meaning": ""
+          },
+          {
+            "char": "ユ",
+            "reading": "yu",
+            "meaning": ""
+          },
+          {
+            "char": "ヨ",
+            "reading": "yo",
+            "meaning": ""
+          },
+          {
+            "char": "ラ",
+            "reading": "ra",
+            "meaning": ""
+          },
+          {
+            "char": "リ",
+            "reading": "ri",
+            "meaning": ""
+          },
+          {
+            "char": "ル",
+            "reading": "ru",
+            "meaning": ""
+          },
+          {
+            "char": "レ",
+            "reading": "re",
+            "meaning": ""
+          },
+          {
+            "char": "ロ",
+            "reading": "ro",
+            "meaning": ""
+          },
+          {
+            "char": "ワ",
+            "reading": "wa",
+            "meaning": ""
+          },
+          {
+            "char": "ヲ",
+            "reading": "wo",
+            "meaning": ""
+          },
+          {
+            "char": "ン",
+            "reading": "n",
+            "meaning": ""
+          }
+        ]
+      },
+      {
+        "title": "Dakuten and handakuten (hiragana)",
+        "items": [
+          {
+            "char": "が",
+            "reading": "ga",
+            "meaning": ""
+          },
+          {
+            "char": "ぎ",
+            "reading": "gi",
+            "meaning": ""
+          },
+          {
+            "char": "ぐ",
+            "reading": "gu",
+            "meaning": ""
+          },
+          {
+            "char": "げ",
+            "reading": "ge",
+            "meaning": ""
+          },
+          {
+            "char": "ご",
+            "reading": "go",
+            "meaning": ""
+          },
+          {
+            "char": "ざ",
+            "reading": "za",
+            "meaning": ""
+          },
+          {
+            "char": "じ",
+            "reading": "ji",
+            "meaning": ""
+          },
+          {
+            "char": "ず",
+            "reading": "zu",
+            "meaning": ""
+          },
+          {
+            "char": "ぜ",
+            "reading": "ze",
+            "meaning": ""
+          },
+          {
+            "char": "ぞ",
+            "reading": "zo",
+            "meaning": ""
+          },
+          {
+            "char": "だ",
+            "reading": "da",
+            "meaning": ""
+          },
+          {
+            "char": "ぢ",
+            "reading": "ji",
+            "meaning": ""
+          },
+          {
+            "char": "づ",
+            "reading": "zu",
+            "meaning": ""
+          },
+          {
+            "char": "で",
+            "reading": "de",
+            "meaning": ""
+          },
+          {
+            "char": "ど",
+            "reading": "do",
+            "meaning": ""
+          },
+          {
+            "char": "ば",
+            "reading": "ba",
+            "meaning": ""
+          },
+          {
+            "char": "び",
+            "reading": "bi",
+            "meaning": ""
+          },
+          {
+            "char": "ぶ",
+            "reading": "bu",
+            "meaning": ""
+          },
+          {
+            "char": "べ",
+            "reading": "be",
+            "meaning": ""
+          },
+          {
+            "char": "ぼ",
+            "reading": "bo",
+            "meaning": ""
+          },
+          {
+            "char": "ぱ",
+            "reading": "pa",
+            "meaning": ""
+          },
+          {
+            "char": "ぴ",
+            "reading": "pi",
+            "meaning": ""
+          },
+          {
+            "char": "ぷ",
+            "reading": "pu",
+            "meaning": ""
+          },
+          {
+            "char": "ぺ",
+            "reading": "pe",
+            "meaning": ""
+          },
+          {
+            "char": "ぽ",
+            "reading": "po",
+            "meaning": ""
+          }
+        ]
+      },
+      {
+        "title": "Yōon combinations (hiragana)",
+        "items": [
+          {
+            "char": "きゃ",
+            "reading": "kya",
+            "meaning": ""
+          },
+          {
+            "char": "きゅ",
+            "reading": "kyu",
+            "meaning": ""
+          },
+          {
+            "char": "きょ",
+            "reading": "kyo",
+            "meaning": ""
+          },
+          {
+            "char": "しゃ",
+            "reading": "sha",
+            "meaning": ""
+          },
+          {
+            "char": "しゅ",
+            "reading": "shu",
+            "meaning": ""
+          },
+          {
+            "char": "しょ",
+            "reading": "sho",
+            "meaning": ""
+          },
+          {
+            "char": "ちゃ",
+            "reading": "cha",
+            "meaning": ""
+          },
+          {
+            "char": "ちゅ",
+            "reading": "chu",
+            "meaning": ""
+          },
+          {
+            "char": "ちょ",
+            "reading": "cho",
+            "meaning": ""
+          },
+          {
+            "char": "にゃ",
+            "reading": "nya",
+            "meaning": ""
+          },
+          {
+            "char": "にゅ",
+            "reading": "nyu",
+            "meaning": ""
+          },
+          {
+            "char": "にょ",
+            "reading": "nyo",
+            "meaning": ""
+          },
+          {
+            "char": "ひゃ",
+            "reading": "hya",
+            "meaning": ""
+          },
+          {
+            "char": "ひゅ",
+            "reading": "hyu",
+            "meaning": ""
+          },
+          {
+            "char": "ひょ",
+            "reading": "hyo",
+            "meaning": ""
+          },
+          {
+            "char": "みゃ",
+            "reading": "mya",
+            "meaning": ""
+          },
+          {
+            "char": "みゅ",
+            "reading": "myu",
+            "meaning": ""
+          },
+          {
+            "char": "みょ",
+            "reading": "myo",
+            "meaning": ""
+          },
+          {
+            "char": "りゃ",
+            "reading": "rya",
+            "meaning": ""
+          },
+          {
+            "char": "りゅ",
+            "reading": "ryu",
+            "meaning": ""
+          },
+          {
+            "char": "りょ",
+            "reading": "ryo",
+            "meaning": ""
+          },
+          {
+            "char": "ぎゃ",
+            "reading": "gya",
+            "meaning": ""
+          },
+          {
+            "char": "ぎゅ",
+            "reading": "gyu",
+            "meaning": ""
+          },
+          {
+            "char": "ぎょ",
+            "reading": "gyo",
+            "meaning": ""
+          },
+          {
+            "char": "じゃ",
+            "reading": "ja",
+            "meaning": ""
+          },
+          {
+            "char": "じゅ",
+            "reading": "ju",
+            "meaning": ""
+          },
+          {
+            "char": "じょ",
+            "reading": "jo",
+            "meaning": ""
+          },
+          {
+            "char": "びゃ",
+            "reading": "bya",
+            "meaning": ""
+          },
+          {
+            "char": "びゅ",
+            "reading": "byu",
+            "meaning": ""
+          },
+          {
+            "char": "びょ",
+            "reading": "byo",
+            "meaning": ""
+          },
+          {
+            "char": "ぴゃ",
+            "reading": "pya",
+            "meaning": ""
+          },
+          {
+            "char": "ぴゅ",
+            "reading": "pyu",
+            "meaning": ""
+          },
+          {
+            "char": "ぴょ",
+            "reading": "pyo",
+            "meaning": ""
+          }
+        ]
+      },
+      {
+        "title": "Kanji starter (30)",
+        "items": [
+          {
+            "char": "日",
+            "reading": "on: ニチ / kun: ひ",
+            "meaning": "sun, day"
+          },
+          {
+            "char": "月",
+            "reading": "on: ゲツ / kun: つき",
+            "meaning": "moon, month"
+          },
+          {
+            "char": "山",
+            "reading": "on: サン / kun: やま",
+            "meaning": "mountain"
+          },
+          {
+            "char": "川",
+            "reading": "on: セン / kun: かわ",
+            "meaning": "river"
+          },
+          {
+            "char": "田",
+            "reading": "on: デン / kun: た",
+            "meaning": "rice field"
+          },
+          {
+            "char": "人",
+            "reading": "on: ジン / kun: ひと",
+            "meaning": "person"
+          },
+          {
+            "char": "大",
+            "reading": "on: ダイ / kun: おお(きい)",
+            "meaning": "big"
+          },
+          {
+            "char": "小",
+            "reading": "on: ショウ / kun: ちい(さい)",
+            "meaning": "small"
+          },
+          {
+            "char": "学",
+            "reading": "on: ガク / kun: まな(ぶ)",
+            "meaning": "learn"
+          },
+          {
+            "char": "校",
+            "reading": "on: コウ / kun: —",
+            "meaning": "school"
+          },
+          {
+            "char": "先",
+            "reading": "on: セン / kun: さき",
+            "meaning": "ahead, previous"
+          },
+          {
+            "char": "生",
+            "reading": "on: セイ / kun: い(きる)",
+            "meaning": "life, birth"
+          },
+          {
+            "char": "年",
+            "reading": "on: ネン / kun: とし",
+            "meaning": "year"
+          },
+          {
+            "char": "時",
+            "reading": "on: ジ / kun: とき",
+            "meaning": "time"
+          },
+          {
+            "char": "分",
+            "reading": "on: ブン / kun: わ(かる)",
+            "meaning": "minute, part"
+          },
+          {
+            "char": "今",
+            "reading": "on: コン / kun: いま",
+            "meaning": "now"
+          },
+          {
+            "char": "何",
+            "reading": "on: カ / kun: なに",
+            "meaning": "what"
+          },
+          {
+            "char": "見",
+            "reading": "on: ケン / kun: み(る)",
+            "meaning": "see"
+          },
+          {
+            "char": "行",
+            "reading": "on: コウ / kun: い(く)",
+            "meaning": "go"
+          },
+          {
+            "char": "来",
+            "reading": "on: ライ / kun: く(る)",
+            "meaning": "come"
+          },
+          {
+            "char": "食",
+            "reading": "on: ショク / kun: た(べる)",
+            "meaning": "eat, food"
+          },
+          {
+            "char": "飲",
+            "reading": "on: イン / kun: の(む)",
+            "meaning": "drink"
+          },
+          {
+            "char": "買",
+            "reading": "on: バイ / kun: か(う)",
+            "meaning": "buy"
+          },
+          {
+            "char": "話",
+            "reading": "on: ワ / kun: はな(す)",
+            "meaning": "speak, story"
+          },
+          {
+            "char": "語",
+            "reading": "on: ゴ / kun: かた(る)",
+            "meaning": "language"
+          },
+          {
+            "char": "国",
+            "reading": "on: コク / kun: くに",
+            "meaning": "country"
+          },
+          {
+            "char": "車",
+            "reading": "on: シャ / kun: くるま",
+            "meaning": "car, vehicle"
+          },
+          {
+            "char": "電",
+            "reading": "on: デン / kun: —",
+            "meaning": "electricity"
+          },
+          {
+            "char": "雨",
+            "reading": "on: ウ / kun: あめ",
+            "meaning": "rain"
+          },
+          {
+            "char": "天",
+            "reading": "on: テン / kun: あま",
+            "meaning": "heaven, sky"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "は is pronounced 'wa' as a particle, へ as 'e', and を as 'o'.",
+      "Small っ doubles the following consonant; long vowels change meaning, e.g. おばさん vs おばあさん.",
+      "Kanji usually have on (Sino-Japanese) and kun (native) readings; learn them inside words."
+    ]
+  },
+  "pronunciation": {
+    "title": "Japanese pronunciation essentials",
+    "points": [
+      {
+        "title": "Pitch accent basics",
+        "body": "Japanese pitch accent is a pattern of high and low pitch across morae, not stress. Accent can distinguish words, but clear vowels and timing matter more for beginners; listen and imitate whole phrases.",
+        "examples": [
+          "はし (chopsticks, bridge, edge — accent differs)",
+          "ありがとうございます"
+        ]
+      },
+      {
+        "title": "Long vowels",
+        "body": "Vowel length is meaningful. In hiragana, long ō is often written おう and long ē as えい; katakana uses ー.",
+        "examples": [
+          "おばさん (aunt) vs おばあさん (grandmother)",
+          "コーヒー (coffee)"
+        ]
+      },
+      {
+        "title": "Gemination (small っ)",
+        "body": "A small っ marks a held/doubled consonant and counts as one beat. Keep the pause before releasing the next consonant.",
+        "examples": [
+          "きて (come) vs きって (stamp)",
+          "がっこう (school)"
+        ]
+      },
+      {
+        "title": "Vowel devoicing",
+        "body": "High vowels i and u often become whispered between voiceless consonants or at the end of a word after a voiceless consonant.",
+        "examples": [
+          "すき → s(u)ki",
+          "です → des(u)"
+        ]
+      },
+      {
+        "title": "Mora timing",
+        "body": "Each kana is roughly one beat, including ん and small っ. Even timing makes speech much easier to understand.",
+        "examples": [
+          "しんぶん = shi-n-bu-n (4 beats)"
+        ]
+      }
+    ]
+  },
+  "speaking": [
+    {
+      "id": "ja-s01",
+      "title": "Self-introduction",
+      "level": "N5",
+      "scenario": "Introduce yourself to a new classmate.",
+      "prompts": [
+        "Say your name and where you are from.",
+        "Say what you do (student/work).",
+        "Say one hobby and ask a question back."
+      ],
+      "checklist": [
+        "Used です／ます polite forms",
+        "Used は for topic",
+        "Asked a return question"
+      ]
+    },
+    {
+      "id": "ja-s02",
+      "title": "At a café",
+      "level": "N5",
+      "scenario": "Order a drink and ask the price.",
+      "prompts": [
+        "Greet and order one drink with ください.",
+        "Ask how much it is.",
+        "Thank the staff and say goodbye."
+      ],
+      "checklist": [
+        "Used 〜をください",
+        "Used いくらですか",
+        "Used ありがとうございます"
+      ]
+    },
+    {
+      "id": "ja-s03",
+      "title": "Explaining a change of plan",
+      "level": "N3",
+      "scenario": "Tell a friend you cannot come and propose a new time.",
+      "prompts": [
+        "Apologise and give a reason with ので.",
+        "Say what you wanted to do with たい.",
+        "Propose an alternative with たら or a question."
+      ],
+      "checklist": [
+        "Gave a soft reason with ので",
+        "Used たい correctly",
+        "Proposed a new time clearly"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "ja-w01",
+      "title": "My day",
+      "level": "N5",
+      "task": "Write 5–7 sentences about your day using ます forms and time expressions.",
+      "checklist": [
+        "Used は／を／に correctly",
+        "Included at least three verbs",
+        "Ended sentences with です／ます"
+      ],
+      "modelOutline": "Opening (today) → morning → afternoon → evening → closing feeling."
+    },
+    {
+      "id": "ja-w02",
+      "title": "A trip I want to take",
+      "level": "N4",
+      "task": "Write a short paragraph about a place you want to visit and why, using たい and から／ので.",
+      "checklist": [
+        "Used 〜たい at least twice",
+        "Gave reasons",
+        "Used past or future time markers"
+      ],
+      "modelOutline": "Place → reasons → what you want to do there → closing."
+    },
+    {
+      "id": "ja-w03",
+      "title": "Balancing remote and office work",
+      "level": "N2",
+      "task": "Write 200–300 characters giving your view, using わけではない and に違いない once each.",
+      "checklist": [
+        "Stated a clear opinion",
+        "Acknowledged the other side",
+        "Used both target patterns naturally"
+      ],
+      "modelOutline": "Opinion → benefit → drawback (わけではない) → conclusion (に違いない)."
+    }
+  ],
+  "exam": {
+    "title": "Japanese mixed practice (N5–N2)",
+    "note": "Unofficial original practice. Not an official test.",
+    "minutes": 10,
+    "questions": [
+      {
+        "q": "「水」の読み方は？",
+        "options": [
+          "みず",
+          "かわ",
+          "あめ",
+          "うみ"
+        ],
+        "answer": 0,
+        "explanation": "水 is read みず (mizu).",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Choose: 私はパンを＿＿＿。",
+        "options": [
+          "飲みます",
+          "食べます",
+          "行きます",
+          "見ます"
+        ],
+        "answer": 1,
+        "explanation": "Bread is eaten: 食べます.",
+        "skill": "grammar"
+      },
+      {
+        "q": "「忙しい」の意味は？",
+        "options": [
+          "free",
+          "busy",
+          "quiet",
+          "early"
+        ],
+        "answer": 1,
+        "explanation": "忙しい means busy.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "雨が降ったら、＿＿＿。",
+        "options": [
+          "家にいます",
+          "家にいました昨日",
+          "家は水です",
+          "家を食べます"
+        ],
+        "answer": 0,
+        "explanation": "たら conditional with a future plan: 家にいます.",
+        "skill": "grammar"
+      },
+      {
+        "q": "「環境」に最も近い意味は？",
+        "options": [
+          "environment",
+          "meeting",
+          "habit",
+          "scenery"
+        ],
+        "answer": 0,
+        "explanation": "環境 = environment.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "彼はゲーム＿＿＿しています。(nothing but)",
+        "options": [
+          "ばかり",
+          "たい",
+          "たら",
+          "ので"
+        ],
+        "answer": 0,
+        "explanation": "Noun + ばかり = nothing but.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Passage: 朝、駅は人が多いです。What is crowded?",
+        "options": [
+          "The school",
+          "The station",
+          "The shop",
+          "The train only"
+        ],
+        "answer": 1,
+        "explanation": "駅は人が多い = the station has many people.",
+        "skill": "reading"
+      },
+      {
+        "q": "高いものが必ずいい＿＿＿。",
+        "options": [
+          "わけではない",
+          "に違いない",
+          "ばかりだ",
+          "たい"
+        ],
+        "answer": 0,
+        "explanation": "'Not necessarily good' needs わけではない.",
+        "skill": "grammar"
+      },
+      {
+        "q": "「検討する」に近いのは？",
+        "options": [
+          "to consider carefully",
+          "to forget",
+          "to arrive",
+          "to collect"
+        ],
+        "answer": 0,
+        "explanation": "検討 = examination/consideration.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "あの店は人気がある＿＿＿。(must be)",
+        "options": [
+          "に違いない",
+          "わけではない",
+          "たら",
+          "ばかり"
+        ],
+        "answer": 0,
+        "explanation": "Confident inference: に違いない.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Passage idea: 在宅勤務が普及した means…",
+        "options": [
+          "Remote work has spread",
+          "Offices closed forever",
+          "Trains stopped",
+          "Schools increased"
+        ],
+        "answer": 0,
+        "explanation": "普及 = spread/popularisation.",
+        "skill": "reading"
+      },
+      {
+        "q": "「柔軟」の読み方は？",
+        "options": [
+          "じゅうなん",
+          "しんこく",
+          "こうりつ",
+          "たいさく"
+        ],
+        "answer": 0,
+        "explanation": "柔軟 is read じゅうなん.",
+        "skill": "vocabulary"
+      }
+    ]
+  }
+}

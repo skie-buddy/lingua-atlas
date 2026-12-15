@@ -1,0 +1,1910 @@
+{
+  "language": "es",
+  "name": "Spanish",
+  "nativeName": "Español",
+  "framework": "CEFR",
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "examName": "DELE-style practice (unofficial)",
+  "vocab": [
+    {
+      "id": "es-v001",
+      "headword": "casa",
+      "reading": "",
+      "transcription": "/ˈkasa/",
+      "gloss": "house",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "La casa está cerca de un parque pequeño.",
+        "en": "The house is near a small park."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "casas"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v002",
+      "headword": "agua",
+      "reading": "",
+      "transcription": "/ˈaɣwa/",
+      "gloss": "water",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "food and drink",
+      "example": {
+        "target": "Bebo un vaso de agua cada mañana.",
+        "en": "I drink a glass of water every morning."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "f",
+        "plural": "aguas",
+        "note": "Feminine noun; el agua in the singular for sound, las aguas in the plural."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v003",
+      "headword": "amigo",
+      "reading": "",
+      "transcription": "/aˈmiɣo/",
+      "gloss": "friend",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "people",
+      "example": {
+        "target": "Mi amigo vive en la misma calle.",
+        "en": "My friend lives on the same street."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "amigos",
+        "feminine": "amiga"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v004",
+      "headword": "ciudad",
+      "reading": "",
+      "transcription": "/θjuˈðað/",
+      "gloss": "city",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "places",
+      "example": {
+        "target": "La ciudad está muy tranquila por la noche.",
+        "en": "The city is very quiet at night."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "ciudades"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v005",
+      "headword": "comer",
+      "reading": "",
+      "transcription": "/koˈmeɾ/",
+      "gloss": "to eat",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "food and drink",
+      "example": {
+        "target": "Hoy comemos juntos en casa.",
+        "en": "Today we are eating together at home."
+      },
+      "meta": {
+        "conjugation": "regular -er"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v006",
+      "headword": "ir",
+      "reading": "",
+      "transcription": "/iɾ/",
+      "gloss": "to go",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "Ella va al trabajo en autobús.",
+        "en": "She goes to work by bus."
+      },
+      "meta": {
+        "conjugation": "irregular: voy, vas, va, vamos, vais, van"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v007",
+      "headword": "grande",
+      "reading": "",
+      "transcription": "/ˈɡɾande/",
+      "gloss": "big",
+      "pos": "adjective",
+      "level": "A1",
+      "topic": "descriptions",
+      "example": {
+        "target": "El árbol del parque es muy grande.",
+        "en": "The tree in the park is very big."
+      },
+      "meta": {
+        "feminine": "grande"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v008",
+      "headword": "hoy",
+      "reading": "",
+      "transcription": "/oi/",
+      "gloss": "today",
+      "pos": "adverb",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "Hoy tengo mucho tiempo para mi familia.",
+        "en": "Today I have a lot of time for my family."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v009",
+      "headword": "mañana",
+      "reading": "",
+      "transcription": "/maˈɲana/",
+      "gloss": "morning / tomorrow",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "Por la mañana tomo té sin azúcar.",
+        "en": "In the morning I drink tea without sugar."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "mañanas",
+        "note": "Also an adverb meaning 'tomorrow': Mañana viajo."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v010",
+      "headword": "tiempo",
+      "reading": "",
+      "transcription": "/ˈtjempo/",
+      "gloss": "time / weather",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "¿Tienes tiempo el fin de semana para pasear?",
+        "en": "Do you have time at the weekend for a walk?"
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "tiempos"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v011",
+      "headword": "escuela",
+      "reading": "",
+      "transcription": "/esˈkwela/",
+      "gloss": "school",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "education",
+      "example": {
+        "target": "Los niños aprenden palabras nuevas en la escuela.",
+        "en": "The children learn new words at school."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "escuelas"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v012",
+      "headword": "trabajo",
+      "reading": "",
+      "transcription": "/tɾaˈβaxo/",
+      "gloss": "work / job",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "work",
+      "example": {
+        "target": "Mi trabajo empieza a las ocho.",
+        "en": "My work begins at eight."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "trabajos"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v013",
+      "headword": "comprar",
+      "reading": "",
+      "transcription": "/komˈpɾaɾ/",
+      "gloss": "to buy",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "shopping",
+      "example": {
+        "target": "Él compra pan y queso en el mercado.",
+        "en": "He buys bread and cheese at the market."
+      },
+      "meta": {
+        "conjugation": "regular -ar"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v014",
+      "headword": "hablar",
+      "reading": "",
+      "transcription": "/aˈβlaɾ/",
+      "gloss": "to speak",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "communication",
+      "example": {
+        "target": "Ella habla despacio y con claridad.",
+        "en": "She speaks slowly and clearly."
+      },
+      "meta": {
+        "conjugation": "regular -ar"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v015",
+      "headword": "pequeño",
+      "reading": "",
+      "transcription": "/peˈkeɲo/",
+      "gloss": "small",
+      "pos": "adjective",
+      "level": "A1",
+      "topic": "descriptions",
+      "example": {
+        "target": "Nuestra habitación es pequeña pero luminosa.",
+        "en": "Our room is small but bright."
+      },
+      "meta": {
+        "feminine": "pequeña"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v016",
+      "headword": "calle",
+      "reading": "",
+      "transcription": "/ˈkaʎe/",
+      "gloss": "street",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "places",
+      "example": {
+        "target": "Esta calle lleva directamente a la estación.",
+        "en": "This street leads straight to the station."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "calles"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v017",
+      "headword": "niño",
+      "reading": "",
+      "transcription": "/ˈniɲo/",
+      "gloss": "child / boy",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "people",
+      "example": {
+        "target": "El niño juega con una pelota roja.",
+        "en": "The child is playing with a red ball."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "niños",
+        "feminine": "niña"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v018",
+      "headword": "gracias",
+      "reading": "",
+      "transcription": "/ˈɡɾaθjas/",
+      "gloss": "thank you",
+      "pos": "expression",
+      "level": "A1",
+      "topic": "communication",
+      "example": {
+        "target": "Gracias por tu ayuda ayer.",
+        "en": "Thank you for your help yesterday."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v019",
+      "headword": "viaje",
+      "reading": "",
+      "transcription": "/ˈbjaxe/",
+      "gloss": "journey / trip",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "Nuestro viaje empieza el viernes por la mañana.",
+        "en": "Our trip begins on Friday morning."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "viajes"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v020",
+      "headword": "salud",
+      "reading": "",
+      "transcription": "/saˈluð/",
+      "gloss": "health",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "health",
+      "example": {
+        "target": "Dormir bien es bueno para la salud.",
+        "en": "Sleeping well is good for your health."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "—"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v021",
+      "headword": "decidir",
+      "reading": "",
+      "transcription": "/deθiˈðiɾ/",
+      "gloss": "to decide",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "Tenemos que decidir hoy la fecha.",
+        "en": "We have to decide the date today."
+      },
+      "meta": {
+        "conjugation": "regular -ir"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v022",
+      "headword": "intentar",
+      "reading": "",
+      "transcription": "/intenˈtaɾ/",
+      "gloss": "to try",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "Intento leer diez minutos cada día.",
+        "en": "I try to read for ten minutes every day."
+      },
+      "meta": {
+        "conjugation": "regular -ar"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v023",
+      "headword": "importante",
+      "reading": "",
+      "transcription": "/impoɾˈtante/",
+      "gloss": "important",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "descriptions",
+      "example": {
+        "target": "Es importante leer las reglas antes.",
+        "en": "It is important to read the rules beforehand."
+      },
+      "meta": {
+        "feminine": "importante"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v024",
+      "headword": "quizás",
+      "reading": "",
+      "transcription": "/kiˈθas/",
+      "gloss": "perhaps",
+      "pos": "adverb",
+      "level": "A2",
+      "topic": "communication",
+      "example": {
+        "target": "Quizás venimos el domingo de visita.",
+        "en": "Perhaps we will come to visit on Sunday."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v025",
+      "headword": "estación",
+      "reading": "",
+      "transcription": "/estaˈθjon/",
+      "gloss": "station / season",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "La estación está a cinco minutos de aquí.",
+        "en": "The station is five minutes from here."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "estaciones"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v026",
+      "headword": "cuenta",
+      "reading": "",
+      "transcription": "/ˈkwenta/",
+      "gloss": "bill / account",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "money",
+      "example": {
+        "target": "¿Nos trae la cuenta, por favor?",
+        "en": "Can you bring us the bill, please?"
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "cuentas"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v027",
+      "headword": "coche",
+      "reading": "",
+      "transcription": "/ˈkotʃe/",
+      "gloss": "car",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "El coche está aparcado junto a la puerta.",
+        "en": "The car is parked next to the door."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "coches",
+        "variant": "Spain: coche; much of Latin America: carro or auto."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v028",
+      "headword": "llegar",
+      "reading": "",
+      "transcription": "/ʎeˈɣaɾ/",
+      "gloss": "to arrive",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "El tren llega a las nueve.",
+        "en": "The train arrives at nine."
+      },
+      "meta": {
+        "conjugation": "regular -ar (llegué in preterite yo form)"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v029",
+      "headword": "invitar",
+      "reading": "",
+      "transcription": "/imbiˈtaɾ/",
+      "gloss": "to invite",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "people",
+      "example": {
+        "target": "Ella invita a sus vecinos a cenar.",
+        "en": "She invites her neighbours to dinner."
+      },
+      "meta": {
+        "conjugation": "regular -ar",
+        "variant": "Address forms: Spain vosotros invitáis; Latin America (and formal Spain) ustedes invitan."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v030",
+      "headword": "cansado",
+      "reading": "",
+      "transcription": "/kanˈsaðo/",
+      "gloss": "tired",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "health",
+      "example": {
+        "target": "Después del viaje largo estaba muy cansado.",
+        "en": "After the long journey I was very tired."
+      },
+      "meta": {
+        "feminine": "cansada"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v031",
+      "headword": "cita",
+      "reading": "",
+      "transcription": "/ˈθita/",
+      "gloss": "appointment",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "Mi cita con el médico es el martes.",
+        "en": "My doctor's appointment is on Tuesday."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "citas"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v032",
+      "headword": "experiencia",
+      "reading": "",
+      "transcription": "/ekspeˈɾjenθja/",
+      "gloss": "experience",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "work",
+      "example": {
+        "target": "Ella tiene mucha experiencia con equipos nuevos.",
+        "en": "She has a lot of experience with new teams."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "experiencias"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v033",
+      "headword": "ordenador",
+      "reading": "",
+      "transcription": "/oɾðenaˈðoɾ/",
+      "gloss": "computer",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "technology",
+      "example": {
+        "target": "Trabajo con el ordenador en casa.",
+        "en": "I work with the computer at home."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "ordenadores",
+        "variant": "Spain: ordenador; much of Latin America: computadora."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v034",
+      "headword": "responsabilidad",
+      "reading": "",
+      "transcription": "/responsaβiliˈðað/",
+      "gloss": "responsibility",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "Cada persona tiene responsabilidad por sus decisiones.",
+        "en": "Each person has responsibility for their decisions."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "responsabilidades"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v035",
+      "headword": "desarrollo",
+      "reading": "",
+      "transcription": "/desaˈroʎo/",
+      "gloss": "development",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "El desarrollo de la ciudad avanza rápido.",
+        "en": "The development of the city is progressing quickly."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "desarrollos"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v036",
+      "headword": "sin embargo",
+      "reading": "",
+      "transcription": "/sin emˈbaɾɣo/",
+      "gloss": "however",
+      "pos": "expression",
+      "level": "B1",
+      "topic": "communication",
+      "example": {
+        "target": "La oferta es buena; sin embargo, termina el viernes.",
+        "en": "The offer is good; however, it ends on Friday."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v037",
+      "headword": "evitar",
+      "reading": "",
+      "transcription": "/eβiˈtaɾ/",
+      "gloss": "to avoid",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "daily life",
+      "example": {
+        "target": "Queremos evitar gastos innecesarios.",
+        "en": "We want to avoid unnecessary expenses."
+      },
+      "meta": {
+        "conjugation": "regular -ar"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v038",
+      "headword": "considerar",
+      "reading": "",
+      "transcription": "/konsiðeˈɾaɾ/",
+      "gloss": "to consider",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "work",
+      "example": {
+        "target": "Hay que considerar la opinión de todos.",
+        "en": "Everyone's opinion must be considered."
+      },
+      "meta": {
+        "conjugation": "regular -ar"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v039",
+      "headword": "requisito",
+      "reading": "",
+      "transcription": "/rekiˈsito/",
+      "gloss": "requirement",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "education",
+      "example": {
+        "target": "Un buen nivel de idioma es un requisito importante.",
+        "en": "A good language level is an important requirement."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "requisitos"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v040",
+      "headword": "fiable",
+      "reading": "",
+      "transcription": "/ˈfjaβle/",
+      "gloss": "reliable",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "people",
+      "example": {
+        "target": "Es fiable y siempre responde rápido.",
+        "en": "He is reliable and always replies quickly."
+      },
+      "meta": {
+        "feminine": "fiable"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v041",
+      "headword": "contexto",
+      "reading": "",
+      "transcription": "/konˈtesto/",
+      "gloss": "context",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "ideas",
+      "example": {
+        "target": "En este contexto, un ejemplo ayuda mucho.",
+        "en": "In this context, an example helps a lot."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "contextos"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v042",
+      "headword": "en cambio",
+      "reading": "",
+      "transcription": "/en ˈkambjo/",
+      "gloss": "on the other hand",
+      "pos": "expression",
+      "level": "B1",
+      "topic": "communication",
+      "example": {
+        "target": "Yo prefiero el tren; en cambio, ella prefiere el autobús.",
+        "en": "I prefer the train; on the other hand, she prefers the bus."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v043",
+      "headword": "darse cuenta",
+      "reading": "",
+      "transcription": "/ˈdaɾse ˈkwenta/",
+      "gloss": "to realise / notice",
+      "pos": "expression",
+      "level": "B1",
+      "topic": "ideas",
+      "example": {
+        "target": "Se dio cuenta de que faltaba un documento.",
+        "en": "She realised that a document was missing."
+      },
+      "meta": {
+        "note": "Reflexive expression, followed by de que + clause."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v044",
+      "headword": "opinión",
+      "reading": "",
+      "transcription": "/opiˈnjon/",
+      "gloss": "opinion",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "communication",
+      "example": {
+        "target": "En mi opinión, deberíamos empezar antes.",
+        "en": "In my opinion, we should begin earlier."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "opiniones"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-v045",
+      "headword": "futuro",
+      "reading": "",
+      "transcription": "/fuˈtuɾo/",
+      "gloss": "future",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "Planificamos hoy para un futuro mejor.",
+        "en": "We are planning today for a better future."
+      },
+      "meta": {
+        "article": "el",
+        "gender": "m",
+        "plural": "futuros"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es-g01",
+      "title": "Ser vs estar (to be)",
+      "level": "A1",
+      "category": "verbs",
+      "form": "ser: identity, origin, traits · estar: location, states, feelings",
+      "explanation": "Spanish has two verbs for 'to be'. Ser describes what something is — identity, origin, profession and lasting traits. Estar describes where something is and how it is right now — location, feelings and temporary states. Ask yourself: is it a definition (ser) or a condition/location (estar)?",
+      "examples": [
+        {
+          "target": "Ella es profesora.",
+          "en": "She is a teacher.",
+          "note": "Profession/identity: ser."
+        },
+        {
+          "target": "Ella está cansada hoy.",
+          "en": "She is tired today.",
+          "note": "Temporary state: estar."
+        },
+        {
+          "target": "El museo está cerca de la estación.",
+          "en": "The museum is near the station.",
+          "note": "Location: estar."
+        }
+      ],
+      "commonErrors": [
+        "Using ser for location: 'El museo es cerca' is wrong — location takes estar.",
+        "Using estar for origin or profession."
+      ],
+      "exercise": {
+        "question": "Complete: 'Nosotros ___ de México.'",
+        "options": [
+          "estamos",
+          "somos",
+          "están",
+          "es"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Origin takes ser, not estar.",
+          "Correct: somos de México (ser for origin).",
+          "Están is estar for ellos/ustedes, and origin needs ser.",
+          "Es is the él/ella form of ser."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-g02",
+      "title": "Por vs para",
+      "level": "A2",
+      "category": "prepositions",
+      "form": "para: purpose, destination, deadline · por: cause, exchange, through, duration",
+      "explanation": "Para points forward: purpose, recipient, destination and deadlines. Por looks at causes and paths: reason, exchange, movement through a place and periods of time. A quick test: if you can say 'in order to' or 'intended for', choose para; if you mean 'because of' or 'in exchange for', choose por.",
+      "examples": [
+        {
+          "target": "Estudio español para viajar.",
+          "en": "I study Spanish in order to travel.",
+          "note": "Purpose: para + infinitive."
+        },
+        {
+          "target": "Gracias por tu ayuda.",
+          "en": "Thank you for your help.",
+          "note": "Cause/reason: por."
+        },
+        {
+          "target": "Este regalo es para ti.",
+          "en": "This gift is for you.",
+          "note": "Recipient: para."
+        }
+      ],
+      "commonErrors": [
+        "Translating every English 'for' as para — 'thanks for' is gracias por.",
+        "Using por for deadlines; 'by Friday' is para el viernes."
+      ],
+      "exercise": {
+        "question": "Complete: 'Salimos mañana ___ Madrid.' (destination)",
+        "options": [
+          "por",
+          "para",
+          "de",
+          "en"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Por would mean passing through or because of Madrid.",
+          "Correct: para marks the destination.",
+          "De would mean 'from Madrid'.",
+          "En does not mark a destination after salir here."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-g03",
+      "title": "Preterite vs imperfect",
+      "level": "A2",
+      "category": "verbs",
+      "form": "preterite: completed events · imperfect: background, habits, ongoing past",
+      "explanation": "Both tenses talk about the past, but from different angles. The preterite (fui, hablé) presents events as completed with clear edges. The imperfect (iba, hablaba) sets the scene: habits, descriptions and actions in progress when something else happened. Stories often mix them: imperfect for the background, preterite for what happened.",
+      "examples": [
+        {
+          "target": "Ayer fui al mercado y compré pan.",
+          "en": "Yesterday I went to the market and bought bread.",
+          "note": "Completed events: preterite."
+        },
+        {
+          "target": "Cuando era niño, jugaba en este parque.",
+          "en": "When I was a child, I used to play in this park.",
+          "note": "Habit/background: imperfect."
+        },
+        {
+          "target": "Llovía cuando salimos de casa.",
+          "en": "It was raining when we left home.",
+          "note": "Ongoing background (imperfect) + event (preterite)."
+        }
+      ],
+      "commonErrors": [
+        "Using the preterite for childhood habits ('cuando fui niño' for 'when I was a child').",
+        "Using the imperfect for a single completed action with a clear end point."
+      ],
+      "exercise": {
+        "question": "Complete: 'Anoche ___ una película entera.' (ver, completed)",
+        "options": [
+          "veía",
+          "vi",
+          "veo",
+          "veré"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Veía is imperfect — background or habit, not one completed film.",
+          "Correct: vi, preterite for a completed event.",
+          "Veo is present tense.",
+          "Veré is future tense."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-g04",
+      "title": "Reflexive verbs",
+      "level": "A2",
+      "category": "verbs",
+      "form": "me/te/se/nos/os/se + verb: me levanto, se llama",
+      "explanation": "Reflexive verbs describe actions you do to or for yourself, such as levantarse (to get up) and llamarse (to be called). The small pronoun changes with the subject: me, te, se, nos, os, se. It normally goes before the conjugated verb, or attaches to an infinitive or gerund.",
+      "examples": [
+        {
+          "target": "Me levanto a las seis.",
+          "en": "I get up at six.",
+          "note": "Me matches yo."
+        },
+        {
+          "target": "¿Cómo te llamas?",
+          "en": "What is your name?",
+          "note": "Te matches tú."
+        },
+        {
+          "target": "Ellos se acuestan temprano.",
+          "en": "They go to bed early.",
+          "note": "Se matches ellos."
+        }
+      ],
+      "commonErrors": [
+        "Forgetting the reflexive pronoun: 'Levanto a las seis' means lifting something else.",
+        "Using the wrong pronoun, e.g. 'yo se levanta'."
+      ],
+      "exercise": {
+        "question": "Complete: 'Nosotros ___ despertamos a las siete.'",
+        "options": [
+          "se",
+          "me",
+          "nos",
+          "os"
+        ],
+        "answer": 2,
+        "explanations": [
+          "Se is for él/ella/ellos/usted(es).",
+          "Me is for yo.",
+          "Correct: nos matches nosotros.",
+          "Os is for vosotros (mainly Spain)."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-g05",
+      "title": "Gustar (to like)",
+      "level": "A1",
+      "category": "verbs",
+      "form": "me/te/le/nos/os/les gusta + singular · gustan + plural",
+      "explanation": "Gustar works backwards compared with English: the thing liked is the subject, and the person is an indirect object. So 'me gusta el té' is literally 'tea pleases me'. Use gusta with singular nouns and infinitives, and gustan with plural nouns.",
+      "examples": [
+        {
+          "target": "Me gusta el té.",
+          "en": "I like tea.",
+          "note": "Singular subject el té: gusta."
+        },
+        {
+          "target": "Nos gustan los libros de historia.",
+          "en": "We like history books.",
+          "note": "Plural subject los libros: gustan."
+        },
+        {
+          "target": "¿Te gusta viajar?",
+          "en": "Do you like travelling?",
+          "note": "Infinitive: gusta."
+        }
+      ],
+      "commonErrors": [
+        "Saying 'yo gusto el té' — the person is not the subject of gustar.",
+        "Using gusta with plural nouns: 'me gusta los libros' should be gustan."
+      ],
+      "exercise": {
+        "question": "Complete: 'A ella le ___ las canciones tranquilas.'",
+        "options": [
+          "gusta",
+          "gustan",
+          "gusto",
+          "gustas"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Gusta is for singular subjects; canciones is plural.",
+          "Correct: plural subject takes gustan.",
+          "Gusto would mean 'I please (someone)'.",
+          "Gustas is the tú form and does not fit this structure."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-g06",
+      "title": "The subjunctive: an introduction",
+      "level": "B1",
+      "category": "verbs",
+      "form": "quiero que / es importante que + subjunctive: vengas, hables, sea",
+      "explanation": "The present subjunctive appears after expressions of wanting, recommending, doubting or judging when the subject changes: 'quiero que vengas' (I want you to come). Regular forms swap the vowel: -ar verbs take e-endings (hable) and -er/-ir verbs take a-endings (coma, viva). Start by recognising it after que; producing it fluently comes with practice.",
+      "examples": [
+        {
+          "target": "Quiero que vengas mañana.",
+          "en": "I want you to come tomorrow.",
+          "note": "Wanting + new subject: subjunctive vengas."
+        },
+        {
+          "target": "Es importante que descanses.",
+          "en": "It is important that you rest.",
+          "note": "Judgement + que: descanses."
+        },
+        {
+          "target": "Busco un piso que tenga luz.",
+          "en": "I am looking for a flat that has light.",
+          "note": "Unknown/indefinite thing: tenga."
+        }
+      ],
+      "commonErrors": [
+        "Using the indicative after 'quiero que': 'quiero que vienes' is wrong.",
+        "Using the subjunctive when the subject does not change — say 'quiero venir', not 'quiero que yo venga' in normal speech."
+      ],
+      "exercise": {
+        "question": "Complete: 'Espero que tú ___ bien.' (estar)",
+        "options": [
+          "estás",
+          "estés",
+          "estar",
+          "estoy"
+        ],
+        "answer": 1,
+        "explanations": [
+          "Estás is indicative; esperar que triggers the subjunctive.",
+          "Correct: estés is the subjunctive of estar for tú.",
+          "An infinitive cannot follow que with a stated subject here.",
+          "Estoy is the yo indicative form."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "readings": [
+    {
+      "id": "es-r01",
+      "title": "Una mañana en la ciudad",
+      "level": "A1",
+      "topic": "daily life",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "target": "Ana se levanta a las siete. Toma un té y come un desayuno pequeño. Después va al trabajo a pie.",
+          "en": "Ana gets up at seven. She has a tea and eats a small breakfast. Afterwards she walks to work."
+        },
+        {
+          "target": "La calle está todavía tranquila. Un niño va en bicicleta a la escuela y un señor mayor compra pan en el mercado.",
+          "en": "The street is still quiet. A child rides a bicycle to school and an older man buys bread at the market."
+        },
+        {
+          "target": "Ana sonríe. Le gusta su ciudad por la mañana porque todo es lento y amable.",
+          "en": "Ana smiles. She likes her city in the morning because everything is slow and friendly."
+        }
+      ],
+      "glossary": {
+        "levantarse": "to get up",
+        "a pie": "on foot",
+        "todavía": "still / yet",
+        "sonreír": "to smile"
+      },
+      "questions": [
+        {
+          "q": "¿A qué hora se levanta Ana?",
+          "options": [
+            "A las seis",
+            "A las siete",
+            "A las ocho",
+            "A las nueve"
+          ],
+          "answer": 1,
+          "explanation": "The first sentence says she gets up at seven."
+        },
+        {
+          "q": "¿Cómo va Ana al trabajo?",
+          "options": [
+            "En autobús",
+            "En bicicleta",
+            "A pie",
+            "En tren"
+          ],
+          "answer": 2,
+          "explanation": "She walks: 'va al trabajo a pie'."
+        },
+        {
+          "q": "¿Por qué le gusta su ciudad por la mañana?",
+          "options": [
+            "Porque es grande",
+            "Porque todo es lento y amable",
+            "Porque hay muchos coches",
+            "Porque el mercado está cerrado"
+          ],
+          "answer": 1,
+          "explanation": "The last sentence gives this reason with porque."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "es-r02",
+      "title": "Un fin de semana junto al lago",
+      "level": "A2",
+      "topic": "travel",
+      "minutes": 4,
+      "paragraphs": [
+        {
+          "target": "El fin de semana pasado, Jorge y Marta viajaron a un lago. Hacía sol y encontraron una habitación pequeña en un hotel junto al agua.",
+          "en": "Last weekend, Jorge and Marta travelled to a lake. It was sunny and they found a small room in a hotel next to the water."
+        },
+        {
+          "target": "El sábado alquilaron bicicletas y dieron la vuelta al lago. En el camino almorzaron en un pueblo e hicieron muchas fotos.",
+          "en": "On Saturday they rented bicycles and went around the lake. On the way they had lunch in a village and took many photos."
+        },
+        {
+          "target": "Por la noche estaban cansados pero contentos. Marta dijo: «El viaje fue corto, pero vivimos muchas cosas». El año que viene quieren volver.",
+          "en": "At night they were tired but happy. Marta said: 'The trip was short, but we experienced many things.' Next year they want to return."
+        }
+      ],
+      "glossary": {
+        "lago": "lake",
+        "alquilar": "to rent",
+        "dar la vuelta": "to go around",
+        "volver": "to return"
+      },
+      "questions": [
+        {
+          "q": "¿Cómo era el tiempo el fin de semana?",
+          "options": [
+            "Lluvioso y frío",
+            "Hacía sol",
+            "Ventoso y gris",
+            "Nevaba"
+          ],
+          "answer": 1,
+          "explanation": "The text says it was sunny: 'Hacía sol'."
+        },
+        {
+          "q": "¿Qué hicieron Jorge y Marta el sábado?",
+          "options": [
+            "Nadaron en el lago",
+            "Dieron la vuelta al lago en bicicleta",
+            "Durmieron en el hotel",
+            "Fueron a la ciudad"
+          ],
+          "answer": 1,
+          "explanation": "They rented bicycles and went around the lake."
+        },
+        {
+          "q": "¿Qué quieren hacer el año que viene?",
+          "options": [
+            "Comprar un hotel",
+            "Volver al lago",
+            "Quedarse en casa",
+            "Ir al mar"
+          ],
+          "answer": 1,
+          "explanation": "Marta says they want to return next year."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "characters": {
+    "title": "Alphabet & sounds",
+    "intro": "Spanish uses the Latin alphabet plus one extra letter, ñ. Spelling is very regular: once you know the few special rules for c, g, h, ll, ñ and the written accents, you can pronounce almost any word you see.",
+    "groups": [
+      {
+        "title": "Special letters",
+        "items": [
+          {
+            "char": "ñ",
+            "reading": "/ɲ/",
+            "meaning": "example: niño (child), mañana (morning/tomorrow)"
+          },
+          {
+            "char": "h",
+            "reading": "silent",
+            "meaning": "example: hoy (today), hablar (to speak); h is never pronounced"
+          },
+          {
+            "char": "ll",
+            "reading": "/ʎ/ or /ʝ/",
+            "meaning": "example: calle (street), llegar (to arrive); varies by region"
+          },
+          {
+            "char": "j",
+            "reading": "/x/",
+            "meaning": "example: viaje (trip), trabajo (work)"
+          },
+          {
+            "char": "c + e/i",
+            "reading": "/θ/ in most of Spain, /s/ in Latin America",
+            "meaning": "example: ciudad (city), cena (dinner)"
+          },
+          {
+            "char": "g + e/i",
+            "reading": "/x/",
+            "meaning": "example: gente (people), gimnasio (gym)"
+          },
+          {
+            "char": "qu",
+            "reading": "/k/",
+            "meaning": "example: quiero (I want), pequeño (small); the u is silent"
+          }
+        ]
+      },
+      {
+        "title": "Accent rules",
+        "items": [
+          {
+            "char": "á é í ó ú",
+            "reading": "stressed vowel",
+            "meaning": "A written accent marks stress that breaks the default rules: café, estación, quizás."
+          },
+          {
+            "char": "words ending in a vowel, -n or -s",
+            "reading": "stress on the second-to-last syllable",
+            "meaning": "example: casa, hablan, gracias — no written accent needed."
+          },
+          {
+            "char": "words ending in other consonants",
+            "reading": "stress on the last syllable",
+            "meaning": "example: ciudad, hablar, papel — no written accent needed."
+          },
+          {
+            "char": "sí / si · tú / tu · él / el",
+            "reading": "meaning accent",
+            "meaning": "A written accent can distinguish words: sí (yes) vs si (if), tú (you) vs tu (your)."
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Questions and exclamations open with ¿ and ¡: ¿Cómo estás? ¡Qué bien!",
+      "The letter ü appears in words like pingüino (penguin), where the u is pronounced after g.",
+      "Capitalisation is lighter than in English: days, months and languages are not capitalised (lunes, enero, español)."
+    ]
+  },
+  "pronunciation": {
+    "title": "Spanish pronunciation essentials",
+    "points": [
+      {
+        "title": "Five pure vowels",
+        "body": "Spanish has five short, pure vowel sounds — a, e, i, o, u — that stay the same in every position. Avoid sliding them into English-style diphthongs; keep each vowel short and clean, even when unstressed.",
+        "examples": [
+          "casa /ˈkasa/ (house)",
+          "mesa /ˈmesa/ (table)",
+          "luna /ˈluna/ (moon)"
+        ]
+      },
+      {
+        "title": "Stress and written accents",
+        "body": "Stress follows simple rules based on the word ending, and a written accent (á, é, í, ó, ú) overrides them. Reading the accent marks correctly makes you instantly easier to understand.",
+        "examples": [
+          "CA-sa (house)",
+          "ciu-DAD (city)",
+          "es-ta-CIÓN (station)"
+        ]
+      },
+      {
+        "title": "B and v sound the same",
+        "body": "B and v are pronounced identically in Spanish: a firm /b/ after a pause or nasal, and a soft /β/ between vowels, where the lips barely touch. There is no English-style v sound.",
+        "examples": [
+          "vino /ˈbino/ (wine)",
+          "hablar /aˈβlaɾ/ (to speak)",
+          "también /tamˈbjen/ (also)"
+        ]
+      },
+      {
+        "title": "Ll and y",
+        "body": "In most regions ll and y have merged into a sound like English y in 'yes', sometimes stronger, almost like j in 'jam'. A distinct /ʎ/ for ll survives in some areas. Either is understood everywhere.",
+        "examples": [
+          "calle /ˈkaʎe ~ ˈkaʝe/ (street)",
+          "yo /ʝo/ (I)",
+          "llegar /ʎeˈɣaɾ ~ ʝeˈɣaɾ/ (to arrive)"
+        ]
+      },
+      {
+        "title": "Regional note: seseo",
+        "body": "In most of Spain, c before e/i and z are pronounced /θ/ (like English th in 'think'), distinct from s. In Latin America, the Canary Islands and parts of southern Spain, they are all /s/ — this is called seseo. Both are fully standard; pick one and be consistent.",
+        "examples": [
+          "ciudad: /θjuˈðað/ (most of Spain) vs /sjuˈðað/ (Latin America)",
+          "gracias: /ˈɡɾaθjas/ vs /ˈɡɾasjas/"
+        ]
+      }
+    ]
+  },
+  "speaking": [
+    {
+      "id": "es-s01",
+      "title": "Introduce yourself",
+      "level": "A1",
+      "scenario": "You meet a new neighbour in your building. Introduce yourself, say where you are from, what you do, and ask two friendly questions back.",
+      "prompts": [
+        "Say your name, where you live and where you are from.",
+        "Say what you do for work or study, and one thing you like doing.",
+        "Ask your neighbour two questions, for example about their work or hobbies."
+      ],
+      "checklist": [
+        "Used me llamo / soy de / vivo en correctly",
+        "Distinguished ser (origin, profession) from estar (location, feelings)",
+        "Spoke for about one minute without reading"
+      ]
+    },
+    {
+      "id": "es-s02",
+      "title": "Plan a weekend trip",
+      "level": "A2",
+      "scenario": "You and a friend want to spend a weekend at a lake. Discuss when to leave, how to travel, where to stay and what to do there.",
+      "prompts": [
+        "Suggest a departure time and a means of transport, and say why.",
+        "Talk about the weather and what you want to do at the lake.",
+        "Agree on a plan and say who will book the room."
+      ],
+      "checklist": [
+        "Used para for purpose and por for reasons at least once each",
+        "Used querer / ir a + infinitive for plans",
+        "Reached a clear agreement with times and tasks"
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "es-w01",
+      "title": "A short message to a friend",
+      "level": "A1",
+      "task": "Write a short message (40–60 words) inviting a friend to dinner at your home. Say when, what you will cook, and ask if they can come.",
+      "checklist": [
+        "Greeting and closing included",
+        "Day and time stated clearly",
+        "Opening ¿ and closing ? on your question",
+        "Checked ser/estar and gustar forms"
+      ],
+      "modelOutline": "¡Hola …! / invitation with day and time / what you will cook / question: ¿Puedes venir? / Un abrazo, …"
+    },
+    {
+      "id": "es-w02",
+      "title": "My last trip",
+      "level": "A2",
+      "task": "Write a short text (80–110 words) about a trip you took. Say where you went, how you travelled, what you did, and how you felt.",
+      "checklist": [
+        "Preterite used for completed events (fui, comimos, hicimos)",
+        "Imperfect used for background (hacía sol, estábamos cansados)",
+        "At least two connectors (primero, después, por la noche)",
+        "A closing sentence with your opinion"
+      ],
+      "modelOutline": "Where and when / journey there / two or three activities in order / feelings and opinion / would you go again?"
+    }
+  ],
+  "exam": {
+    "title": "Spanish practice set 1",
+    "note": "Unofficial original practice. Not an official test.",
+    "minutes": 10,
+    "questions": [
+      {
+        "q": "¿Qué significa 'la cuenta' en un restaurante?",
+        "options": [
+          "the journey",
+          "the bill",
+          "the weather",
+          "the appointment"
+        ],
+        "answer": 1,
+        "explanation": "La cuenta is the bill in a restaurant.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Completa: 'El museo ___ cerca de la estación.'",
+        "options": [
+          "es",
+          "está",
+          "son",
+          "eres"
+        ],
+        "answer": 1,
+        "explanation": "Location takes estar: está cerca.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Completa: 'Gracias ___ tu ayuda.'",
+        "options": [
+          "para",
+          "por",
+          "de",
+          "con"
+        ],
+        "answer": 1,
+        "explanation": "Gracias por expresses the cause/reason.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Lee: 'Ana va al trabajo a pie porque el camino es corto.' ¿Por qué va a pie?",
+        "options": [
+          "El camino es corto",
+          "Está lloviendo",
+          "No tiene bicicleta",
+          "El trabajo está lejos"
+        ],
+        "answer": 0,
+        "explanation": "The porque-clause gives the reason: the way is short.",
+        "skill": "reading"
+      },
+      {
+        "q": "¿Cuál es el opuesto de 'grande'?",
+        "options": [
+          "rápido",
+          "pequeño",
+          "ruidoso",
+          "nuevo"
+        ],
+        "answer": 1,
+        "explanation": "Pequeño means small, the opposite of grande.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Completa: 'Ayer ___ al mercado y compré pan.'",
+        "options": [
+          "iba",
+          "fui",
+          "voy",
+          "iré"
+        ],
+        "answer": 1,
+        "explanation": "A completed event yesterday takes the preterite: fui.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Lee: 'El hotel está junto al lago. Las habitaciones son pequeñas pero luminosas.' ¿Cómo son las habitaciones?",
+        "options": [
+          "Grandes y oscuras",
+          "Pequeñas pero luminosas",
+          "Ruidosas y caras",
+          "Nuevas y vacías"
+        ],
+        "answer": 1,
+        "explanation": "The text describes the rooms as small but bright.",
+        "skill": "reading"
+      },
+      {
+        "q": "¿Qué significa 'fiable'?",
+        "options": [
+          "tired",
+          "reliable",
+          "important",
+          "quiet"
+        ],
+        "answer": 1,
+        "explanation": "Fiable means reliable.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Completa: 'Quiero que tú ___ mañana.' (venir)",
+        "options": [
+          "vienes",
+          "vengas",
+          "venir",
+          "vengo"
+        ],
+        "answer": 1,
+        "explanation": "Querer que + new subject takes the subjunctive: vengas.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Lee: 'Marta invita a sus vecinos a cenar. Cocina sopa y ensalada.' ¿Qué cocina Marta?",
+        "options": [
+          "Arroz y pescado",
+          "Sopa y ensalada",
+          "Pastel y té",
+          "Solo pan"
+        ],
+        "answer": 1,
+        "explanation": "The text says she cooks soup and salad.",
+        "skill": "reading"
+      }
+    ]
+  }
+}

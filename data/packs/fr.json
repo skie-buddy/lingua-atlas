@@ -1,0 +1,1954 @@
+{
+  "language": "fr",
+  "name": "French",
+  "nativeName": "Français",
+  "framework": "CEFR",
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "examName": "DELF-style practice (unofficial)",
+  "vocab": [
+    {
+      "id": "fr-v001",
+      "headword": "maison",
+      "reading": "",
+      "transcription": "/mɛ.zɔ̃/",
+      "gloss": "house",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "Notre maison est près du parc.",
+        "en": "Our house is near the park."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "maisons"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v002",
+      "headword": "pain",
+      "reading": "",
+      "transcription": "/pɛ̃/",
+      "gloss": "bread",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "food",
+      "example": {
+        "target": "Je mange du pain le matin.",
+        "en": "I eat bread in the morning."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "pains"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v003",
+      "headword": "eau",
+      "reading": "",
+      "transcription": "/o/",
+      "gloss": "water",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "food",
+      "example": {
+        "target": "Un verre d'eau, s'il vous plaît.",
+        "en": "A glass of water, please."
+      },
+      "meta": {
+        "article": "l'",
+        "gender": "f",
+        "plural": "eaux"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v004",
+      "headword": "ami",
+      "reading": "",
+      "transcription": "/a.mi/",
+      "gloss": "friend",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "people",
+      "example": {
+        "target": "Mon ami habite à Lyon.",
+        "en": "My friend lives in Lyon."
+      },
+      "meta": {
+        "article": "l'",
+        "gender": "m",
+        "plural": "amis",
+        "feminine": "amie"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v005",
+      "headword": "école",
+      "reading": "",
+      "transcription": "/e.kɔl/",
+      "gloss": "school",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "education",
+      "example": {
+        "target": "Les enfants vont à l'école à pied.",
+        "en": "The children walk to school."
+      },
+      "meta": {
+        "article": "l'",
+        "gender": "f",
+        "plural": "écoles"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v006",
+      "headword": "livre",
+      "reading": "",
+      "transcription": "/livʁ/",
+      "gloss": "book",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "education",
+      "example": {
+        "target": "Ce livre parle de la mer.",
+        "en": "This book is about the sea."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "livres"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v007",
+      "headword": "manger",
+      "reading": "",
+      "transcription": "/mɑ̃.ʒe/",
+      "gloss": "to eat",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "food",
+      "example": {
+        "target": "Nous mangeons ensemble le soir.",
+        "en": "We eat together in the evening."
+      },
+      "meta": {
+        "auxiliary": "avoir"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v008",
+      "headword": "aller",
+      "reading": "",
+      "transcription": "/a.le/",
+      "gloss": "to go",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "Elle va au marché samedi.",
+        "en": "She goes to the market on Saturday."
+      },
+      "meta": {
+        "auxiliary": "être"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v009",
+      "headword": "petit",
+      "reading": "",
+      "transcription": "/pə.ti/",
+      "gloss": "small",
+      "pos": "adjective",
+      "level": "A1",
+      "topic": "description",
+      "example": {
+        "target": "J'ai un petit jardin.",
+        "en": "I have a small garden."
+      },
+      "meta": {
+        "feminine": "petite",
+        "plural": "petits"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v010",
+      "headword": "merci",
+      "reading": "",
+      "transcription": "/mɛʁ.si/",
+      "gloss": "thank you",
+      "pos": "expression",
+      "level": "A1",
+      "topic": "daily life",
+      "example": {
+        "target": "Merci pour votre aide.",
+        "en": "Thank you for your help."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v011",
+      "headword": "matin",
+      "reading": "",
+      "transcription": "/ma.tɛ̃/",
+      "gloss": "morning",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "Le matin, je bois un café.",
+        "en": "In the morning, I drink a coffee."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "matins"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v012",
+      "headword": "ville",
+      "reading": "",
+      "transcription": "/vil/",
+      "gloss": "town, city",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "places",
+      "example": {
+        "target": "Cette ville est calme et verte.",
+        "en": "This town is quiet and green."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "villes"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v013",
+      "headword": "famille",
+      "reading": "",
+      "transcription": "/fa.mij/",
+      "gloss": "family",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "people",
+      "example": {
+        "target": "Ma famille se réunit le dimanche.",
+        "en": "My family gets together on Sundays."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "familles"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v014",
+      "headword": "rouge",
+      "reading": "",
+      "transcription": "/ʁuʒ/",
+      "gloss": "red",
+      "pos": "adjective",
+      "level": "A1",
+      "topic": "description",
+      "example": {
+        "target": "Elle porte une robe rouge.",
+        "en": "She is wearing a red dress."
+      },
+      "meta": {
+        "feminine": "rouge",
+        "plural": "rouges"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v015",
+      "headword": "aujourd'hui",
+      "reading": "",
+      "transcription": "/o.ʒuʁ.dɥi/",
+      "gloss": "today",
+      "pos": "adverb",
+      "level": "A1",
+      "topic": "time",
+      "example": {
+        "target": "Aujourd'hui, il fait beau.",
+        "en": "Today, the weather is nice."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v016",
+      "headword": "chat",
+      "reading": "",
+      "transcription": "/ʃa/",
+      "gloss": "cat",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "animals",
+      "example": {
+        "target": "Le chat dort sur la chaise.",
+        "en": "The cat sleeps on the chair."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "chats",
+        "feminine": "chatte"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v017",
+      "headword": "travailler",
+      "reading": "",
+      "transcription": "/tʁa.va.je/",
+      "gloss": "to work",
+      "pos": "verb",
+      "level": "A1",
+      "topic": "work",
+      "example": {
+        "target": "Il travaille dans un bureau.",
+        "en": "He works in an office."
+      },
+      "meta": {
+        "auxiliary": "avoir"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v018",
+      "headword": "petit déjeuner",
+      "reading": "",
+      "transcription": "/pə.ti de.ʒœ.ne/",
+      "gloss": "breakfast",
+      "pos": "noun",
+      "level": "A1",
+      "topic": "food",
+      "example": {
+        "target": "Le petit déjeuner est à sept heures.",
+        "en": "Breakfast is at seven o'clock."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "petits déjeuners",
+        "variant": "In Quebec, breakfast is usually simply déjeuner."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v019",
+      "headword": "voyage",
+      "reading": "",
+      "transcription": "/vwa.jaʒ/",
+      "gloss": "trip, journey",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "Notre voyage en train était agréable.",
+        "en": "Our train trip was pleasant."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "voyages"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v020",
+      "headword": "météo",
+      "reading": "",
+      "transcription": "/me.te.o/",
+      "gloss": "weather forecast",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "weather",
+      "example": {
+        "target": "La météo annonce de la pluie demain.",
+        "en": "The forecast says rain tomorrow."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "météos"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v021",
+      "headword": "acheter",
+      "reading": "",
+      "transcription": "/aʃ.te/",
+      "gloss": "to buy",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "shopping",
+      "example": {
+        "target": "Je vais acheter des fruits frais.",
+        "en": "I am going to buy fresh fruit."
+      },
+      "meta": {
+        "auxiliary": "avoir"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v022",
+      "headword": "lentement",
+      "reading": "",
+      "transcription": "/lɑ̃t.mɑ̃/",
+      "gloss": "slowly",
+      "pos": "adverb",
+      "level": "A2",
+      "topic": "description",
+      "example": {
+        "target": "Parlez lentement, s'il vous plaît.",
+        "en": "Speak slowly, please."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v023",
+      "headword": "voisin",
+      "reading": "",
+      "transcription": "/vwa.zɛ̃/",
+      "gloss": "neighbour",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "people",
+      "example": {
+        "target": "Mon voisin arrose mes plantes.",
+        "en": "My neighbour waters my plants."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "voisins",
+        "feminine": "voisine"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v024",
+      "headword": "rendez-vous",
+      "reading": "",
+      "transcription": "/ʁɑ̃.de.vu/",
+      "gloss": "appointment, meeting",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "J'ai un rendez-vous chez le médecin.",
+        "en": "I have an appointment at the doctor's."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "rendez-vous"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v025",
+      "headword": "apprendre",
+      "reading": "",
+      "transcription": "/a.pʁɑ̃dʁ/",
+      "gloss": "to learn",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "education",
+      "example": {
+        "target": "Ils apprennent le français ensemble.",
+        "en": "They are learning French together."
+      },
+      "meta": {
+        "auxiliary": "avoir"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v026",
+      "headword": "fatigué",
+      "reading": "",
+      "transcription": "/fa.ti.ɡe/",
+      "gloss": "tired",
+      "pos": "adjective",
+      "level": "A2",
+      "topic": "health",
+      "example": {
+        "target": "Après le sport, je suis fatigué.",
+        "en": "After sport, I am tired."
+      },
+      "meta": {
+        "feminine": "fatiguée",
+        "plural": "fatigués"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v027",
+      "headword": "magasin",
+      "reading": "",
+      "transcription": "/ma.ɡa.zɛ̃/",
+      "gloss": "shop, store",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "shopping",
+      "example": {
+        "target": "Ce magasin ferme à huit heures.",
+        "en": "This shop closes at eight o'clock."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "magasins"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v028",
+      "headword": "souvent",
+      "reading": "",
+      "transcription": "/su.vɑ̃/",
+      "gloss": "often",
+      "pos": "adverb",
+      "level": "A2",
+      "topic": "time",
+      "example": {
+        "target": "Nous cuisinons souvent à la maison.",
+        "en": "We often cook at home."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v029",
+      "headword": "santé",
+      "reading": "",
+      "transcription": "/sɑ̃.te/",
+      "gloss": "health",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "health",
+      "example": {
+        "target": "Dormir assez est bon pour la santé.",
+        "en": "Sleeping enough is good for your health."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "santés"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v030",
+      "headword": "choisir",
+      "reading": "",
+      "transcription": "/ʃwa.ziʁ/",
+      "gloss": "to choose",
+      "pos": "verb",
+      "level": "A2",
+      "topic": "daily life",
+      "example": {
+        "target": "Tu peux choisir un dessert.",
+        "en": "You can choose a dessert."
+      },
+      "meta": {
+        "auxiliary": "avoir"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v031",
+      "headword": "billet",
+      "reading": "",
+      "transcription": "/bi.jɛ/",
+      "gloss": "ticket",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "travel",
+      "example": {
+        "target": "Gardez votre billet jusqu'à la sortie.",
+        "en": "Keep your ticket until the exit."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "billets"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v032",
+      "headword": "déjeuner",
+      "reading": "",
+      "transcription": "/de.ʒœ.ne/",
+      "gloss": "lunch (in France)",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "food",
+      "example": {
+        "target": "Le déjeuner commence à midi et demi.",
+        "en": "Lunch starts at half past twelve."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "déjeuners",
+        "variant": "In France déjeuner is the midday meal; in Quebec it is breakfast, and lunch is dîner."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v033",
+      "headword": "portable",
+      "reading": "",
+      "transcription": "/pɔʁ.tabl/",
+      "gloss": "mobile phone",
+      "pos": "noun",
+      "level": "A2",
+      "topic": "technology",
+      "example": {
+        "target": "Mon portable n'a plus de batterie.",
+        "en": "My mobile phone has no battery left."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "portables",
+        "variant": "Common in France; in Quebec cellulaire is more usual for a mobile phone."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v034",
+      "headword": "environnement",
+      "reading": "",
+      "transcription": "/ɑ̃.vi.ʁɔn.mɑ̃/",
+      "gloss": "environment",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "Protéger l'environnement concerne tout le monde.",
+        "en": "Protecting the environment concerns everyone."
+      },
+      "meta": {
+        "article": "l'",
+        "gender": "m",
+        "plural": "environnements"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v035",
+      "headword": "pourtant",
+      "reading": "",
+      "transcription": "/puʁ.tɑ̃/",
+      "gloss": "yet, however",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "connectors",
+      "example": {
+        "target": "Il pleuvait, pourtant nous sommes sortis.",
+        "en": "It was raining, yet we went out."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v036",
+      "headword": "réussite",
+      "reading": "",
+      "transcription": "/ʁe.y.sit/",
+      "gloss": "success",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "work",
+      "example": {
+        "target": "Sa réussite vient d'un long travail.",
+        "en": "Her success comes from long work."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "réussites"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v037",
+      "headword": "éviter",
+      "reading": "",
+      "transcription": "/e.vi.te/",
+      "gloss": "to avoid",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "daily life",
+      "example": {
+        "target": "Évite de répondre trop vite.",
+        "en": "Avoid answering too quickly."
+      },
+      "meta": {
+        "auxiliary": "avoir"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v038",
+      "headword": "confiance",
+      "reading": "",
+      "transcription": "/kɔ̃.fjɑ̃s/",
+      "gloss": "trust, confidence",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "feelings",
+      "example": {
+        "target": "Elle a confiance en son équipe.",
+        "en": "She trusts her team."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "confiances"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v039",
+      "headword": "auparavant",
+      "reading": "",
+      "transcription": "/o.pa.ʁa.vɑ̃/",
+      "gloss": "previously, before",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "time",
+      "example": {
+        "target": "Auparavant, il habitait à la campagne.",
+        "en": "Previously, he lived in the countryside."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v040",
+      "headword": "chaleureux",
+      "reading": "",
+      "transcription": "/ʃa.lœ.ʁø/",
+      "gloss": "warm, welcoming",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "description",
+      "example": {
+        "target": "Nous avons reçu un accueil chaleureux.",
+        "en": "We received a warm welcome."
+      },
+      "meta": {
+        "feminine": "chaleureuse",
+        "plural": "chaleureux"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v041",
+      "headword": "démarche",
+      "reading": "",
+      "transcription": "/de.maʁʃ/",
+      "gloss": "approach, step, procedure",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "society",
+      "example": {
+        "target": "La démarche prend environ deux semaines.",
+        "en": "The procedure takes about two weeks."
+      },
+      "meta": {
+        "article": "la",
+        "gender": "f",
+        "plural": "démarches"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v042",
+      "headword": "néanmoins",
+      "reading": "",
+      "transcription": "/ne.ɑ̃.mwɛ̃/",
+      "gloss": "nevertheless",
+      "pos": "adverb",
+      "level": "B1",
+      "topic": "connectors",
+      "example": {
+        "target": "C'est difficile ; néanmoins, c'est possible.",
+        "en": "It is difficult; nevertheless, it is possible."
+      },
+      "meta": {},
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v043",
+      "headword": "s'épanouir",
+      "reading": "",
+      "transcription": "/se.pa.nwiʁ/",
+      "gloss": "to flourish, to thrive",
+      "pos": "verb",
+      "level": "B1",
+      "topic": "feelings",
+      "example": {
+        "target": "Les enfants s'épanouissent quand on les écoute.",
+        "en": "Children flourish when they are listened to."
+      },
+      "meta": {
+        "auxiliary": "être",
+        "reflexive": true
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v044",
+      "headword": "quotidien",
+      "reading": "",
+      "transcription": "/kɔ.ti.djɛ̃/",
+      "gloss": "daily, everyday",
+      "pos": "adjective",
+      "level": "B1",
+      "topic": "daily life",
+      "example": {
+        "target": "La lecture fait partie de ma vie quotidienne.",
+        "en": "Reading is part of my daily life."
+      },
+      "meta": {
+        "feminine": "quotidienne",
+        "plural": "quotidiens"
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-v045",
+      "headword": "souper",
+      "reading": "",
+      "transcription": "/su.pe/",
+      "gloss": "evening meal (Quebec); late supper",
+      "pos": "noun",
+      "level": "B1",
+      "topic": "food",
+      "example": {
+        "target": "Chez mes cousins au Québec, le souper est à dix-huit heures.",
+        "en": "At my cousins' in Quebec, the evening meal is at six."
+      },
+      "meta": {
+        "article": "le",
+        "gender": "m",
+        "plural": "soupers",
+        "variant": "In Quebec souper is the evening meal; in France that meal is usually le dîner."
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "fr-g01",
+      "title": "Articles and gender",
+      "level": "A1",
+      "category": "nouns",
+      "form": "le / la / l' / les; un / une / des",
+      "explanation": "Every French noun has a gender, masculine or feminine, and the article must agree with it. Use le or la for a specific thing, un or une for one thing among others, and les or des in the plural. Before a vowel sound, le and la both become l'. Learn each new noun together with its article.",
+      "examples": [
+        {
+          "target": "Le livre est sur la table.",
+          "en": "The book is on the table.",
+          "note": "le = masculine, la = feminine"
+        },
+        {
+          "target": "J'ai une pomme et des oranges.",
+          "en": "I have an apple and some oranges.",
+          "note": "une singular, des plural"
+        },
+        {
+          "target": "L'école ouvre à huit heures.",
+          "en": "The school opens at eight.",
+          "note": "l' before a vowel sound"
+        }
+      ],
+      "commonErrors": [
+        "Using le with a feminine noun, e.g. *le maison instead of la maison.",
+        "Forgetting that the plural article is les for both genders."
+      ],
+      "exercise": {
+        "question": "Choose the correct article: ___ maison est grande.",
+        "options": [
+          "le",
+          "la",
+          "les",
+          "des"
+        ],
+        "answer": 1,
+        "explanations": [
+          "maison is feminine singular, so le is wrong.",
+          "Correct: la maison, feminine singular.",
+          "les is plural; maison here is singular.",
+          "des is plural and indefinite."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-g02",
+      "title": "Negation with ne … pas",
+      "level": "A1",
+      "category": "verbs",
+      "form": "ne + verb + pas",
+      "explanation": "To make a verb negative, wrap it with ne before the verb and pas after it. Before a vowel, ne becomes n'. In relaxed speech ne is often dropped, but keep it in writing and careful speech. Other negative words, such as jamais (never) and rien (nothing), replace pas.",
+      "examples": [
+        {
+          "target": "Je ne parle pas italien.",
+          "en": "I do not speak Italian.",
+          "note": "ne … pas around parle"
+        },
+        {
+          "target": "Elle n'aime pas le café.",
+          "en": "She does not like coffee.",
+          "note": "n' before a vowel"
+        },
+        {
+          "target": "Nous ne sortons jamais le lundi.",
+          "en": "We never go out on Mondays.",
+          "note": "jamais replaces pas"
+        }
+      ],
+      "commonErrors": [
+        "Putting pas before the verb: *je pas parle.",
+        "Keeping ne before a vowel instead of n'."
+      ],
+      "exercise": {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "Je pas mange de viande.",
+          "Je ne mange pas de viande.",
+          "Je mange ne pas de viande.",
+          "Ne je mange pas de viande."
+        ],
+        "answer": 1,
+        "explanations": [
+          "pas must come after the verb.",
+          "Correct: ne + mange + pas.",
+          "ne goes before the verb, not after it.",
+          "The subject comes first here."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-g03",
+      "title": "Futur proche (near future)",
+      "level": "A2",
+      "category": "verbs",
+      "form": "aller (present) + infinitive",
+      "explanation": "The futur proche describes plans and things about to happen: conjugate aller in the present, then add the infinitive. It is the most common way to talk about the near future in everyday French. The negation wraps around the form of aller, not the infinitive.",
+      "examples": [
+        {
+          "target": "Je vais partir demain.",
+          "en": "I am going to leave tomorrow.",
+          "note": "vais + partir"
+        },
+        {
+          "target": "Ils vont visiter le musée.",
+          "en": "They are going to visit the museum.",
+          "note": "vont + visiter"
+        },
+        {
+          "target": "Nous n'allons pas rester tard.",
+          "en": "We are not going to stay late.",
+          "note": "negation around allons"
+        }
+      ],
+      "commonErrors": [
+        "Conjugating the second verb as well: *je vais pars.",
+        "Using être instead of aller: *je suis partir."
+      ],
+      "exercise": {
+        "question": "Complete: Demain, nous ___ prendre le train.",
+        "options": [
+          "allons",
+          "sommes",
+          "avons",
+          "aller"
+        ],
+        "answer": 0,
+        "explanations": [
+          "Correct: nous allons + infinitive prendre.",
+          "être does not form the futur proche.",
+          "avoir does not form the futur proche.",
+          "aller must be conjugated for nous."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-g04",
+      "title": "Passé composé vs imparfait",
+      "level": "A2",
+      "category": "verbs",
+      "form": "passé composé: avoir/être + past participle; imparfait: stem + -ais, -ais, -ait…",
+      "explanation": "Use the passé composé for completed events that move a story forward, and the imparfait for background, habits and descriptions in the past. A common pattern is an ongoing scene in the imparfait interrupted by a passé composé event. Most verbs take avoir; verbs of movement and reflexive verbs take être, with agreement.",
+      "examples": [
+        {
+          "target": "Quand j'étais enfant, je jouais dehors.",
+          "en": "When I was a child, I used to play outside.",
+          "note": "habit and description: imparfait"
+        },
+        {
+          "target": "Hier, nous avons visité un château.",
+          "en": "Yesterday, we visited a castle.",
+          "note": "one completed event: passé composé"
+        },
+        {
+          "target": "Il pleuvait quand le train est arrivé.",
+          "en": "It was raining when the train arrived.",
+          "note": "background + interrupting event"
+        }
+      ],
+      "commonErrors": [
+        "Using the passé composé for a childhood habit.",
+        "Forgetting participle agreement with être: elle est allée."
+      ],
+      "exercise": {
+        "question": "Choose the best form: Quand j'étais petit, je ___ chez ma grand-mère chaque été.",
+        "options": [
+          "suis allé",
+          "allais",
+          "vais aller",
+          "irai"
+        ],
+        "answer": 1,
+        "explanations": [
+          "A repeated habit needs the imparfait, not one completed trip.",
+          "Correct: allais expresses a past habit.",
+          "This is the near future, not the past.",
+          "This is the future tense, not the past."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-g05",
+      "title": "Pronouns y and en (introduction)",
+      "level": "B1",
+      "category": "pronouns",
+      "form": "y = to/at/in + place or à + thing; en = some/of it, from a place",
+      "explanation": "The pronoun y replaces a place or a phrase beginning with à, and en replaces a quantity or a phrase beginning with de. Both usually go immediately before the conjugated verb. They let you avoid repeating a place or noun you have already mentioned.",
+      "examples": [
+        {
+          "target": "Tu vas à Paris ? — Oui, j'y vais demain.",
+          "en": "Are you going to Paris? — Yes, I'm going there tomorrow.",
+          "note": "y = à Paris"
+        },
+        {
+          "target": "Tu veux du thé ? — Oui, j'en veux un peu.",
+          "en": "Do you want tea? — Yes, I'd like some.",
+          "note": "en = du thé"
+        },
+        {
+          "target": "Elle revient de Lyon ; elle en revient ce soir.",
+          "en": "She is coming back from Lyon; she returns from there tonight.",
+          "note": "en = de Lyon"
+        }
+      ],
+      "commonErrors": [
+        "Repeating the place instead of using y in short answers.",
+        "Placing y or en after the conjugated verb."
+      ],
+      "exercise": {
+        "question": "Complete: Tu penses à ton examen ? — Oui, j'___ pense souvent.",
+        "options": [
+          "en",
+          "y",
+          "le",
+          "lui"
+        ],
+        "answer": 1,
+        "explanations": [
+          "en replaces de-phrases, not à-phrases here.",
+          "Correct: y replaces à + thing.",
+          "le would replace a direct object noun.",
+          "lui replaces à + person."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-g06",
+      "title": "Subjunctive (introduction)",
+      "level": "B1",
+      "category": "verbs",
+      "form": "que + subjunctive after il faut que, vouloir que, bien que…",
+      "explanation": "The subjunctive appears after expressions of necessity, wishes, doubt and emotion, usually introduced by que. A frequent pattern is il faut que plus the subjunctive. Many forms look like the present tense, but common verbs are irregular: être → soit, avoir → ait, aller → aille, faire → fasse.",
+      "examples": [
+        {
+          "target": "Il faut que tu viennes demain.",
+          "en": "You must come tomorrow.",
+          "note": "il faut que + viennes"
+        },
+        {
+          "target": "Je veux qu'elle soit heureuse.",
+          "en": "I want her to be happy.",
+          "note": "vouloir que + soit"
+        },
+        {
+          "target": "Bien qu'il pleuve, nous sortons.",
+          "en": "Although it is raining, we are going out.",
+          "note": "bien que + pleuve"
+        }
+      ],
+      "commonErrors": [
+        "Using the indicative after il faut que: *il faut que tu viens.",
+        "Using the infinitive when the subject changes."
+      ],
+      "exercise": {
+        "question": "Complete: Il faut que vous ___ à l'heure.",
+        "options": [
+          "êtes",
+          "soyez",
+          "être",
+          "serez"
+        ],
+        "answer": 1,
+        "explanations": [
+          "êtes is indicative; il faut que needs the subjunctive.",
+          "Correct: soyez is the subjunctive of être.",
+          "An infinitive cannot follow que with a subject here.",
+          "serez is the future, not the subjunctive."
+        ]
+      },
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "readings": [
+    {
+      "id": "fr-r01",
+      "title": "Un matin au marché",
+      "level": "A1",
+      "topic": "daily life",
+      "minutes": 3,
+      "paragraphs": [
+        {
+          "target": "Samedi matin, Léa va au marché avec son frère. Il fait beau et les rues sont pleines de monde.",
+          "en": "On Saturday morning, Léa goes to the market with her brother. The weather is nice and the streets are full of people."
+        },
+        {
+          "target": "Elle achète des pommes, du fromage et un bouquet de fleurs jaunes. Son frère choisit du pain frais.",
+          "en": "She buys apples, cheese and a bunch of yellow flowers. Her brother chooses fresh bread."
+        },
+        {
+          "target": "Ensuite, ils boivent un chocolat chaud dans un petit café. Léa dit : « J'adore les samedis comme celui-ci. »",
+          "en": "Then they drink a hot chocolate in a small café. Léa says: 'I love Saturdays like this one.'"
+        }
+      ],
+      "glossary": {
+        "marché": "market",
+        "bouquet": "bunch (of flowers)",
+        "frais": "fresh",
+        "ensuite": "then, next"
+      },
+      "questions": [
+        {
+          "q": "Quand Léa va-t-elle au marché ?",
+          "options": [
+            "Le dimanche soir",
+            "Le samedi matin",
+            "Le lundi matin",
+            "Le vendredi après-midi"
+          ],
+          "answer": 1,
+          "explanation": "The first sentence says samedi matin."
+        },
+        {
+          "q": "Qu'est-ce que son frère choisit ?",
+          "options": [
+            "Du fromage",
+            "Des pommes",
+            "Du pain frais",
+            "Des fleurs"
+          ],
+          "answer": 2,
+          "explanation": "Her brother chooses fresh bread."
+        },
+        {
+          "q": "Où boivent-ils un chocolat chaud ?",
+          "options": [
+            "À la maison",
+            "Au marché",
+            "Dans un petit café",
+            "Dans le parc"
+          ],
+          "answer": 2,
+          "explanation": "They drink it in a small café."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-r02",
+      "title": "Le nouveau vélo de Karim",
+      "level": "A2",
+      "topic": "travel and health",
+      "minutes": 4,
+      "paragraphs": [
+        {
+          "target": "Karim a commencé un nouvel emploi en septembre. Avant, il prenait le bus et arrivait souvent en retard à cause de la circulation.",
+          "en": "Karim started a new job in September. Before, he took the bus and often arrived late because of traffic."
+        },
+        {
+          "target": "Un collègue lui a conseillé d'essayer le vélo. Karim a donc acheté un vélo d'occasion et un casque rouge.",
+          "en": "A colleague advised him to try cycling. So Karim bought a second-hand bike and a red helmet."
+        },
+        {
+          "target": "Maintenant, il met vingt minutes pour aller au bureau, il se sent plus en forme, et il a même rencontré deux voisins sur le trajet.",
+          "en": "Now he takes twenty minutes to get to the office, he feels fitter, and he has even met two neighbours on the way."
+        }
+      ],
+      "glossary": {
+        "emploi": "job",
+        "circulation": "traffic",
+        "d'occasion": "second-hand",
+        "casque": "helmet",
+        "trajet": "journey, route"
+      },
+      "questions": [
+        {
+          "q": "Pourquoi Karim arrivait-il en retard avant ?",
+          "options": [
+            "Il se levait tard",
+            "À cause de la circulation",
+            "Le bus était trop cher",
+            "Il habitait très loin"
+          ],
+          "answer": 1,
+          "explanation": "Traffic made the bus late."
+        },
+        {
+          "q": "Quel vélo a-t-il acheté ?",
+          "options": [
+            "Un vélo neuf",
+            "Un vélo électrique",
+            "Un vélo d'occasion",
+            "Le vélo de son collègue"
+          ],
+          "answer": 2,
+          "explanation": "He bought a second-hand bike."
+        },
+        {
+          "q": "Combien de temps met-il maintenant ?",
+          "options": [
+            "Dix minutes",
+            "Vingt minutes",
+            "Une demi-heure",
+            "Une heure"
+          ],
+          "answer": 1,
+          "explanation": "The text says vingt minutes."
+        }
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "characters": {
+    "title": "Alphabet & sounds",
+    "intro": "French uses the Latin alphabet, but spelling and sound do not match one-to-one: accents change vowel sounds, letter groups make single sounds, and many final letters are silent. Read the groups below as sounds, not as separate letters.",
+    "groups": [
+      {
+        "title": "Accents",
+        "items": [
+          {
+            "char": "é",
+            "reading": "/e/",
+            "meaning": "closed e, as in café (coffee)"
+          },
+          {
+            "char": "è",
+            "reading": "/ɛ/",
+            "meaning": "open e, as in mère (mother)"
+          },
+          {
+            "char": "ê",
+            "reading": "/ɛ/",
+            "meaning": "open e, as in fête (party)"
+          },
+          {
+            "char": "à",
+            "reading": "/a/",
+            "meaning": "a with grave accent, as in à Paris (in/to Paris); distinguishes à from a (has)"
+          },
+          {
+            "char": "ç",
+            "reading": "/s/",
+            "meaning": "cedilla makes c sound like s, as in français (French)"
+          },
+          {
+            "char": "ï / ü",
+            "reading": "separate vowel",
+            "meaning": "diaeresis shows the vowel is pronounced separately, as in maïs (corn)"
+          }
+        ]
+      },
+      {
+        "title": "Letter groups",
+        "items": [
+          {
+            "char": "eau",
+            "reading": "/o/",
+            "meaning": "as in eau (water) and beau (beautiful)"
+          },
+          {
+            "char": "au",
+            "reading": "/o/",
+            "meaning": "as in chaud (hot)"
+          },
+          {
+            "char": "oi",
+            "reading": "/wa/",
+            "meaning": "as in moi (me) and trois (three)"
+          },
+          {
+            "char": "ou",
+            "reading": "/u/",
+            "meaning": "as in vous (you) and rouge (red)"
+          },
+          {
+            "char": "eu",
+            "reading": "/ø/ or /œ/",
+            "meaning": "as in deux (two) and sœur (sister)"
+          },
+          {
+            "char": "gn",
+            "reading": "/ɲ/",
+            "meaning": "as in montagne (mountain)"
+          },
+          {
+            "char": "ill",
+            "reading": "/j/",
+            "meaning": "often as in famille (family)"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "The letter h is never pronounced; l'hôtel sounds as if it began with a vowel.",
+      "Final consonants are usually silent: petit /pə.ti/, vous /vu/.",
+      "Accents are part of correct spelling, not decoration: cote, côte and côté differ."
+    ]
+  },
+  "pronunciation": {
+    "title": "French pronunciation essentials",
+    "points": [
+      {
+        "title": "Nasal vowels",
+        "body": "In words like pain, bon and un, the vowel is pronounced through the nose and the written n or m is not sounded as a separate consonant. Contrast bon /bɔ̃/ (good) with bonne /bɔn/, where the n is heard.",
+        "examples": [
+          "pain /pɛ̃/ — bread",
+          "bon /bɔ̃/ — good (masculine)",
+          "un /œ̃/ — one / a"
+        ]
+      },
+      {
+        "title": "Liaison",
+        "body": "A normally silent final consonant is pronounced before a following vowel sound, linking the words: les amis /le.za.mi/. Liaison is obligatory after articles and pronouns, optional in some other places, and forbidden in others.",
+        "examples": [
+          "les amis /le.za.mi/ — the friends",
+          "nous avons /nu.za.vɔ̃/ — we have",
+          "deux enfants /dø.zɑ̃.fɑ̃/ — two children"
+        ]
+      },
+      {
+        "title": "Elision",
+        "body": "Short words ending in a vowel drop it before another vowel, written with an apostrophe: le + arbre becomes l'arbre, je + aime becomes j'aime. This keeps speech flowing without a break between vowels.",
+        "examples": [
+          "l'école — the school",
+          "j'habite — I live",
+          "d'accord — agreed / OK"
+        ]
+      },
+      {
+        "title": "Silent letters",
+        "body": "Many final letters are written but not pronounced, especially -e, -s, -t and -x: table /tabl/, chats /ʃa/, petit /pə.ti/. Verb endings like -ent in ils parlent are also silent. Listen for the last sounded vowel or consonant.",
+        "examples": [
+          "table /tabl/ — table",
+          "ils parlent /il paʁl/ — they speak",
+          "deux /dø/ — two"
+        ]
+      },
+      {
+        "title": "/y/ versus /u/",
+        "body": "French distinguishes tu /ty/ (you) from tout /tu/ (all): for /y/, say /i/ while rounding your lips as for /u/. This contrast changes meaning, so practise it in pairs.",
+        "examples": [
+          "tu /ty/ — you",
+          "tout /tu/ — everything",
+          "rue /ʁy/ — street; roue /ʁu/ — wheel"
+        ]
+      }
+    ]
+  },
+  "speaking": [
+    {
+      "id": "fr-s01",
+      "title": "At the market",
+      "level": "A1",
+      "scenario": "You are buying fruit and bread at a market stall. Greet the seller, ask for two items and their price, and say thank you.",
+      "prompts": [
+        "Greet the seller and say what you would like.",
+        "Ask how much the apples cost.",
+        "Say goodbye politely."
+      ],
+      "checklist": [
+        "Used je voudrais for a polite request",
+        "Named at least two foods",
+        "Asked a price question with combien"
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-s02",
+      "title": "Describing a past weekend",
+      "level": "A2",
+      "scenario": "Tell a friend what you did last weekend: where you went, who you were with, and one thing you enjoyed.",
+      "prompts": [
+        "Say where you went on Saturday.",
+        "Describe the weather and the place.",
+        "Say what you liked most and why."
+      ],
+      "checklist": [
+        "Used passé composé for completed events",
+        "Used imparfait for background or weather",
+        "Connected ideas with d'abord, ensuite, enfin"
+      ],
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "writing": [
+    {
+      "id": "fr-w01",
+      "title": "A short message to a friend",
+      "level": "A1",
+      "task": "Write 40-60 words inviting a friend to your home this weekend. Say the day, the time, and one activity you will do together.",
+      "checklist": [
+        "Greeting and invitation included",
+        "Day and time stated",
+        "One activity mentioned",
+        "Polite closing"
+      ],
+      "modelOutline": "Greeting, invitation, day/time, activity, closing",
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    },
+    {
+      "id": "fr-w02",
+      "title": "An email about a trip",
+      "level": "A2",
+      "task": "Write 80-100 words to a friend about a recent trip: where you went, how you travelled, what you saw, and whether you recommend it.",
+      "checklist": [
+        "Past tenses used for events",
+        "Transport and place named",
+        "One opinion with parce que",
+        "Clear paragraphs"
+      ],
+      "modelOutline": "Opening, journey, what you saw, opinion, closing",
+      "provenance": {
+        "source_name": "Lingua Atlas starter pack (original)",
+        "license": "CC BY 4.0 (project content)",
+        "ai_assisted": true,
+        "human_reviewed": false,
+        "level_confidence": "estimated"
+      }
+    }
+  ],
+  "exam": {
+    "title": "French practice set 1",
+    "note": "Unofficial original practice. Not an official test.",
+    "minutes": 10,
+    "questions": [
+      {
+        "q": "« Maison » means…",
+        "options": [
+          "school",
+          "house",
+          "market",
+          "garden"
+        ],
+        "answer": 1,
+        "explanation": "maison = house.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Choose the correct article: ___ école est fermée.",
+        "options": [
+          "le",
+          "la",
+          "l'",
+          "les"
+        ],
+        "answer": 2,
+        "explanation": "Before a vowel sound, use l'.",
+        "skill": "grammar"
+      },
+      {
+        "q": "« Nous allons partir » means…",
+        "options": [
+          "We left",
+          "We are going to leave",
+          "We leave every day",
+          "We would leave"
+        ],
+        "answer": 1,
+        "explanation": "aller + infinitive is the near future.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Which word means 'often'?",
+        "options": [
+          "lentement",
+          "souvent",
+          "auparavant",
+          "pourtant"
+        ],
+        "answer": 1,
+        "explanation": "souvent = often.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Complete: Je ne connais ___ cette ville.",
+        "options": [
+          "pas",
+          "ne",
+          "jamais pas",
+          "non"
+        ],
+        "answer": 0,
+        "explanation": "ne … pas wraps the verb.",
+        "skill": "grammar"
+      },
+      {
+        "q": "« Pourtant » is closest in meaning to…",
+        "options": [
+          "because",
+          "yet / however",
+          "finally",
+          "instead"
+        ],
+        "answer": 1,
+        "explanation": "pourtant introduces a contrast.",
+        "skill": "vocabulary"
+      },
+      {
+        "q": "Complete: Tu vas au parc ? — Oui, j'___ vais.",
+        "options": [
+          "en",
+          "y",
+          "le",
+          "à"
+        ],
+        "answer": 1,
+        "explanation": "y replaces à + place.",
+        "skill": "grammar"
+      },
+      {
+        "q": "Read: « La météo annonce du soleil samedi, mais de la pluie dimanche. » When will it rain?",
+        "options": [
+          "Saturday",
+          "Sunday",
+          "Monday",
+          "Never"
+        ],
+        "answer": 1,
+        "explanation": "Rain is forecast for dimanche (Sunday).",
+        "skill": "reading"
+      },
+      {
+        "q": "Read: « Karim met vingt minutes en vélo, mais quarante minutes en bus. » What is faster for Karim?",
+        "options": [
+          "The bus",
+          "Cycling",
+          "Walking",
+          "The train"
+        ],
+        "answer": 1,
+        "explanation": "Twenty minutes by bike beats forty by bus.",
+        "skill": "reading"
+      },
+      {
+        "q": "Complete: Il faut que tu ___ tes devoirs.",
+        "options": [
+          "fais",
+          "fasses",
+          "faire",
+          "feras"
+        ],
+        "answer": 1,
+        "explanation": "il faut que takes the subjunctive: fasses.",
+        "skill": "grammar"
+      }
+    ]
+  }
+}
