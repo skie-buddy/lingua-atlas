@@ -1,0 +1,1016 @@
+{
+  "generated": "2026-12-15",
+  "note": "Research snapshot 15 December 2026, based on MASTER_PROMPT.md sections 1, 5, 6, 7, 12, 13. Reference sites were not re-scraped for this build. Status 'imported' means an imported SUBSET is present under data/imported/ (see data/imported/manifest.json for real counts/versions, finalised at integration) or, for lingua-atlas-starter-packs, original starter content in data/packs/. 'documented-only' = researched candidate, nothing imported in v1. 'reference-only' = level/format/product reference, content not republished. 'excluded' = must not be imported. Licences are as stated in the brief/reference attribution pages and must be re-verified upstream before any further import.",
+  "sources": [
+    {
+      "id": "lingua-atlas-starter-packs",
+      "name": "Sachin Language World — Lingua Atlas original starter packs",
+      "language": "multi",
+      "url": "https://github.com/",
+      "license": "CC BY 4.0 (project content)",
+      "status": "imported",
+      "use": "Original starter vocabulary, grammar and readings for all six languages (data/packs/*.json)",
+      "notes": "Original content written for this project; ai_assisted=true, human_reviewed=false (not human-reviewed). The GitHub URL is a placeholder until the repository is published; see ATTRIBUTION.md. Replace with the real repository URL at publication."
+    },
+    {
+      "id": "ref-practice-jlpt",
+      "name": "Practice JLPT (reference product)",
+      "language": "ja",
+      "url": "https://practicejlpt.com/",
+      "license": "Proprietary / all rights reserved (site content)",
+      "status": "reference-only",
+      "use": "Product research only: feature scope and data-source discovery",
+      "notes": "Credits page: https://practicejlpt.com/credits/ . Research snapshot 15 December 2026; not re-scraped for this build. No branding, design, code, lessons, questions or media copied; never scrape as a substitute for upstream data."
+    },
+    {
+      "id": "ref-mandarin-fluent",
+      "name": "Mandarin Fluent (reference product)",
+      "language": "zh",
+      "url": "https://mandarinfluent.com/",
+      "license": "Proprietary / all rights reserved (site content)",
+      "status": "reference-only",
+      "use": "Product research only: feature scope and data-source discovery",
+      "notes": "Credits page: https://mandarinfluent.com/attribution/ . Research snapshot 15 December 2026; not re-scraped for this build. No branding, design, code, lessons, questions or media copied; never scrape as a substitute for upstream data."
+    },
+    {
+      "id": "ref-german-fluent",
+      "name": "German Fluent (reference product)",
+      "language": "de",
+      "url": "https://germanfluent.com/",
+      "license": "Proprietary / all rights reserved (site content)",
+      "status": "reference-only",
+      "use": "Product research only: feature scope and data-source discovery",
+      "notes": "Credits page: https://germanfluent.com/attribution/ . Research snapshot 15 December 2026; not re-scraped for this build. No branding, design, code, lessons, questions or media copied; never scrape as a substitute for upstream data."
+    },
+    {
+      "id": "ref-spanish-atlas",
+      "name": "Spanish Atlas (reference product)",
+      "language": "es",
+      "url": "https://spanishatlas.com/",
+      "license": "Proprietary / all rights reserved (site content)",
+      "status": "reference-only",
+      "use": "Product research only: feature scope and data-source discovery",
+      "notes": "Credits page: https://spanishatlas.com/attribution/ . Research snapshot 15 December 2026; not re-scraped for this build. No branding, design, code, lessons, questions or media copied; never scrape as a substitute for upstream data."
+    },
+    {
+      "id": "ref-french-atlas",
+      "name": "French Atlas (reference product)",
+      "language": "fr",
+      "url": "https://frenchatlas.com/",
+      "license": "Proprietary / all rights reserved (site content)",
+      "status": "reference-only",
+      "use": "Product research only: feature scope and data-source discovery",
+      "notes": "Credits page: https://frenchatlas.com/attribution/ . Research snapshot 15 December 2026; not re-scraped for this build. No branding, design, code, lessons, questions or media copied; never scrape as a substitute for upstream data."
+    },
+    {
+      "id": "ref-italian-fluent",
+      "name": "Italian Fluent (reference product)",
+      "language": "it",
+      "url": "https://italianfluent.com/",
+      "license": "Proprietary / all rights reserved (site content)",
+      "status": "reference-only",
+      "use": "Product research only: feature scope and data-source discovery",
+      "notes": "Credits page: https://italianfluent.com/attribution/ . Research snapshot 15 December 2026; not re-scraped for this build. No branding, design, code, lessons, questions or media copied; never scrape as a substitute for upstream data."
+    },
+    {
+      "id": "jmdict",
+      "name": "JMdict / EDRDG",
+      "language": "ja",
+      "url": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+      "license": "CC BY-SA 4.0 (as stated by Practice JLPT)",
+      "status": "imported",
+      "use": "Vocabulary definitions and example-word links (imported subset)",
+      "notes": "Imported subset in data/imported/; attribution + ShareAlike apply to covered derivatives. Preserve source record IDs; see licences/CC-BY-SA-4.0-NOTICE.md and data/imported/manifest.json for version/count."
+    },
+    {
+      "id": "kanjidic2",
+      "name": "KANJIDIC2 / EDRDG",
+      "language": "ja",
+      "url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+      "license": "CC BY-SA 4.0 (as stated by Practice JLPT)",
+      "status": "imported",
+      "use": "Kanji readings, meanings, stroke count, radical, grade/frequency metadata (imported subset)",
+      "notes": "Imported subset in data/imported/; attribution + ShareAlike. See manifest for version/count."
+    },
+    {
+      "id": "tatoeba-ja",
+      "name": "Tatoeba (Japanese)",
+      "language": "ja",
+      "url": "https://tatoeba.org/en/downloads",
+      "license": "CC BY 2.0 FR / CC0 (record-level)",
+      "status": "imported",
+      "use": "Japanese example sentences and translations (imported subset)",
+      "notes": "Imported subset only. Preserve sentence IDs, authors and each record's licence; records differ (CC BY 2.0 FR and CC0). Non-commercial audio excluded."
+    },
+    {
+      "id": "aozora-bunko",
+      "name": "Aozora Bunko",
+      "language": "ja",
+      "url": "https://www.aozora.gr.jp/",
+      "license": "Public domain only per individual work/author",
+      "status": "documented-only",
+      "use": "Japanese reading material and literary example sentences",
+      "notes": "Verify copyright expiry per author/work; keep work, author, transcription source and provenance. Not every item is public domain."
+    },
+    {
+      "id": "kanjivg",
+      "name": "KanjiVG",
+      "language": "ja",
+      "url": "https://kanjivg.tagaini.net/",
+      "license": "CC BY-SA 3.0",
+      "status": "documented-only",
+      "use": "Kanji SVG stroke paths, direction/order, components/radicals",
+      "notes": "Preserve attribution and ShareAlike for adaptations; keep in a separately identifiable bundle."
+    },
+    {
+      "id": "strokesvg",
+      "name": "strokesvg",
+      "language": "ja",
+      "url": "https://github.com/zhengkyl/strokesvg",
+      "license": "SIL Open Font License 1.1 (as stated by Practice JLPT)",
+      "status": "documented-only",
+      "use": "Hiragana/katakana animated stroke SVGs",
+      "notes": "Include licence file and preserve notices if bundled."
+    },
+    {
+      "id": "anilist",
+      "name": "AniList",
+      "language": "ja",
+      "url": "https://anilist.co/",
+      "license": "User-contributed database; cover art held by studios/licensors",
+      "status": "documented-only",
+      "use": "Optional anime metadata/recommendations via links or approved API use",
+      "notes": "Do not download/republish cover art without suitable rights."
+    },
+    {
+      "id": "vecteezy",
+      "name": "Vecteezy",
+      "language": "ja",
+      "url": "https://www.vecteezy.com/",
+      "license": "Per-asset licence (Vecteezy Free License for the credited portrait)",
+      "status": "documented-only",
+      "use": "Optional illustration only if a specific asset is individually licensed",
+      "notes": "Do not reuse the portrait credited by Practice JLPT; do not assume all assets share terms. Prefer original art."
+    },
+    {
+      "id": "plus-jakarta-sans",
+      "name": "Plus Jakarta Sans",
+      "language": "multi",
+      "url": "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
+      "license": "SIL Open Font License 1.1",
+      "status": "documented-only",
+      "use": "Optional interface typography",
+      "notes": "Include correct notice if bundling the font."
+    },
+    {
+      "id": "openjlpt-unverified",
+      "name": "OpenJLPT (unverified, not named by Practice JLPT)",
+      "language": "ja",
+      "url": "https://practicejlpt.com/credits/",
+      "license": "Unknown — not verified",
+      "status": "documented-only",
+      "use": "No use until investigated",
+      "notes": "The reviewed Practice JLPT credits page does NOT name OpenJLPT; do not claim it uses it. URL points to that credits page only as evidence of absence. Verify repository, licence, schema, quality and provenance before any use."
+    },
+    {
+      "id": "cc-cedict",
+      "name": "CC-CEDICT / MDBG",
+      "language": "zh",
+      "url": "https://cc-cedict.org/editor/editor.php?handler=Download",
+      "license": "CC BY-SA 4.0 (as stated on the reference page)",
+      "status": "imported",
+      "use": "Simplified/traditional headwords, pinyin, definitions, measure-word annotations (imported subset)",
+      "notes": "Imported subset in data/imported/; retain attribution + ShareAlike. Also listed at https://www.mdbg.net/chinese/dictionary?page=cedict . See manifest for version/count."
+    },
+    {
+      "id": "kaikki-zh",
+      "name": "Kaikki Chinese / Wiktextract",
+      "language": "zh",
+      "url": "https://kaikki.org/dictionary/Chinese/",
+      "license": "CC BY-SA 4.0 (as stated by the reference page)",
+      "status": "documented-only",
+      "use": "IPA, grammatical metadata, classifiers, separable verbs, glyph etymology, Taiwan variants, examples",
+      "notes": "Check exact current dump and schema before import. Wiktextract: https://github.com/tatuylonen/wiktextract"
+    },
+    {
+      "id": "unicode-unihan",
+      "name": "Unicode Unihan",
+      "language": "zh",
+      "url": "https://unicode.org/charts/unihan.html",
+      "license": "Unicode License v3",
+      "status": "documented-only",
+      "use": "Kangxi radicals, stroke counts, residual strokes, Cangjie, simplified/traditional mappings",
+      "notes": "Keep its notice distinct from CC BY-SA datasets."
+    },
+    {
+      "id": "tatoeba-zh",
+      "name": "Tatoeba (Mandarin)",
+      "language": "zh",
+      "url": "https://tatoeba.org/en/downloads",
+      "license": "CC BY 2.0 FR / CC0 (record-level)",
+      "status": "imported",
+      "use": "Example sentences and aligned translations (imported subset)",
+      "notes": "Imported subset only; do not assume all records share one licence. Preserve IDs/authors/licence per record."
+    },
+    {
+      "id": "lingua-libre-zh",
+      "name": "Lingua Libre / Wikimedia Commons (Mandarin recordings)",
+      "language": "zh",
+      "url": "https://lingualibre.org/",
+      "license": "Per-file: CC BY-SA 4.0, CC BY 4.0 or CC0 (as listed by reference page)",
+      "status": "documented-only",
+      "use": "Human speaker recordings",
+      "notes": "Individual file licence and speaker attribution required; verify each asset. Commons: https://commons.wikimedia.org/"
+    },
+    {
+      "id": "complete-hsk-vocabulary",
+      "name": "Complete HSK Vocabulary",
+      "language": "zh",
+      "url": "https://github.com/drkameleon/complete-hsk-vocabulary",
+      "license": "MIT (as listed by reference page; verify)",
+      "status": "documented-only",
+      "use": "HSK 2.0/3.0 word/character band metadata",
+      "notes": "Verify current repository licence, data provenance, and whether MIT applies to every file; level metadata only where clear. Keep HSK 2.0 and 3.0 distinct."
+    },
+    {
+      "id": "hsk-3-0-repository",
+      "name": "HSK 3.0 repository (krmanik)",
+      "language": "zh",
+      "url": "https://github.com/krmanik/HSK-3.0",
+      "license": "Mixed provenance/licences — verify per file",
+      "status": "documented-only",
+      "use": "HSK 3.0 words, characters, grammar and related tags",
+      "notes": "Read its License.md and each file's lineage before import; do not apply one licence to the whole repository."
+    },
+    {
+      "id": "tocfl-tbcl-lists",
+      "name": "TOCFL/TBCL lists",
+      "language": "zh",
+      "url": "https://mandarinfluent.com/attribution/",
+      "license": "Not confirmed — verify exact official/open source",
+      "status": "documented-only",
+      "use": "Optional alternate proficiency framework",
+      "notes": "Not automatically reusable. Confirm exact source, version, licence, and official vs community-compiled status before use. URL is the reference attribution page where the topic is noted, not an upstream download."
+    },
+    {
+      "id": "wordfreq-zh",
+      "name": "wordfreq (Chinese)",
+      "language": "zh",
+      "url": "https://github.com/rspeer/wordfreq",
+      "license": "CC BY-SA 4.0 for content (as credited by reference page)",
+      "status": "documented-only",
+      "use": "Frequency ordering and usage estimates",
+      "notes": "Verify project version/data sources; keep licence separate. Frequency never makes a level official."
+    },
+    {
+      "id": "frequencywords-zh",
+      "name": "FrequencyWords (Chinese)",
+      "language": "zh",
+      "url": "https://github.com/hermitdave/FrequencyWords",
+      "license": "CC BY-SA 4.0 for content (code MIT)",
+      "status": "imported",
+      "use": "Subtitle/written frequency ranks (imported subset)",
+      "notes": "Imported subset where present in data/imported/; apply content licence, not the code licence."
+    },
+    {
+      "id": "make-me-a-hanzi",
+      "name": "Make Me a Hanzi (graphics)",
+      "language": "zh",
+      "url": "https://github.com/skishore/makemeahanzi",
+      "license": "Arphic Public License (relevant graphics files)",
+      "status": "documented-only",
+      "use": "Hanzi stroke vectors and tracing paths",
+      "notes": "Keep graphics in a separately licensed bundle. dictionary.txt excluded separately (LGPL)."
+    },
+    {
+      "id": "african-storybook-zh",
+      "name": "African Storybook / Global ASP (Mandarin)",
+      "language": "zh",
+      "url": "https://africanstorybook.org/",
+      "license": "Per story: CC BY 3.0 for selected stories; NC stories excluded",
+      "status": "documented-only",
+      "use": "Selected Mandarin reading stories and translations",
+      "notes": "Reference page identifies 50 CC BY 3.0 stories and excludes 24 non-commercial stories. Verify each story/translation; omit NC works. Repo: https://github.com/global-asp/global-asp"
+    },
+    {
+      "id": "chinese-wikipedia",
+      "name": "Chinese Wikipedia",
+      "language": "zh",
+      "url": "https://zh.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "status": "documented-only",
+      "use": "Selected article excerpts for reading",
+      "notes": "Preserve exact page revision and contributor-history link; attribution + ShareAlike."
+    },
+    {
+      "id": "allset-chinese-grammar-wiki",
+      "name": "AllSet Chinese Grammar Wiki",
+      "language": "zh",
+      "url": "https://mandarinfluent.com/attribution/",
+      "license": "CC BY-NC-SA",
+      "status": "excluded",
+      "use": "No use — excluded",
+      "notes": "Non-commercial ShareAlike; excluded from the redistributable dataset without separate legal review. Exclusion noted on the reference attribution page (URL given); no upstream download is used."
+    },
+    {
+      "id": "moedict-taiwan-moe",
+      "name": "Taiwan MOE / MOEDict",
+      "language": "zh",
+      "url": "https://mandarinfluent.com/attribution/",
+      "license": "CC BY-ND",
+      "status": "excluded",
+      "use": "No use — excluded",
+      "notes": "No-derivatives; cannot adapt/translate/excerpt into the dataset. Excluded. Exclusion noted on the reference attribution page (URL given); no upstream download is used."
+    },
+    {
+      "id": "make-me-a-hanzi-dictionary-txt",
+      "name": "Make Me a Hanzi dictionary.txt",
+      "language": "zh",
+      "url": "https://mandarinfluent.com/attribution/",
+      "license": "LGPL",
+      "status": "excluded",
+      "use": "No use — excluded",
+      "notes": "Different terms from the graphics files; excluded unless separately cleared. Exclusion noted on the reference attribution page (URL given); no upstream download is used."
+    },
+    {
+      "id": "cjkvi-ids",
+      "name": "cjkvi-ids",
+      "language": "zh",
+      "url": "https://mandarinfluent.com/attribution/",
+      "license": "GPL",
+      "status": "excluded",
+      "use": "No use — excluded",
+      "notes": "Excluded; do not merge casually into a CC dataset. Exclusion noted on the reference attribution page (URL given); no upstream download is used."
+    },
+    {
+      "id": "tatoeba-audio-nc-zh",
+      "name": "Tatoeba non-commercial audio (Mandarin)",
+      "language": "zh",
+      "url": "https://mandarinfluent.com/attribution/",
+      "license": "Non-commercial terms (per record)",
+      "status": "excluded",
+      "use": "No use — excluded",
+      "notes": "Excluded. Only per-record cleared audio may ever be used. Exclusion noted on the reference attribution page (URL given); no upstream download is used."
+    },
+    {
+      "id": "hsk-past-papers",
+      "name": "HSK past papers / official audio, pictures, transcripts",
+      "language": "zh",
+      "url": "https://mandarinfluent.com/attribution/",
+      "license": "Publisher rights reserved",
+      "status": "excluded",
+      "use": "No use — excluded",
+      "notes": "Exam content: must not be bundled or republished without permission. Original unofficial practice only; link to official provider. Exclusion noted on the reference attribution page (URL given); no upstream download is used."
+    },
+    {
+      "id": "kaikki-de",
+      "name": "Kaikki German / Wiktextract",
+      "language": "de",
+      "url": "https://kaikki.org/dictionary/German/",
+      "license": "CC BY-SA 4.0 (as stated on the reference page)",
+      "status": "imported",
+      "use": "Gender, article, plural, genitive, verb forms, auxiliary, comparative/superlative, definitions, IPA, topic labels, synonyms/antonyms, conjugation/declension (imported subset)",
+      "notes": "Imported subset in data/imported/; attribution + ShareAlike. Verify dump version/provenance in manifest. Wiktextract: https://github.com/tatuylonen/wiktextract"
+    },
+    {
+      "id": "german-wiktionary",
+      "name": "German Wiktionary",
+      "language": "de",
+      "url": "https://de.wiktionary.org/",
+      "license": "CC BY-SA 4.0 (as stated on the reference page)",
+      "status": "documented-only",
+      "use": "Compounds and supplementary German-language lexical data",
+      "notes": "Preserve attribution/ShareAlike and page provenance."
+    },
+    {
+      "id": "tatoeba-de",
+      "name": "Tatoeba (German)",
+      "language": "de",
+      "url": "https://tatoeba.org/en/downloads",
+      "license": "CC BY 2.0 FR (record-level; some CC0)",
+      "status": "imported",
+      "use": "Example sentences and corpus usage counts (imported subset)",
+      "notes": "Imported subset only; retain sentence IDs and contributor credits per record."
+    },
+    {
+      "id": "goethe-word-lists",
+      "name": "Goethe-Institut word lists",
+      "language": "de",
+      "url": "https://www.goethe.de/",
+      "license": "Reference use only; republication not permitted unless terms say so",
+      "status": "reference-only",
+      "use": "A1–B1 level reference only",
+      "notes": "Do not republish word-list files/protected content. Level tags derived from reference must carry source + confidence."
+    },
+    {
+      "id": "goethe-model-sets",
+      "name": "Goethe-Institut model sets",
+      "language": "de",
+      "url": "https://www.goethe.de/",
+      "license": "Publisher rights reserved; format reference only where permitted",
+      "status": "reference-only",
+      "use": "Exam task formats, timing, task types, repeat counts, assessment structure (reference)",
+      "notes": "Do not copy questions, audio, scripts, images or protected test content. Original unofficial practice only."
+    },
+    {
+      "id": "frequencywords-de",
+      "name": "FrequencyWords (German)",
+      "language": "de",
+      "url": "https://github.com/hermitdave/FrequencyWords",
+      "license": "CC BY-SA 4.0 for content",
+      "status": "imported",
+      "use": "Spoken/subtitle frequency ranks (imported subset)",
+      "notes": "Imported subset; underlying OpenSubtitles data terms still require review — ranks only, no subtitle text redistributed."
+    },
+    {
+      "id": "leipzig-corpora",
+      "name": "Leipzig Corpora Collection",
+      "language": "de",
+      "url": "https://wortschatz.uni-leipzig.de/",
+      "license": "CC BY (reference page, for its chosen news dataset; verify edition)",
+      "status": "documented-only",
+      "use": "Written frequency and distribution labels",
+      "notes": "Verify corpus edition, language and terms before use."
+    },
+    {
+      "id": "merlin-learner-corpus",
+      "name": "MERLIN learner corpus",
+      "language": "de",
+      "url": "https://www.merlin-platform.eu/",
+      "license": "CC BY-SA 4.0 (as stated by reference page)",
+      "status": "documented-only",
+      "use": "Learner error examples and corrections",
+      "notes": "Check exact data release and privacy/consent scope."
+    },
+    {
+      "id": "klexikon",
+      "name": "Klexikon",
+      "language": "de",
+      "url": "https://klexikon.zum.de/",
+      "license": "CC BY-SA 4.0 (as stated by reference page)",
+      "status": "documented-only",
+      "use": "Beginner/intermediate reading passages",
+      "notes": "Keep source page/author and licence; preserve revision."
+    },
+    {
+      "id": "miniklexikon",
+      "name": "MiniKlexikon",
+      "language": "de",
+      "url": "https://miniklexikon.zum.de/",
+      "license": "CC BY-SA 4.0 (as stated by reference page)",
+      "status": "documented-only",
+      "use": "A2/simple-language passages",
+      "notes": "Keep source page/author and licence."
+    },
+    {
+      "id": "hurraki",
+      "name": "Hurraki",
+      "language": "de",
+      "url": "https://hurraki.de/",
+      "license": "CC BY-SA 3.0 DE (as stated by reference page)",
+      "status": "documented-only",
+      "use": "A2/simple-language passages",
+      "notes": "Do not mislabel as CC BY-SA 4.0."
+    },
+    {
+      "id": "wikimedia-commons-de",
+      "name": "Wikimedia Commons (German recordings)",
+      "language": "de",
+      "url": "https://commons.wikimedia.org/",
+      "license": "Per-file licence and creator",
+      "status": "documented-only",
+      "use": "Individual pronunciation recordings",
+      "notes": "Link or stream only after per-file review; credit creator per file."
+    },
+    {
+      "id": "minddory",
+      "name": "Minddory",
+      "language": "de",
+      "url": "https://minddory.com/",
+      "license": "No licence listed on the German attribution page",
+      "status": "excluded",
+      "use": "No use — excluded",
+      "notes": "Starting word list identified by reference page with no licence. Do not reuse unless owner and redistribution terms are verified."
+    },
+    {
+      "id": "opus-opensubtitles-de",
+      "name": "OPUS / OpenSubtitles v2024 (German-English)",
+      "language": "de",
+      "url": "https://opus.nlpl.eu/OpenSubtitles-v2024.php",
+      "license": "Underlying texts not owned by OPUS; rights unclear",
+      "status": "excluded",
+      "use": "No redistribution — excluded",
+      "notes": "Reference page notes 65.7m German-English pairs but OPUS does not own underlying texts. Exclude unless underlying rights/terms explicitly cleared."
+    },
+    {
+      "id": "kaikki-es",
+      "name": "Kaikki Spanish / Wiktextract",
+      "language": "es",
+      "url": "https://kaikki.org/dictionary/Spanish/",
+      "license": "CC BY-SA 4.0 (as stated by reference page)",
+      "status": "imported",
+      "use": "Words, POS, meanings, gender, plurals, feminine forms, IPA (Spain/Latin America), synonyms/antonyms, verb tables incl. vos (imported subset)",
+      "notes": "Imported subset in data/imported/; attribution + ShareAlike. Wiktextract: https://github.com/tatuylonen/wiktextract"
+    },
+    {
+      "id": "tatoeba-es",
+      "name": "Tatoeba (Spanish)",
+      "language": "es",
+      "url": "https://tatoeba.org/en/downloads",
+      "license": "CC BY 2.0 FR / CC0 (record-level)",
+      "status": "imported",
+      "use": "Example sentences, English translations, usage counts (imported subset)",
+      "notes": "Imported subset only; preserve source IDs and item-level credits."
+    },
+    {
+      "id": "lingua-libre-es",
+      "name": "Lingua Libre / Wikimedia Commons (Spanish recordings)",
+      "language": "es",
+      "url": "https://lingualibre.org/",
+      "license": "Per-file: CC BY-SA 4.0, CC BY 4.0 or CC0 (as listed by reference page)",
+      "status": "documented-only",
+      "use": "Word recordings by native speakers",
+      "notes": "Verify every file and speaker attribution. Commons: https://commons.wikimedia.org/"
+    },
+    {
+      "id": "wordfreq-es",
+      "name": "wordfreq (Spanish)",
+      "language": "es",
+      "url": "https://github.com/rspeer/wordfreq",
+      "license": "CC BY-SA 4.0 for content (per reference page)",
+      "status": "documented-only",
+      "use": "General-text frequency",
+      "notes": "Verify current version; frequency is not an official level."
+    },
+    {
+      "id": "frequencywords-es",
+      "name": "FrequencyWords (Spanish)",
+      "language": "es",
+      "url": "https://github.com/hermitdave/FrequencyWords",
+      "license": "CC BY-SA 4.0 for content",
+      "status": "imported",
+      "use": "Film/subtitle frequency ranks (imported subset)",
+      "notes": "Imported subset; verify corpus version in manifest."
+    },
+    {
+      "id": "cervantes-plan-curricular",
+      "name": "Instituto Cervantes Plan Curricular",
+      "language": "es",
+      "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/",
+      "license": "Curriculum reference only; not an extractable data dump",
+      "status": "reference-only",
+      "use": "CEFR level reference for listed vocabulary/grammar",
+      "notes": "Reference site uses it for levels only, not republishing. Do not extract/republish its content."
+    },
+    {
+      "id": "african-storybook-es",
+      "name": "African Storybook / Global ASP (Spanish)",
+      "language": "es",
+      "url": "https://africanstorybook.org/",
+      "license": "Per story: CC BY 3.0 or CC BY 4.0",
+      "status": "documented-only",
+      "use": "Selected Spanish stories and translations",
+      "notes": "Credit original author, translator, source English and exact file/record. Repo: https://github.com/global-asp/global-asp"
+    },
+    {
+      "id": "spanish-wikipedia",
+      "name": "Spanish Wikipedia",
+      "language": "es",
+      "url": "https://es.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "status": "documented-only",
+      "use": "Selected reading excerpts",
+      "notes": "Preserve exact revision, contributor history and source URL."
+    },
+    {
+      "id": "immersion-video-es",
+      "name": "Immersion video publishers (Spanish)",
+      "language": "es",
+      "url": "https://spanishatlas.com/attribution/",
+      "license": "Publisher rights reserved",
+      "status": "reference-only",
+      "use": "Listening/subtitle practice by linking/embedding original video only",
+      "notes": "Video/caption rights remain with publishers; do not copy captions or video files. URL is the reference attribution page; each lesson must link the original channel/video."
+    },
+    {
+      "id": "kaikki-fr",
+      "name": "Kaikki French / Wiktextract",
+      "language": "fr",
+      "url": "https://kaikki.org/dictionary/French/",
+      "license": "CC BY-SA 4.0 (as stated by reference page)",
+      "status": "imported",
+      "use": "Word forms, meanings, gender, plurals, feminine forms, bel/nouvel, aspirated h, IPA incl. Quebec variants, synonyms/antonyms, verb tables/auxiliaries (imported subset)",
+      "notes": "Imported subset in data/imported/; attribution + ShareAlike. Wiktextract: https://github.com/tatuylonen/wiktextract"
+    },
+    {
+      "id": "french-wiktionary",
+      "name": "French Wiktionary",
+      "language": "fr",
+      "url": "https://fr.wiktionary.org/",
+      "license": "CC BY-SA 4.0 (as stated by reference page)",
+      "status": "documented-only",
+      "use": "Supplementary lexical distinctions such as aspirated h",
+      "notes": "Credit specific pages/data; preserve revision."
+    },
+    {
+      "id": "tatoeba-fr",
+      "name": "Tatoeba (French)",
+      "language": "fr",
+      "url": "https://tatoeba.org/en/downloads",
+      "license": "CC BY 2.0 FR / CC0 (record-level)",
+      "status": "imported",
+      "use": "Example sentences, translations, usage counts (imported subset)",
+      "notes": "Imported subset only; preserve individual attribution."
+    },
+    {
+      "id": "lingua-libre-fr",
+      "name": "Lingua Libre / Wikimedia Commons (French recordings)",
+      "language": "fr",
+      "url": "https://lingualibre.org/",
+      "license": "Per-file: CC BY-SA 4.0, CC BY-SA 3.0, CC BY 4.0 or CC0 (as listed by reference page)",
+      "status": "documented-only",
+      "use": "Word audio recordings",
+      "notes": "Verify each file/speaker. Commons: https://commons.wikimedia.org/"
+    },
+    {
+      "id": "wordfreq-fr",
+      "name": "wordfreq (French)",
+      "language": "fr",
+      "url": "https://github.com/rspeer/wordfreq",
+      "license": "CC BY-SA 4.0 for content (per reference page)",
+      "status": "documented-only",
+      "use": "General-text frequency",
+      "notes": "Verify current version."
+    },
+    {
+      "id": "frequencywords-fr",
+      "name": "FrequencyWords (French)",
+      "language": "fr",
+      "url": "https://github.com/hermitdave/FrequencyWords",
+      "license": "CC BY-SA 4.0 for content (per reference page)",
+      "status": "imported",
+      "use": "Film/subtitle frequency ranks (imported subset)",
+      "notes": "Imported subset; verify corpus version in manifest."
+    },
+    {
+      "id": "lexique-383",
+      "name": "Lexique 3.83",
+      "language": "fr",
+      "url": "https://www.lexique.org/",
+      "license": "CC BY-SA 4.0 (as stated by reference page; verify release/file)",
+      "status": "documented-only",
+      "use": "Book frequency and written syllable data",
+      "notes": "Verify precise release and file licence before import."
+    },
+    {
+      "id": "eaquals-ciep-cefr-inventory",
+      "name": "Eaquals / CIEP CEFR inventory (2015)",
+      "language": "fr",
+      "url": "https://www.eaquals.org/resources/inventaire-des-contenus-cles-aux-niveaux-du-cecr/",
+      "license": "Level reference only; do not republish the inventory",
+      "status": "reference-only",
+      "use": "Map grammar points to CEFR levels (reference)",
+      "notes": "Check publication/version before use; record level_source and confidence."
+    },
+    {
+      "id": "african-storybook-fr",
+      "name": "African Storybook / Global ASP (French)",
+      "language": "fr",
+      "url": "https://africanstorybook.org/",
+      "license": "Per work: CC BY 3.0 or CC BY 4.0",
+      "status": "documented-only",
+      "use": "Selected French reading texts/translations",
+      "notes": "Preserve authors, translators, source English and exact source record. Repo: https://github.com/global-asp/global-asp"
+    },
+    {
+      "id": "french-wikipedia",
+      "name": "French Wikipedia",
+      "language": "fr",
+      "url": "https://fr.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "status": "documented-only",
+      "use": "Selected reading excerpts",
+      "notes": "Preserve exact revision and contributor history."
+    },
+    {
+      "id": "immersion-video-fr",
+      "name": "Immersion video publishers (French)",
+      "language": "fr",
+      "url": "https://frenchatlas.com/attribution/",
+      "license": "Publisher rights reserved",
+      "status": "reference-only",
+      "use": "Listening/immersion by linking/embedding original video only",
+      "notes": "Video and native caption rights remain with publishers. URL is the reference attribution page; link original publisher/channel/video per lesson."
+    },
+    {
+      "id": "kaikki-it",
+      "name": "Kaikki Italian / Wiktextract",
+      "language": "it",
+      "url": "https://kaikki.org/dictionary/Italian/",
+      "license": "CC BY-SA 4.0 (as stated by reference page)",
+      "status": "imported",
+      "use": "Words, POS, meanings, gender, articles, plural patterns, feminine forms, pre-noun forms, stressed spelling, IPA, synonyms/antonyms, verb tables/auxiliaries (imported subset)",
+      "notes": "Imported subset in data/imported/; attribution + ShareAlike. Wiktextract: https://github.com/tatuylonen/wiktextract"
+    },
+    {
+      "id": "tatoeba-it",
+      "name": "Tatoeba (Italian)",
+      "language": "it",
+      "url": "https://tatoeba.org/en/downloads",
+      "license": "CC BY 2.0 FR / CC0 (record-level)",
+      "status": "imported",
+      "use": "Example sentences, English translations, usage counts (imported subset)",
+      "notes": "Imported subset only; preserve IDs and credits."
+    },
+    {
+      "id": "lingua-libre-it",
+      "name": "Lingua Libre / Wikimedia Commons (Italian recordings)",
+      "language": "it",
+      "url": "https://lingualibre.org/",
+      "license": "Per-file: CC BY-SA 4.0, CC BY-SA 3.0, CC BY 4.0 or CC0 (as listed by reference page)",
+      "status": "documented-only",
+      "use": "Word recordings",
+      "notes": "Verify each file/speaker. Commons: https://commons.wikimedia.org/"
+    },
+    {
+      "id": "wordfreq-it",
+      "name": "wordfreq (Italian)",
+      "language": "it",
+      "url": "https://github.com/rspeer/wordfreq",
+      "license": "CC BY-SA 4.0 for content (per reference page)",
+      "status": "documented-only",
+      "use": "General-text frequency",
+      "notes": "Verify current version."
+    },
+    {
+      "id": "frequencywords-it",
+      "name": "FrequencyWords (Italian)",
+      "language": "it",
+      "url": "https://github.com/hermitdave/FrequencyWords",
+      "license": "CC BY-SA 4.0 for content (per reference page)",
+      "status": "imported",
+      "use": "Film/subtitle frequency ranks (imported subset)",
+      "notes": "Imported subset; verify corpus version in manifest."
+    },
+    {
+      "id": "profilo-lingua-italiana",
+      "name": "Profilo della lingua italiana",
+      "language": "it",
+      "url": "https://www.unistrapg.it/profilo_lingua_italiana/",
+      "license": "Level reference only",
+      "status": "reference-only",
+      "use": "CEFR grammar-level reference A1–B2",
+      "notes": "Do not republish source prose or tables without permission."
+    },
+    {
+      "id": "cils-guidelines",
+      "name": "CILS guidelines",
+      "language": "it",
+      "url": "https://cils.unistrasi.it/",
+      "license": "Level/format reference only; exam content protected",
+      "status": "reference-only",
+      "use": "CILS level/exam reference, especially advanced levels",
+      "notes": "No copying protected exam questions. Original unofficial practice only."
+    },
+    {
+      "id": "ud-italian-markit",
+      "name": "UD Italian MarkIT",
+      "language": "it",
+      "url": "https://universaldependencies.org/treebanks/it_markit/",
+      "license": "CC BY 4.0 (as indicated on the UD page)",
+      "status": "documented-only",
+      "use": "Sentence analysis, morphology, syntax, POS, linguistic examples",
+      "notes": "Preserve author and treebank attribution."
+    },
+    {
+      "id": "ud-italian-pud",
+      "name": "UD Italian PUD",
+      "language": "it",
+      "url": "https://universaldependencies.org/treebanks/it_pud/",
+      "license": "Verify exact treebank licence",
+      "status": "documented-only",
+      "use": "Parsed Italian examples/sentence analysis",
+      "notes": "Do not assume every UD treebank uses the same licence; check before use."
+    },
+    {
+      "id": "ud-italian-twittiro",
+      "name": "UD Italian TWITTIRO",
+      "language": "it",
+      "url": "https://universaldependencies.org/treebanks/it_twittiro/",
+      "license": "Verify exact treebank licence",
+      "status": "documented-only",
+      "use": "Parsed Italian examples/sentence analysis",
+      "notes": "Check exact page/licence before use."
+    },
+    {
+      "id": "african-storybook-it",
+      "name": "African Storybook / Global ASP (Italian)",
+      "language": "it",
+      "url": "https://africanstorybook.org/",
+      "license": "Per text/translation licence — verify",
+      "status": "documented-only",
+      "use": "Selected Italian reading texts/translations where published and licensed",
+      "notes": "Check each licence, author, translator and source record. Repo: https://github.com/global-asp/global-asp"
+    },
+    {
+      "id": "italian-wikipedia",
+      "name": "Italian Wikipedia",
+      "language": "it",
+      "url": "https://it.wikipedia.org/",
+      "license": "CC BY-SA 4.0",
+      "status": "documented-only",
+      "use": "Selected reading excerpts",
+      "notes": "Preserve exact revision and contributor history."
+    },
+    {
+      "id": "immersion-video-it",
+      "name": "Immersion video publishers (Italian)",
+      "language": "it",
+      "url": "https://italianfluent.com/attribution/",
+      "license": "Publisher rights reserved",
+      "status": "reference-only",
+      "use": "Listening/immersion by linking/embedding original video only",
+      "notes": "Publisher video/captions remain protected unless permission says otherwise. URL is the reference attribution page; link original per lesson."
+    },
+    {
+      "id": "tatoeba-multi",
+      "name": "Tatoeba (all languages)",
+      "language": "multi",
+      "url": "https://tatoeba.org/en/downloads",
+      "license": "CC BY 2.0 FR / CC0 (record-level)",
+      "status": "imported",
+      "use": "Example-sentence subsets across languages (imported subsets)",
+      "notes": "See per-language tatoeba-* entries. Preserve IDs, authors, per-record licence; NC audio excluded. Home: https://tatoeba.org/"
+    },
+    {
+      "id": "kaikki-multi",
+      "name": "Kaikki machine-readable dictionaries",
+      "language": "multi",
+      "url": "https://kaikki.org/",
+      "license": "CC BY-SA 4.0 (per-language dumps; verify)",
+      "status": "imported",
+      "use": "Imported subsets for de/es/fr/it; zh documented-only",
+      "notes": "See kaikki-* entries and data/imported/manifest.json for dumps/versions/counts."
+    },
+    {
+      "id": "wiktextract",
+      "name": "Wiktextract",
+      "language": "multi",
+      "url": "https://github.com/tatuylonen/wiktextract",
+      "license": "See repository licence; extracted Wiktionary content CC BY-SA",
+      "status": "documented-only",
+      "use": "Tooling that produces Kaikki extracts",
+      "notes": "Tool, not a content licence shortcut: Wiktionary-derived content keeps CC BY-SA terms."
+    },
+    {
+      "id": "wordfreq-multi",
+      "name": "wordfreq",
+      "language": "multi",
+      "url": "https://github.com/rspeer/wordfreq",
+      "license": "CC BY-SA 4.0 for content (per reference pages)",
+      "status": "documented-only",
+      "use": "Frequency ordering across languages",
+      "notes": "Verify version/data sources per language."
+    },
+    {
+      "id": "frequencywords-multi",
+      "name": "FrequencyWords",
+      "language": "multi",
+      "url": "https://github.com/hermitdave/FrequencyWords",
+      "license": "CC BY-SA 4.0 for content (code MIT)",
+      "status": "imported",
+      "use": "Frequency-rank subsets across languages (imported subsets)",
+      "notes": "See frequencywords-* entries; ranks only. Underlying subtitle text is not redistributed (see opus-opensubtitles-de exclusion)."
+    },
+    {
+      "id": "lingua-libre-multi",
+      "name": "Lingua Libre",
+      "language": "multi",
+      "url": "https://lingualibre.org/",
+      "license": "Per-file licence",
+      "status": "documented-only",
+      "use": "Human speaker recordings across languages",
+      "notes": "Per-file licence + speaker attribution always required."
+    },
+    {
+      "id": "wikimedia-commons-multi",
+      "name": "Wikimedia Commons",
+      "language": "multi",
+      "url": "https://commons.wikimedia.org/",
+      "license": "Per-file licence",
+      "status": "documented-only",
+      "use": "Pronunciation recordings and media",
+      "notes": "Verify file page, creator and licence per asset."
+    },
+    {
+      "id": "african-storybook-multi",
+      "name": "African Storybook",
+      "language": "multi",
+      "url": "https://africanstorybook.org/",
+      "license": "Per-story licence (CC BY 3.0/4.0 selected; NC excluded)",
+      "status": "documented-only",
+      "use": "Graded reading stories/translations",
+      "notes": "Verify each story/translation; omit NC works."
+    },
+    {
+      "id": "global-asp",
+      "name": "Global ASP repository",
+      "language": "multi",
+      "url": "https://github.com/global-asp/global-asp",
+      "license": "Per-file/story licence — verify",
+      "status": "documented-only",
+      "use": "Machine-readable African Storybook source records",
+      "notes": "Preserve exact file/source record, author and translator."
+    },
+    {
+      "id": "unicode-unihan-multi",
+      "name": "Unicode Unihan (common family)",
+      "language": "multi",
+      "url": "https://unicode.org/charts/unihan.html",
+      "license": "Unicode License v3",
+      "status": "documented-only",
+      "use": "CJK character metadata",
+      "notes": "Same source as unicode-unihan (zh); listed again because brief §5.7 names it as a common family. Keep notice separate."
+    },
+    {
+      "id": "jlpt-official",
+      "name": "JLPT official website",
+      "language": "ja",
+      "url": "https://www.jlpt.jp/e/",
+      "license": "Publisher rights reserved; public information reference only",
+      "status": "reference-only",
+      "use": "Official JLPT information reference",
+      "notes": "Public format/timing/skill information may be referenced where terms permit. No protected exam questions, audio, images or past papers copied; original practice is unofficial."
+    },
+    {
+      "id": "hsk-official",
+      "name": "HSK / Chinese Test official portal",
+      "language": "zh",
+      "url": "https://www.chinesetest.cn/",
+      "license": "Publisher rights reserved; public information reference only",
+      "status": "reference-only",
+      "use": "Official HSK information reference",
+      "notes": "Public format/timing/skill information may be referenced where terms permit. No protected exam questions, audio, images or past papers copied; original practice is unofficial."
+    },
+    {
+      "id": "goethe-exams-official",
+      "name": "Goethe-Institut examinations",
+      "language": "de",
+      "url": "https://www.goethe.de/en/spr/kup/prf.html",
+      "license": "Publisher rights reserved; public information reference only",
+      "status": "reference-only",
+      "use": "Official Goethe exam information reference",
+      "notes": "Public format/timing/skill information may be referenced where terms permit. No protected exam questions, audio, images or past papers copied; original practice is unofficial."
+    },
+    {
+      "id": "dele-official",
+      "name": "DELE official information (Instituto Cervantes)",
+      "language": "es",
+      "url": "https://examenes.cervantes.es/en/dele",
+      "license": "Publisher rights reserved; public information reference only",
+      "status": "reference-only",
+      "use": "Official DELE information reference",
+      "notes": "Public format/timing/skill information may be referenced where terms permit. No protected exam questions, audio, images or past papers copied; original practice is unofficial."
+    },
+    {
+      "id": "delf-dalf-official",
+      "name": "DELF/DALF official information (France Éducation international)",
+      "language": "fr",
+      "url": "https://www.france-education-international.fr/diplome/delf-tout-public?langue=fr",
+      "license": "Publisher rights reserved; public information reference only",
+      "status": "reference-only",
+      "use": "Official DELF/DALF information reference",
+      "notes": "Public format/timing/skill information may be referenced where terms permit. No protected exam questions, audio, images or past papers copied; original practice is unofficial."
+    },
+    {
+      "id": "celi-official",
+      "name": "CELI (CVCL)",
+      "language": "it",
+      "url": "https://cvcl.unistrapg.it/",
+      "license": "Publisher rights reserved; public information reference only",
+      "status": "reference-only",
+      "use": "Official CELI information reference",
+      "notes": "Public format/timing/skill information may be referenced where terms permit. No protected exam questions, audio, images or past papers copied; original practice is unofficial."
+    },
+    {
+      "id": "cefr-council-of-europe",
+      "name": "Council of Europe CEFR",
+      "language": "multi",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "license": "Publisher rights reserved; public information reference only",
+      "status": "reference-only",
+      "use": "CEFR framework reference",
+      "notes": "Public format/timing/skill information may be referenced where terms permit. No protected exam questions, audio, images or past papers copied; original practice is unofficial."
+    },
+    {
+      "id": "protected-exam-content",
+      "name": "Protected examination content (JLPT/HSK/Goethe/DELE/DELF-DALF/CILS/CELI)",
+      "language": "multi",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+      "license": "Publisher rights reserved",
+      "status": "excluded",
+      "use": "No use — excluded",
+      "notes": "Do not copy question banks, answer keys, audio, images, transcripts or past-paper PDFs without explicit redistribution permission. Create original tasks from broad task types; mark mocks unofficial. URL is a framework reference, not a source of exam content."
+    }
+  ]
+}
